@@ -1,0 +1,4 @@
+Chance,Worst outcome by the end of 2027,
+57%,,"Orderly migration. Cost and effort, no incident."
+41%,,"Self-inflicted disruption. An outage from a certificate or algorithm change, or an older system left stranded."
+2%,,"Compromise traced to this weakness. I put this at 5 to 8% for high-value targets: certificate authorities, cryptocurrency custodians and holders of widely trusted software-signing keys."

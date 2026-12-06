@@ -892,7 +892,7 @@
    "kind": "guide",
    "stage": "published",
    "published": "2026-08-17",
-   "updated": "2026-10-23",
+   "updated": "2026-12-06",
    "guiding_question": "Which everyday habits matter most for keeping accounts safe now that AI makes familiar scams cheaper to run?",
    "summary": "A four-page, printable guide for friends and family on keeping accounts safe now that AI makes familiar scams easier: the five ways accounts get opened, password managers and passkeys, a security-key setup, recovery, and a worksheet for the accounts everything else depends on.",
    "tags": [
@@ -932,6 +932,26 @@
      "updated": "2026-08-17",
      "summary": "A four-page, printable guide to keeping accounts safe now that AI makes familiar scams easier. August 2026.",
      "markdown": "https://xanderpico.com/resources/cybersafe/index.md"
+    },
+    {
+     "slug": "ai-cryptography-watch",
+     "title": "AI found a weakness in everyday cryptography. Which one, and what now?",
+     "kind": "tracker",
+     "url": "https://xanderpico.com/resources/ai-cryptography-watch/index.html",
+     "published": "2026-12-06",
+     "updated": "2026-12-06",
+     "summary": "Two AI labs say their models found flaws in the mathematics behind some everyday cryptography, and have not said which. What is confirmed, what experts infer, working odds on the main outcomes, and steps for individuals, institutions and governments. Revised as news arrives.",
+     "markdown": "https://xanderpico.com/resources/ai-cryptography-watch/index.md",
+     "tables_csv": [
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-1.csv",
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-2.csv",
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-3.csv",
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-4.csv",
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-5.csv",
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-6.csv",
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-7.csv",
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-8.csv"
+     ]
     }
    ],
    "podcast": [],

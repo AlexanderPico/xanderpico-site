@@ -279,5 +279,6 @@ Circle a single point of failure. Put an X beside every loop. Star one route to 
 
 - Cite as: Alex Pico. “Passwords in the Age of AI: a friends and family guide.” xanderpico.com, published August 17, 2026. https://xanderpico.com/resources/cybersafe/index.html
 - Thread: [Passwords in the Age of AI](https://xanderpico.com/threads/passwords-in-the-age-of-ai.md)
+- Next in this thread: [AI found a weakness in everyday cryptography. Which one, and what now?](https://xanderpico.com/resources/ai-cryptography-watch/index.md)
 - Updates for this thread: https://xanderpico.com/feeds/passwords-in-the-age-of-ai.xml
 - Site index: https://xanderpico.com/llms.txt · connections between threads: https://xanderpico.com/site.json

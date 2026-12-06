@@ -3,7 +3,7 @@ title: "Passwords in the Age of AI"
 url: https://xanderpico.com/threads/passwords-in-the-age-of-ai.html
 author: Alex Pico
 published: 2026-08-17
-updated: 2026-10-23
+updated: 2026-12-06
 kind: thread
 tags: ["Account security & scams", "AI & society"]
 feed: https://xanderpico.com/feeds/passwords-in-the-age-of-ai.xml
@@ -26,6 +26,7 @@ A four-page, printable guide for friends and family on keeping accounts safe now
 ## Resources
 
 - Guide, 2026-08-17: [Passwords in the Age of AI: a friends and family guide](https://xanderpico.com/resources/cybersafe/index.md) ([web page](https://xanderpico.com/resources/cybersafe/index.html)). A four-page, printable guide to keeping accounts safe now that AI makes familiar scams easier. August 2026.
+- Tracker, 2026-12-06: [AI found a weakness in everyday cryptography. Which one, and what now?](https://xanderpico.com/resources/ai-cryptography-watch/index.md) ([web page](https://xanderpico.com/resources/ai-cryptography-watch/index.html)). Two AI labs say their models found flaws in the mathematics behind some everyday cryptography, and have not said which. What is confirmed, what experts infer, working odds on the main outcomes, and steps for individuals, institutions and governments. Revised as news arrives.
 
 ## Records on this thread
 
@@ -37,6 +38,6 @@ A four-page, printable guide for friends and family on keeping accounts safe now
 
 ---
 
-- Cite as: Alex Pico. “Passwords in the Age of AI.” xanderpico.com, published August 17, 2026, updated October 23, 2026. https://xanderpico.com/threads/passwords-in-the-age-of-ai.html
+- Cite as: Alex Pico. “Passwords in the Age of AI.” xanderpico.com, published August 17, 2026, updated December 6, 2026. https://xanderpico.com/threads/passwords-in-the-age-of-ai.html
 - Updates for this thread: https://xanderpico.com/feeds/passwords-in-the-age-of-ai.xml
 - Site index: https://xanderpico.com/llms.txt · connections between threads: https://xanderpico.com/site.json
