@@ -24,209 +24,112 @@
  },
  "threads": [
   {
-   "id": "jev-cognitive-tests-at-scale",
-   "title": "Cognitive tests at scale, for pennies",
-   "url": "https://xanderpico.com/threads/jev-cognitive-tests-at-scale.html",
-   "markdown": "https://xanderpico.com/threads/jev-cognitive-tests-at-scale.md",
-   "feed": "https://xanderpico.com/feeds/jev-cognitive-tests-at-scale.xml",
-   "kind": "research",
-   "stage": "in development",
-   "published": "2026-10-25",
-   "updated": "2026-10-26",
-   "guiding_question": "Where do the quick judgments of a very cheap AI differ from ours, and what does running thousands of tests teach us about minds and about building with AI?",
-   "summary": "Jev, from TypeSafe AI, answers a typed question about a text with a probability in about a fifth of a second for about two thousandths of a cent, and when it is confident it gives the same answer each time. That makes psychology-style experiments practical at a scale that normally needs hundreds of volunteers: rating thousands of words, or running a battery of classic bias tests in minutes. What turns up matters to AI builders, Jev users and brain researchers: some human quirks appear, some do not, and on first impressions it does the opposite of people.",
+   "id": "passwords-in-the-age-of-ai",
+   "title": "Passwords in the Age of AI",
+   "url": "https://xanderpico.com/threads/passwords-in-the-age-of-ai.html",
+   "markdown": "https://xanderpico.com/threads/passwords-in-the-age-of-ai.md",
+   "feed": "https://xanderpico.com/feeds/passwords-in-the-age-of-ai.xml",
+   "kind": "guide",
+   "stage": "published",
+   "published": "2026-08-17",
+   "updated": "2026-12-06",
+   "guiding_question": "Which everyday habits matter most for keeping accounts safe now that AI makes familiar scams cheaper to run?",
+   "summary": "A four-page, printable guide for friends and family on keeping accounts safe now that AI makes familiar scams easier: the five ways accounts get opened, password managers and passkeys, a security-key setup, recovery, and a worksheet for the accounts everything else depends on.",
    "tags": [
-    "Judgment models",
-    "Cognitive science",
-    "AI & machine learning"
+    "Account security & scams",
+    "AI & society"
    ],
    "findings": [
     {
-     "text": "With bad facts about a job candidate listed last, Jev's rating was 0.82 points lower on a 9-point scale in 12 of 12 sets, the reverse of people's first-impression pattern.",
-     "source": "https://xanderpico.com/resources/jev-bias-battery/index.html"
+     "text": "A password manager should generate and autofill a different password for every account, with at least 20 random characters where the website allows it.",
+     "source": "https://xanderpico.com/resources/cybersafe/index.html"
     },
     {
-     "text": "Rated one at a time, Jev scored the conjunction higher on all 20 Linda-style profiles; shown both statements side by side, it picked the conjunction on none.",
-     "source": "https://xanderpico.com/resources/jev-bias-battery/index.html"
+     "text": "Caller ID, tone and personal details do not prove who is calling, because AI can imitate writing or a familiar voice.",
+     "source": "https://xanderpico.com/resources/cybersafe/index.html"
     },
     {
-     "text": "A random anchor number moved Jev's estimates 0.7 points on a 0–100 scale for facts it knows, and 8.6 points for things it cannot know.",
-     "source": "https://xanderpico.com/resources/jev-bias-battery/index.html"
+     "text": "An old phone number, recovery email, support process or carrier account can bypass a strong sign-in, so recovery methods need to be kept current and tested.",
+     "source": "https://xanderpico.com/resources/cybersafe/index.html"
     },
     {
-     "text": "Jev's word ratings correlated with human norms at 0.90 for concreteness and 0.88 for valence, but only 0.61 for arousal, and rewording did not repair arousal.",
-     "source": "https://xanderpico.com/resources/jev-synthesis/index.html"
+     "text": "Each security key, including the spare, should be tested after signing out, because a spare that was never registered will not restore access.",
+     "source": "https://xanderpico.com/resources/cybersafe/index.html"
     },
     {
-     "text": "Across the 999 SimLex-999 word pairs, Jev's similarity ratings correlated 0.854 with people's ratings, though its scores were usually lower.",
-     "source": "https://xanderpico.com/resources/jev-word-similarity/index.html"
-    },
-    {
-     "text": "On 600 words, Jev matched human sensory ratings best for touch (0.783) and worst for interoception, the inner-body sense (0.494).",
-     "source": "https://xanderpico.com/resources/jev-senses-of-words/index.html"
-    },
-    {
-     "text": "The whole bias battery took 1,356 calls and cost $0.0225; the word-rating work took 12,740 calls and cost $0.22.",
-     "source": "https://xanderpico.com/resources/jev-builders-notes/index.html"
+     "text": "Changing a password may not end an existing signed-in session, so other sessions and unknown devices also need to be removed after a suspected compromise.",
+     "source": "https://xanderpico.com/resources/cybersafe/index.html"
     }
    ],
-   "limits": "Results cover one pinned model version, prompts written for this work, and about a dozen items in many bias tests; they do not compare Jev with other models or show shared human mechanisms.",
-   "related_threads": [
-    {
-     "id": "jev-turing",
-     "url": "https://xanderpico.com/threads/jev-turing.html",
-     "why": "Both run experiments on Jev, TypeSafe AI's judgment model: one compares its judgments with people's, the other uses them as logic gates."
-    }
-   ],
+   "related_threads": [],
    "resources": [
     {
-     "slug": "jev-bias-battery",
-     "title": "Eight classic bias tests, one cheap AI model, two cents",
-     "kind": "results",
-     "url": "https://xanderpico.com/resources/jev-bias-battery/index.html",
-     "published": "2026-10-25",
-     "updated": "2026-10-25",
-     "summary": "A battery of classic psychology tests run on a fast, cheap AI judgment model: which human quirks it shows, which it does not, and the one it reverses. Includes the Linda problem and a first-impressions test that comes out the opposite way to people. Work in progress.",
-     "markdown": "https://xanderpico.com/resources/jev-bias-battery/index.md",
-     "tables_csv": [
-      "https://xanderpico.com/resources/jev-bias-battery/data/table-1.csv"
-     ]
-    },
-    {
-     "slug": "jev-word-ratings",
-     "title": "Rating words the way people do",
-     "kind": "results",
-     "url": "https://xanderpico.com/resources/jev-word-ratings/index.html",
-     "published": "2026-10-25",
-     "updated": "2026-10-25",
-     "summary": "A cheap AI model rates 400 words each for concreteness, valence and arousal and is compared with published human norms: close on two, weaker on arousal, and where it disagrees. Work in progress.",
-     "markdown": "https://xanderpico.com/resources/jev-word-ratings/index.md",
-     "tables_csv": [
-      "https://xanderpico.com/resources/jev-word-ratings/data/table-1.csv"
-     ]
-    },
-    {
-     "slug": "jev-builders-notes",
-     "title": "Building with a gut-feeling model: notes from 200,000 calls",
+     "slug": "cybersafe",
+     "title": "Passwords in the Age of AI: a friends and family guide",
      "kind": "guide",
-     "url": "https://xanderpico.com/resources/jev-builders-notes/index.html",
-     "published": "2026-10-25",
-     "updated": "2026-10-25",
-     "summary": "Practical rules for using Jev, a fast, cheap AI judgment model, from about 200,000 logged calls, including one failed attempt at a worm's nerve circuit.",
-     "markdown": "https://xanderpico.com/resources/jev-builders-notes/index.md"
+     "url": "https://xanderpico.com/resources/cybersafe/index.html",
+     "published": "2026-08-17",
+     "updated": "2026-08-17",
+     "summary": "A four-page, printable guide to keeping accounts safe now that AI makes familiar scams easier. August 2026.",
+     "markdown": "https://xanderpico.com/resources/cybersafe/index.md"
     },
     {
-     "slug": "jev-word-similarity",
-     "title": "Do word pairs feel as similar to Jev as to people?",
-     "kind": "results",
-     "url": "https://xanderpico.com/resources/jev-word-similarity/index.html",
-     "published": "2026-10-26",
-     "updated": "2026-10-26",
-     "summary": "A cheap AI model rates 999 word pairs for similarity and is compared with people's ratings: it ranks them well but is a harsher judge, and the wording of the question matters. Work in progress.",
-     "markdown": "https://xanderpico.com/resources/jev-word-similarity/index.md"
-    },
-    {
-     "slug": "jev-senses-of-words",
-     "title": "Which senses does a text-only AI hear in a word?",
-     "kind": "results",
-     "url": "https://xanderpico.com/resources/jev-senses-of-words/index.html",
-     "published": "2026-10-26",
-     "updated": "2026-10-26",
-     "summary": "Jev rates 600 words on six senses and two body actions and is compared with human norms: closest on touch, furthest on the inner-body sense. Work in progress.",
-     "markdown": "https://xanderpico.com/resources/jev-senses-of-words/index.md"
-    },
-    {
-     "slug": "jev-synthesis",
-     "title": "Cognitive tests at scale, for pennies: a short research article",
-     "kind": "article",
-     "url": "https://xanderpico.com/resources/jev-synthesis/index.html",
-     "published": "2026-10-26",
-     "updated": "2026-10-26",
-     "summary": "A short summary and research article pulling the Jev results together: what a fast, cheap judgment model shares with people, where it differs, and what that means for AI builders, Jev users and brain researchers.",
-     "markdown": "https://xanderpico.com/resources/jev-synthesis/index.md",
+     "slug": "ai-cryptography-watch",
+     "title": "AI found a weakness in everyday cryptography. Which one, and what now?",
+     "kind": "tracker",
+     "url": "https://xanderpico.com/resources/ai-cryptography-watch/index.html",
+     "published": "2026-12-06",
+     "updated": "2026-12-06",
+     "summary": "Two AI labs say their models found flaws in the mathematics behind some everyday cryptography, and have not said which. What is confirmed, what experts infer, working odds on the main outcomes, and steps for individuals, institutions and governments. Revised as news arrives.",
+     "markdown": "https://xanderpico.com/resources/ai-cryptography-watch/index.md",
      "tables_csv": [
-      "https://xanderpico.com/resources/jev-synthesis/data/table-1.csv",
-      "https://xanderpico.com/resources/jev-synthesis/data/table-2.csv"
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-1.csv",
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-2.csv",
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-3.csv",
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-4.csv",
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-5.csv",
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-6.csv",
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-7.csv",
+      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-8.csv"
      ]
     }
    ],
-   "podcast": [
-    {
-     "title": "Cognitive tests at scale, for pennies",
-     "url": "https://xanderpico.com/podcast/index.html#ep2",
-     "transcript": "https://xanderpico.com/podcast/pico-bytes-ep02-jev-cognitive-tests-transcript.txt"
-    }
-   ],
+   "podcast": [],
    "records": [
     {
-     "date": "2026-10-14",
-     "title": "Jev: For the builders AND dreamers",
+     "date": "2026-06-15",
+     "title": "FTC Data Show People Reported Losing $3.5 Billion to Imposter Scams in 2025",
+     "kind": "milestone",
+     "source": "https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025",
+     "why": "The FTC reported that people lost $3.5 billion to imposter scams in 2025, the most reported fraud category, with reported losses nearly three times those of 2020."
+    },
+    {
+     "date": "2026-04",
+     "title": "2025 IC3 Annual Report",
      "kind": "release",
-     "source": "https://typesafe.ai/blog/jev-1-14",
-     "why": "Announces Jev 1.14.0 and experimental image, box and long-context features behind danger-zone flags, noting that models perform worse on images than on pure text."
+     "source": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+     "why": "The FBI's annual report counts 1,008,597 complaints and $20.877 billion in losses for 2025, and adds a first section on AI: more than 22,000 complaints with AI-related information and adjusted losses above $893 million."
     },
     {
-     "date": "2026-06-02",
-     "title": "Cognitive Biases in Large Language Models: A Systematic Quantitative Assessment and Debiasing Analysis",
-     "kind": "paper",
-     "source": "https://doi.org/10.3390/electronics15112428",
-     "why": "Measures eleven cognitive biases in eight language models; reports framing among the strongest effects, sunk cost largely absent and anchoring weak, especially on factual questions."
+     "date": "2025-08",
+     "title": "NIST Special Publication 800-63B",
+     "kind": "milestone",
+     "source": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+     "why": "NIST's authentication guideline says verifiers shall not impose password composition rules or require periodic password changes unless there is evidence of compromise, and that applications at assurance level 2 must offer a phishing-resistant option."
     },
     {
-     "date": "2023-02-02",
-     "title": "Using cognitive psychology to understand GPT-3",
-     "kind": "paper",
-     "source": "https://doi.org/10.1073/pnas.2218523120",
-     "why": "Tests GPT-3 on classic experiments; it fell for the Linda conjunction problem, avoided a base-rate trap, and small changes to the prompts led it astray."
+     "date": "2025-05-15",
+     "title": "Senior US Officials Impersonated in Malicious Messaging Campaign",
+     "kind": "milestone",
+     "source": "https://www.ic3.gov/PSA/2025/PSA250515",
+     "why": "The FBI described a text and AI-generated voice messaging campaign, running since April 2025, that impersonates senior US officials, and said not to assume a message claiming to be from one is authentic."
     },
     {
-     "date": "2019-12-12",
-     "title": "The Lancaster Sensorimotor Norms: multidimensional measures of perceptual and action strength for 40,000 English words",
-     "kind": "paper",
-     "source": "https://doi.org/10.3758/s13428-019-01316-z",
-     "why": "Human ratings of how strongly about 40,000 English words are experienced through six senses and five body actions."
-    },
-    {
-     "date": "2015-12",
-     "title": "SimLex-999: Evaluating Semantic Models With (Genuine) Similarity Estimation",
-     "kind": "paper",
-     "source": "https://doi.org/10.1162/COLI_a_00237",
-     "why": "A set of 999 word pairs rated by people for how similar their meanings are, as opposed to how related they are."
-    },
-    {
-     "date": "2013-10-19",
-     "title": "Concreteness ratings for 40 thousand generally known English word lemmas",
-     "kind": "paper",
-     "source": "https://doi.org/10.3758/s13428-013-0403-5",
-     "why": "Human concreteness ratings for about 40 thousand generally known English word lemmas."
-    },
-    {
-     "date": "2013-02-13",
-     "title": "Norms of valence, arousal, and dominance for 13,915 English lemmas",
-     "kind": "paper",
-     "source": "https://doi.org/10.3758/s13428-012-0314-x",
-     "why": "Human ratings of valence, arousal and dominance for 13,915 English lemmas."
-    },
-    {
-     "date": "1988",
-     "title": "Outcome bias in decision evaluation",
-     "kind": "paper",
-     "source": "https://doi.org/10.1037/0022-3514.54.4.569",
-     "why": "Subjects rated decisions as better when the outcome was favorable, although they understood they had all the information available to the decision maker."
-    },
-    {
-     "date": "1983-10",
-     "title": "Extensional versus intuitive reasoning: The conjunction fallacy in probability judgment",
-     "kind": "paper",
-     "source": "https://doi.org/10.1037/0033-295X.90.4.293",
-     "why": "Reports that a conjunction can seem more probable than one of its parts, in judgments of lay people and experts, in between-subjects and within-subjects comparisons."
-    },
-    {
-     "date": "1946-07",
-     "title": "Forming impressions of personality",
-     "kind": "paper",
-     "source": "https://doi.org/10.1037/h0055756",
-     "why": "In Experiment VI, the same six traits read forward or in reverse gave two groups different impressions; Asch concluded that the first terms set a direction that colors later ones."
+     "date": "2024-12-03",
+     "title": "Criminals Use Generative Artificial Intelligence to Facilitate Financial Fraud",
+     "kind": "milestone",
+     "source": "https://www.ic3.gov/PSA/2024/PSA241203",
+     "why": "The FBI warned that criminals use generative AI to commit fraud on a larger scale and with more believable schemes, reducing the time and effort needed to deceive targets."
     }
    ]
   },
@@ -739,6 +642,213 @@
    ]
   },
   {
+   "id": "jev-cognitive-tests-at-scale",
+   "title": "Cognitive tests at scale, for pennies",
+   "url": "https://xanderpico.com/threads/jev-cognitive-tests-at-scale.html",
+   "markdown": "https://xanderpico.com/threads/jev-cognitive-tests-at-scale.md",
+   "feed": "https://xanderpico.com/feeds/jev-cognitive-tests-at-scale.xml",
+   "kind": "research",
+   "stage": "in development",
+   "published": "2026-10-25",
+   "updated": "2026-10-26",
+   "guiding_question": "Where do the quick judgments of a very cheap AI differ from ours, and what does running thousands of tests teach us about minds and about building with AI?",
+   "summary": "Jev, from TypeSafe AI, answers a typed question about a text with a probability in about a fifth of a second for about two thousandths of a cent, and when it is confident it gives the same answer each time. That makes psychology-style experiments practical at a scale that normally needs hundreds of volunteers: rating thousands of words, or running a battery of classic bias tests in minutes. What turns up matters to AI builders, Jev users and brain researchers: some human quirks appear, some do not, and on first impressions it does the opposite of people.",
+   "tags": [
+    "Judgment models",
+    "Cognitive science",
+    "AI & machine learning"
+   ],
+   "findings": [
+    {
+     "text": "With bad facts about a job candidate listed last, Jev's rating was 0.82 points lower on a 9-point scale in 12 of 12 sets, the reverse of people's first-impression pattern.",
+     "source": "https://xanderpico.com/resources/jev-bias-battery/index.html"
+    },
+    {
+     "text": "Rated one at a time, Jev scored the conjunction higher on all 20 Linda-style profiles; shown both statements side by side, it picked the conjunction on none.",
+     "source": "https://xanderpico.com/resources/jev-bias-battery/index.html"
+    },
+    {
+     "text": "A random anchor number moved Jev's estimates 0.7 points on a 0–100 scale for facts it knows, and 8.6 points for things it cannot know.",
+     "source": "https://xanderpico.com/resources/jev-bias-battery/index.html"
+    },
+    {
+     "text": "Jev's word ratings correlated with human norms at 0.90 for concreteness and 0.88 for valence, but only 0.61 for arousal, and rewording did not repair arousal.",
+     "source": "https://xanderpico.com/resources/jev-synthesis/index.html"
+    },
+    {
+     "text": "Across the 999 SimLex-999 word pairs, Jev's similarity ratings correlated 0.854 with people's ratings, though its scores were usually lower.",
+     "source": "https://xanderpico.com/resources/jev-word-similarity/index.html"
+    },
+    {
+     "text": "On 600 words, Jev matched human sensory ratings best for touch (0.783) and worst for interoception, the inner-body sense (0.494).",
+     "source": "https://xanderpico.com/resources/jev-senses-of-words/index.html"
+    },
+    {
+     "text": "The whole bias battery took 1,356 calls and cost $0.0225; the word-rating work took 12,740 calls and cost $0.22.",
+     "source": "https://xanderpico.com/resources/jev-builders-notes/index.html"
+    }
+   ],
+   "limits": "Results cover one pinned model version, prompts written for this work, and about a dozen items in many bias tests; they do not compare Jev with other models or show shared human mechanisms.",
+   "related_threads": [
+    {
+     "id": "jev-turing",
+     "url": "https://xanderpico.com/threads/jev-turing.html",
+     "why": "Both run experiments on Jev, TypeSafe AI's judgment model: one compares its judgments with people's, the other uses them as logic gates."
+    }
+   ],
+   "resources": [
+    {
+     "slug": "jev-bias-battery",
+     "title": "Eight classic bias tests, one cheap AI model, two cents",
+     "kind": "results",
+     "url": "https://xanderpico.com/resources/jev-bias-battery/index.html",
+     "published": "2026-10-25",
+     "updated": "2026-10-25",
+     "summary": "A battery of classic psychology tests run on a fast, cheap AI judgment model: which human quirks it shows, which it does not, and the one it reverses. Includes the Linda problem and a first-impressions test that comes out the opposite way to people. Work in progress.",
+     "markdown": "https://xanderpico.com/resources/jev-bias-battery/index.md",
+     "tables_csv": [
+      "https://xanderpico.com/resources/jev-bias-battery/data/table-1.csv"
+     ]
+    },
+    {
+     "slug": "jev-word-ratings",
+     "title": "Rating words the way people do",
+     "kind": "results",
+     "url": "https://xanderpico.com/resources/jev-word-ratings/index.html",
+     "published": "2026-10-25",
+     "updated": "2026-10-25",
+     "summary": "A cheap AI model rates 400 words each for concreteness, valence and arousal and is compared with published human norms: close on two, weaker on arousal, and where it disagrees. Work in progress.",
+     "markdown": "https://xanderpico.com/resources/jev-word-ratings/index.md",
+     "tables_csv": [
+      "https://xanderpico.com/resources/jev-word-ratings/data/table-1.csv"
+     ]
+    },
+    {
+     "slug": "jev-builders-notes",
+     "title": "Building with a gut-feeling model: notes from 200,000 calls",
+     "kind": "guide",
+     "url": "https://xanderpico.com/resources/jev-builders-notes/index.html",
+     "published": "2026-10-25",
+     "updated": "2026-10-25",
+     "summary": "Practical rules for using Jev, a fast, cheap AI judgment model, from about 200,000 logged calls, including one failed attempt at a worm's nerve circuit.",
+     "markdown": "https://xanderpico.com/resources/jev-builders-notes/index.md"
+    },
+    {
+     "slug": "jev-word-similarity",
+     "title": "Do word pairs feel as similar to Jev as to people?",
+     "kind": "results",
+     "url": "https://xanderpico.com/resources/jev-word-similarity/index.html",
+     "published": "2026-10-26",
+     "updated": "2026-10-26",
+     "summary": "A cheap AI model rates 999 word pairs for similarity and is compared with people's ratings: it ranks them well but is a harsher judge, and the wording of the question matters. Work in progress.",
+     "markdown": "https://xanderpico.com/resources/jev-word-similarity/index.md"
+    },
+    {
+     "slug": "jev-senses-of-words",
+     "title": "Which senses does a text-only AI hear in a word?",
+     "kind": "results",
+     "url": "https://xanderpico.com/resources/jev-senses-of-words/index.html",
+     "published": "2026-10-26",
+     "updated": "2026-10-26",
+     "summary": "Jev rates 600 words on six senses and two body actions and is compared with human norms: closest on touch, furthest on the inner-body sense. Work in progress.",
+     "markdown": "https://xanderpico.com/resources/jev-senses-of-words/index.md"
+    },
+    {
+     "slug": "jev-synthesis",
+     "title": "Cognitive tests at scale, for pennies: a short research article",
+     "kind": "article",
+     "url": "https://xanderpico.com/resources/jev-synthesis/index.html",
+     "published": "2026-10-26",
+     "updated": "2026-10-26",
+     "summary": "A short summary and research article pulling the Jev results together: what a fast, cheap judgment model shares with people, where it differs, and what that means for AI builders, Jev users and brain researchers.",
+     "markdown": "https://xanderpico.com/resources/jev-synthesis/index.md",
+     "tables_csv": [
+      "https://xanderpico.com/resources/jev-synthesis/data/table-1.csv",
+      "https://xanderpico.com/resources/jev-synthesis/data/table-2.csv"
+     ]
+    }
+   ],
+   "podcast": [
+    {
+     "title": "Cognitive tests at scale, for pennies",
+     "url": "https://xanderpico.com/podcast/index.html#ep2",
+     "transcript": "https://xanderpico.com/podcast/pico-bytes-ep02-jev-cognitive-tests-transcript.txt"
+    }
+   ],
+   "records": [
+    {
+     "date": "2026-10-14",
+     "title": "Jev: For the builders AND dreamers",
+     "kind": "release",
+     "source": "https://typesafe.ai/blog/jev-1-14",
+     "why": "Announces Jev 1.14.0 and experimental image, box and long-context features behind danger-zone flags, noting that models perform worse on images than on pure text."
+    },
+    {
+     "date": "2026-06-02",
+     "title": "Cognitive Biases in Large Language Models: A Systematic Quantitative Assessment and Debiasing Analysis",
+     "kind": "paper",
+     "source": "https://doi.org/10.3390/electronics15112428",
+     "why": "Measures eleven cognitive biases in eight language models; reports framing among the strongest effects, sunk cost largely absent and anchoring weak, especially on factual questions."
+    },
+    {
+     "date": "2023-02-02",
+     "title": "Using cognitive psychology to understand GPT-3",
+     "kind": "paper",
+     "source": "https://doi.org/10.1073/pnas.2218523120",
+     "why": "Tests GPT-3 on classic experiments; it fell for the Linda conjunction problem, avoided a base-rate trap, and small changes to the prompts led it astray."
+    },
+    {
+     "date": "2019-12-12",
+     "title": "The Lancaster Sensorimotor Norms: multidimensional measures of perceptual and action strength for 40,000 English words",
+     "kind": "paper",
+     "source": "https://doi.org/10.3758/s13428-019-01316-z",
+     "why": "Human ratings of how strongly about 40,000 English words are experienced through six senses and five body actions."
+    },
+    {
+     "date": "2015-12",
+     "title": "SimLex-999: Evaluating Semantic Models With (Genuine) Similarity Estimation",
+     "kind": "paper",
+     "source": "https://doi.org/10.1162/COLI_a_00237",
+     "why": "A set of 999 word pairs rated by people for how similar their meanings are, as opposed to how related they are."
+    },
+    {
+     "date": "2013-10-19",
+     "title": "Concreteness ratings for 40 thousand generally known English word lemmas",
+     "kind": "paper",
+     "source": "https://doi.org/10.3758/s13428-013-0403-5",
+     "why": "Human concreteness ratings for about 40 thousand generally known English word lemmas."
+    },
+    {
+     "date": "2013-02-13",
+     "title": "Norms of valence, arousal, and dominance for 13,915 English lemmas",
+     "kind": "paper",
+     "source": "https://doi.org/10.3758/s13428-012-0314-x",
+     "why": "Human ratings of valence, arousal and dominance for 13,915 English lemmas."
+    },
+    {
+     "date": "1988",
+     "title": "Outcome bias in decision evaluation",
+     "kind": "paper",
+     "source": "https://doi.org/10.1037/0022-3514.54.4.569",
+     "why": "Subjects rated decisions as better when the outcome was favorable, although they understood they had all the information available to the decision maker."
+    },
+    {
+     "date": "1983-10",
+     "title": "Extensional versus intuitive reasoning: The conjunction fallacy in probability judgment",
+     "kind": "paper",
+     "source": "https://doi.org/10.1037/0033-295X.90.4.293",
+     "why": "Reports that a conjunction can seem more probable than one of its parts, in judgments of lay people and experts, in between-subjects and within-subjects comparisons."
+    },
+    {
+     "date": "1946-07",
+     "title": "Forming impressions of personality",
+     "kind": "paper",
+     "source": "https://doi.org/10.1037/h0055756",
+     "why": "In Experiment VI, the same six traits read forward or in reverse gave two groups different impressions; Asch concluded that the first terms set a direction that colors later ones."
+    }
+   ]
+  },
+  {
    "id": "jev-turing",
    "title": "Jev Turing",
    "url": "https://xanderpico.com/threads/jev-turing.html",
@@ -897,116 +1007,6 @@
      "kind": "milestone",
      "source": "https://www.antipope.org/charlie/blog-static/2018/01/dude-you-broke-the-future.html",
      "why": "In a keynote at the 34th Chaos Communication Congress, Charles Stross called corporations very old, very slow AIs and asked what their history says about the likely behavior of the artificial intelligence being built now."
-    }
-   ]
-  },
-  {
-   "id": "passwords-in-the-age-of-ai",
-   "title": "Passwords in the Age of AI",
-   "url": "https://xanderpico.com/threads/passwords-in-the-age-of-ai.html",
-   "markdown": "https://xanderpico.com/threads/passwords-in-the-age-of-ai.md",
-   "feed": "https://xanderpico.com/feeds/passwords-in-the-age-of-ai.xml",
-   "kind": "guide",
-   "stage": "published",
-   "published": "2026-08-17",
-   "updated": "2026-12-06",
-   "guiding_question": "Which everyday habits matter most for keeping accounts safe now that AI makes familiar scams cheaper to run?",
-   "summary": "A four-page, printable guide for friends and family on keeping accounts safe now that AI makes familiar scams easier: the five ways accounts get opened, password managers and passkeys, a security-key setup, recovery, and a worksheet for the accounts everything else depends on.",
-   "tags": [
-    "Account security & scams",
-    "AI & society"
-   ],
-   "findings": [
-    {
-     "text": "A password manager should generate and autofill a different password for every account, with at least 20 random characters where the website allows it.",
-     "source": "https://xanderpico.com/resources/cybersafe/index.html"
-    },
-    {
-     "text": "Caller ID, tone and personal details do not prove who is calling, because AI can imitate writing or a familiar voice.",
-     "source": "https://xanderpico.com/resources/cybersafe/index.html"
-    },
-    {
-     "text": "An old phone number, recovery email, support process or carrier account can bypass a strong sign-in, so recovery methods need to be kept current and tested.",
-     "source": "https://xanderpico.com/resources/cybersafe/index.html"
-    },
-    {
-     "text": "Each security key, including the spare, should be tested after signing out, because a spare that was never registered will not restore access.",
-     "source": "https://xanderpico.com/resources/cybersafe/index.html"
-    },
-    {
-     "text": "Changing a password may not end an existing signed-in session, so other sessions and unknown devices also need to be removed after a suspected compromise.",
-     "source": "https://xanderpico.com/resources/cybersafe/index.html"
-    }
-   ],
-   "related_threads": [],
-   "resources": [
-    {
-     "slug": "cybersafe",
-     "title": "Passwords in the Age of AI: a friends and family guide",
-     "kind": "guide",
-     "url": "https://xanderpico.com/resources/cybersafe/index.html",
-     "published": "2026-08-17",
-     "updated": "2026-08-17",
-     "summary": "A four-page, printable guide to keeping accounts safe now that AI makes familiar scams easier. August 2026.",
-     "markdown": "https://xanderpico.com/resources/cybersafe/index.md"
-    },
-    {
-     "slug": "ai-cryptography-watch",
-     "title": "AI found a weakness in everyday cryptography. Which one, and what now?",
-     "kind": "tracker",
-     "url": "https://xanderpico.com/resources/ai-cryptography-watch/index.html",
-     "published": "2026-12-06",
-     "updated": "2026-12-06",
-     "summary": "Two AI labs say their models found flaws in the mathematics behind some everyday cryptography, and have not said which. What is confirmed, what experts infer, working odds on the main outcomes, and steps for individuals, institutions and governments. Revised as news arrives.",
-     "markdown": "https://xanderpico.com/resources/ai-cryptography-watch/index.md",
-     "tables_csv": [
-      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-1.csv",
-      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-2.csv",
-      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-3.csv",
-      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-4.csv",
-      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-5.csv",
-      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-6.csv",
-      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-7.csv",
-      "https://xanderpico.com/resources/ai-cryptography-watch/data/table-8.csv"
-     ]
-    }
-   ],
-   "podcast": [],
-   "records": [
-    {
-     "date": "2026-06-15",
-     "title": "FTC Data Show People Reported Losing $3.5 Billion to Imposter Scams in 2025",
-     "kind": "milestone",
-     "source": "https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025",
-     "why": "The FTC reported that people lost $3.5 billion to imposter scams in 2025, the most reported fraud category, with reported losses nearly three times those of 2020."
-    },
-    {
-     "date": "2026-04",
-     "title": "2025 IC3 Annual Report",
-     "kind": "release",
-     "source": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
-     "why": "The FBI's annual report counts 1,008,597 complaints and $20.877 billion in losses for 2025, and adds a first section on AI: more than 22,000 complaints with AI-related information and adjusted losses above $893 million."
-    },
-    {
-     "date": "2025-08",
-     "title": "NIST Special Publication 800-63B",
-     "kind": "milestone",
-     "source": "https://pages.nist.gov/800-63-4/sp800-63b.html",
-     "why": "NIST's authentication guideline says verifiers shall not impose password composition rules or require periodic password changes unless there is evidence of compromise, and that applications at assurance level 2 must offer a phishing-resistant option."
-    },
-    {
-     "date": "2025-05-15",
-     "title": "Senior US Officials Impersonated in Malicious Messaging Campaign",
-     "kind": "milestone",
-     "source": "https://www.ic3.gov/PSA/2025/PSA250515",
-     "why": "The FBI described a text and AI-generated voice messaging campaign, running since April 2025, that impersonates senior US officials, and said not to assume a message claiming to be from one is authentic."
-    },
-    {
-     "date": "2024-12-03",
-     "title": "Criminals Use Generative Artificial Intelligence to Facilitate Financial Fraud",
-     "kind": "milestone",
-     "source": "https://www.ic3.gov/PSA/2024/PSA241203",
-     "why": "The FBI warned that criminals use generative AI to commit fraud on a larger scale and with more believable schemes, reducing the time and effort needed to deceive targets."
     }
    ]
   },

@@ -13,6 +13,17 @@
  ],
  "items": [
   {
+   "id": "https://xanderpico.com/questions-2026-12-07",
+   "url": "https://xanderpico.com/#questions",
+   "title": "Questions to follow, updated 2026-12-07",
+   "date_published": "2026-12-07T16:20:00-08:00",
+   "summary": "If AI has found a flaw in the elliptic curves behind passkeys and phone security chips, what is worth changing before anyone names it? Proposals in Congress now reach inside the frontier AI labs, so what would turn today's ad hoc pressure into standing rules on how models are trained and used? When an AI-native drug company moves a date or hands a program to a partner, is the plan failing or working as intended?",
+   "content_text": "If AI has found a flaw in the elliptic curves behind passkeys and phone security chips, what is worth changing before anyone names it? Proposals in Congress now reach inside the frontier AI labs, so what would turn today's ad hoc pressure into standing rules on how models are trained and used? When an AI-native drug company moves a date or hands a program to a partner, is the plan failing or working as intended?",
+   "tags": [
+    "questions"
+   ]
+  },
+  {
    "id": "https://xanderpico.com/resources/frontier-labs-newsletter-issue-2/index.html",
    "url": "https://xanderpico.com/resources/frontier-labs-newsletter-issue-2/index.html",
    "title": "Newsletter: The fight moved inside the lab",

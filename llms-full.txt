@@ -2,27 +2,24 @@
 
 > Alex Pico is an experimental scientist and software builder with a background in materials science, neuroscience, protein structure and function, bioinformatics, and collaborative disease research. Exploring AI and complex systems.
 
-I’m Alex Pico, an experimental scientist and software builder. This page follows the projects I’m working on now, the questions they raise this month, and the field context behind them. My background and publications are at the end.
+I’m Alex Pico, an experimental scientist and software builder. This page follows the projects I’m working on now, the questions they raise now, and the field context behind them. My background and publications are at the end.
 
 Short index: https://xanderpico.com/llms.txt. Threads, their findings, resources and related threads as JSON: https://xanderpico.com/site.json
 
-## Questions for November 2026
+## Questions to follow
 
-- Where does a cheap AI judgment model differ from people when it takes Asch's first-impression test? (thread: Cognitive tests at scale, for pennies)
-- Is the Genesis Mission order a step toward national-laboratory status for the frontier labs, or something much looser? (thread: Frontier labs as national laboratories)
-- What would have to be true in AI-native biotech and drug discovery for the rentosertib phase 2a trial to pay off? (thread: AI-native biology, beyond the announcements)
+- If AI has found a flaw in the elliptic curves behind passkeys and phone security chips, what is worth changing before anyone names it? (thread: Passwords in the Age of AI)
+- Proposals in Congress now reach inside the frontier AI labs, so what would turn today's ad hoc pressure into standing rules on how models are trained and used? (thread: Frontier labs as national laboratories)
+- When an AI-native drug company moves a date or hands a program to a partner, is the plan failing or working as intended? (thread: AI-native biology, beyond the announcements)
 
 ## Threads
 
-- [Cognitive tests at scale, for pennies](https://xanderpico.com/threads/jev-cognitive-tests-at-scale.html): Where do the quick judgments of a very cheap AI differ from ours, and what does running thousands of tests teach us about minds and about building with AI? Markdown: https://xanderpico.com/threads/jev-cognitive-tests-at-scale.md
-  - With bad facts about a job candidate listed last, Jev's rating was 0.82 points lower on a 9-point scale in 12 of 12 sets, the reverse of people's first-impression pattern.
-  - Rated one at a time, Jev scored the conjunction higher on all 20 Linda-style profiles; shown both statements side by side, it picked the conjunction on none.
-  - A random anchor number moved Jev's estimates 0.7 points on a 0–100 scale for facts it knows, and 8.6 points for things it cannot know.
-  - Jev's word ratings correlated with human norms at 0.90 for concreteness and 0.88 for valence, but only 0.61 for arousal, and rewording did not repair arousal.
-  - Across the 999 SimLex-999 word pairs, Jev's similarity ratings correlated 0.854 with people's ratings, though its scores were usually lower.
-  - On 600 words, Jev matched human sensory ratings best for touch (0.783) and worst for interoception, the inner-body sense (0.494).
-  - The whole bias battery took 1,356 calls and cost $0.0225; the word-rating work took 12,740 calls and cost $0.22.
-  - Limits: Results cover one pinned model version, prompts written for this work, and about a dozen items in many bias tests; they do not compare Jev with other models or show shared human mechanisms.
+- [Passwords in the Age of AI](https://xanderpico.com/threads/passwords-in-the-age-of-ai.html): Which everyday habits matter most for keeping accounts safe now that AI makes familiar scams cheaper to run? Markdown: https://xanderpico.com/threads/passwords-in-the-age-of-ai.md
+  - A password manager should generate and autofill a different password for every account, with at least 20 random characters where the website allows it.
+  - Caller ID, tone and personal details do not prove who is calling, because AI can imitate writing or a familiar voice.
+  - An old phone number, recovery email, support process or carrier account can bypass a strong sign-in, so recovery methods need to be kept current and tested.
+  - Each security key, including the spare, should be tested after signing out, because a spare that was never registered will not restore access.
+  - Changing a password may not end an existing signed-in session, so other sessions and unknown devices also need to be removed after a suspected compromise.
 - [Frontier labs as national laboratories](https://xanderpico.com/threads/frontier-labs-national-labs.html): As national security and international competition press on the frontier AI labs, which past model of a national laboratory do they come to resemble, and where does the comparison break down? Markdown: https://xanderpico.com/threads/frontier-labs-national-labs.md
   - Anthropic began trading on Nasdaq on November 19, 2026. Its final prospectus shows no government equity, golden share or special government right, and government agencies were under 2% of revenue in every period shown.
   - As of the 2026-12-06 snapshot, the highest open estimate is 89% (range 71–97%) that ad hoc levers continue, the status quo, through 2030.
@@ -50,14 +47,17 @@ Short index: https://xanderpico.com/llms.txt. Threads, their findings, resources
   - Asking "how do you know?" and checking a second source is the suggested habit, because AI answers almost anything instantly and is sometimes confidently wrong.
   - A national survey found 72% of US teens aged 13-17 have used an AI companion, and about one in three found those conversations as satisfying as talking with friends.
   - Limits: The section on friends, making things and data is presented as personal conviction that the quoted experts do not argue, though research is said to support it.
+- [Cognitive tests at scale, for pennies](https://xanderpico.com/threads/jev-cognitive-tests-at-scale.html): Where do the quick judgments of a very cheap AI differ from ours, and what does running thousands of tests teach us about minds and about building with AI? Markdown: https://xanderpico.com/threads/jev-cognitive-tests-at-scale.md
+  - With bad facts about a job candidate listed last, Jev's rating was 0.82 points lower on a 9-point scale in 12 of 12 sets, the reverse of people's first-impression pattern.
+  - Rated one at a time, Jev scored the conjunction higher on all 20 Linda-style profiles; shown both statements side by side, it picked the conjunction on none.
+  - A random anchor number moved Jev's estimates 0.7 points on a 0–100 scale for facts it knows, and 8.6 points for things it cannot know.
+  - Jev's word ratings correlated with human norms at 0.90 for concreteness and 0.88 for valence, but only 0.61 for arousal, and rewording did not repair arousal.
+  - Across the 999 SimLex-999 word pairs, Jev's similarity ratings correlated 0.854 with people's ratings, though its scores were usually lower.
+  - On 600 words, Jev matched human sensory ratings best for touch (0.783) and worst for interoception, the inner-body sense (0.494).
+  - The whole bias battery took 1,356 calls and cost $0.0225; the word-rating work took 12,740 calls and cost $0.22.
+  - Limits: Results cover one pinned model version, prompts written for this work, and about a dozen items in many bias tests; they do not compare Jev with other models or show shared human mechanisms.
 - [Jev Turing](https://xanderpico.com/threads/jev-turing.html): What can be learned by treating one probabilistic, typed AI judgment as a logic primitive and checking each result against a known Boolean rule? Markdown: https://xanderpico.com/threads/jev-turing.md
 - [The wave and the leash](https://xanderpico.com/threads/lineage-of-agency.html): Who should count the failures when people hand more of what they do to AI, and how can anyone tell that the counting is independent of the thing being counted? Markdown: https://xanderpico.com/threads/lineage-of-agency.md
-- [Passwords in the Age of AI](https://xanderpico.com/threads/passwords-in-the-age-of-ai.html): Which everyday habits matter most for keeping accounts safe now that AI makes familiar scams cheaper to run? Markdown: https://xanderpico.com/threads/passwords-in-the-age-of-ai.md
-  - A password manager should generate and autofill a different password for every account, with at least 20 random characters where the website allows it.
-  - Caller ID, tone and personal details do not prove who is calling, because AI can imitate writing or a familiar voice.
-  - An old phone number, recovery email, support process or carrier account can bypass a strong sign-in, so recovery methods need to be kept current and tested.
-  - Each security key, including the spare, should be tested after signing out, because a spare that was never registered will not restore access.
-  - Changing a password may not end an existing signed-in session, so other sessions and unknown devices also need to be removed after a suspected compromise.
 - [Scale Tool](https://xanderpico.com/threads/scale-tool.html): What can a single number mean when it is compared, without false equivalence, across quantities such as time, distance, mass, energy, information, and temperature? Markdown: https://xanderpico.com/threads/scale-tool.md
 
 ## Selected publications
