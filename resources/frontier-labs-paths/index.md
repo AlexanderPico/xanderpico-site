@@ -3,7 +3,7 @@ title: "Frontier labs paths tracker"
 url: https://xanderpico.com/resources/frontier-labs-paths/index.html
 author: Alex Pico
 published: 2026-10-22
-updated: 2026-11-20
+updated: 2026-12-06
 kind: tracker
 thread: "Frontier labs as national laboratories"
 thread_url: https://xanderpico.com/threads/frontier-labs-national-labs.html
@@ -15,7 +15,7 @@ Resource · path tracker
 
 Nine possible paths for how the US government and frontier AI labs might relate, each with signposts and an estimated probability of happening by 2030. Re-scored over time; every snapshot is kept. The first measurement is 2026-10-22; the three earlier quarter-end points (March, June, September 2026) are simulated retrospective estimates, drawn as hollow dots, not contemporaneous measurements. Paths are ordered by current estimate.
 
-Snapshot 2026-11-20 · horizon **by end of 2030** (2030-12-31)
+Snapshot 2026-12-06 · horizon **by end of 2030** (2030-12-31)
 
 Each probability is a separate estimate that its path happens by the horizon. Paths can co-occur, so they do not sum to 100%. Estimates: draft estimates by the research team.
 
@@ -23,7 +23,7 @@ Each probability is a separate estimate that its path happens by the horizon. Pa
 
 ### A. Steering through conditions on chips and contracts
 
-100%range 100–100%+15 pts
+100%range 100–100%±0 pts
 
 Resolved **YES** on 2026-11-19 [[314]](https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors)
 
@@ -77,7 +77,7 @@ id `B-conditional-compute` · horizon 2030-12-31
 
 ### B. Ad hoc levers continue (the status quo)
 
-92%range 72–97%±0 pts
+89%range 71–97%−3 pts
 
 Ad hoc levers continue (the status quo). Testing stays voluntary, controls are applied model by model, and disputes go to court.
 
@@ -87,24 +87,33 @@ Resolves YES if between 2026-10-23 and 2030-12-31 the federal government applies
 
 #### Signposts
 
-- Emerging↑ more firm- or model-specific federal directives or designations after 2026-10-22 as of 2026-11-19
-  Lawmakers have asked Commerce to suspend or review Nvidia's China licenses; no federal action had been taken as of this snapshot. Anthropic's final prospectus says the FTC sent it a civil investigative demand in October 2026; the demand asserts no claims.
+- Emerging↑ more firm- or model-specific federal directives or designations after 2026-10-22 as of 2026-12-06
+  Nvidia's chief executive resigned on November 12 and was reinstated 11 days later after the White House intervened, as reported. The Justice Department set up its own Super Intelligence Task Force on November 5. No new export control, designation or access agreement on a named firm was found as of this snapshot.
   - [Anthropic: Statement on the directive to suspend Fable 5 access (Jun 12, 2026)](https://www.anthropic.com/news/fable-mythos-access) [111]
   - [CNBC: Trump admin lifts export controls on Claude Fable 5 and Mythos 5 (Jun 30, 2026)](https://www.cnbc.com/2026/06/30/anthropic-says-trump-admin-has-lifted-export-controls-on-claude-fable-5-and-mythos-5.html) [113]
   - [CNBC: Appeals court upholds Pentagon designation of Anthropic (Sep 25, 2026)](https://www.cnbc.com/2026/09/25/pentagon-anthropic-ai-risk-appeals-court.html) [117]
   - [Reuters via Yahoo Finance — Nvidia spy allegations likely to spur laws to tighten China's access to AI chips (Nov 9, 2026)](https://ca.finance.yahoo.com/news/nvidia-spy-allegations-likely-spur-215426258.html) [298]
   - [Senate Banking Committee (minority) — Senator Warren Statement on NVIDIA CEO Jensen Huang's Resignation (Nov 12, 2026)](https://www.banking.senate.gov/newsroom/minority/senator-warren-statement-on-nvidia-ceo-jensen-huangs-resignation) [299]
   - [Anthropic, PBC — final prospectus, Form 424B4 (dated Nov 18, 2026; filed Nov 19, 2026)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) [305]
-- Emerging↑ the Anthropic supply-chain-risk litigation reaching rehearing or the Supreme Court as of 2026-11-19
-  Anthropic asked the full D.C. Circuit to rehear the case on October 13, 2026. The government filed its response opposing rehearing on November 18. No ruling as of this snapshot.
+  - [NPR — Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks (Dec 3, 2026)](https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing) [351]
+  - [US DOJ — Department of Justice Launches Super Intelligence Task Force (press release 26-1319, Nov 5, 2026)](https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force) [335]
+- Emerging↑ the Anthropic supply-chain-risk litigation reaching rehearing or the Supreme Court as of 2026-12-06
+  No ruling on the rehearing petition as of December 6. The docket's last entry is the government's response of November 18. One commentator expects the full court to rehear the case.
   - [CNBC: Appeals court upholds Pentagon designation of Anthropic (Sep 25, 2026)](https://www.cnbc.com/2026/09/25/pentagon-anthropic-ai-risk-appeals-court.html) [117]
   - [CourtListener — docket, Anthropic PBC v. U.S. Department of War, D.C. Cir. No. 26-1049 (entries through Nov 18, 2026)](https://www.courtlistener.com/docket/72380208/anthropic-pbc-v-united-states-department-of-war/) [306]
   - [Respondents (U.S. Department of War) — Response to petition for rehearing or rehearing en banc, No. 26-1049 (Nov 18, 2026)](https://storage.courtlistener.com/recap/gov.uscourts.cadc.42923/gov.uscourts.cadc.42923.1208909414.0.pdf) [307]
+  - [CourtListener — docket, Anthropic PBC v. U.S. Department of War, D.C. Cir. No. 26-1049 (re-read Dec 6, 2026; last entry Nov 18, 2026, no ruling on rehearing shown)](https://www.courtlistener.com/docket/72380208/anthropic-pbc-v-united-states-department-of-war/?order_by=desc) [353]
+  - [Lawfare — Morse, The D.C. Circuit Curbed Pro-executive Panels Before. Is Anthropic's Case Next? (Nov 20, 2026)](https://www.lawfaremedia.org/article/the-d.c.-circuit-curbed-pro-executive-panels-before.-is-anthropic-s-case-next) [354]
 - Happened↑ EO 14409's pre-release access staying voluntary by its own text as of 2026-10-22
   - [White House: EO 14409, Promoting Advanced AI Innovation and Security (Jun 2, 2026)](https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security) [94]
 - Emerging↑ disputes over whether US or allied testers get pre-release access first reported as of 2026-10-22
   - [The Next Web — UK says it will again test OpenAI and Anthropic models before release (Oct 12, 2026; reports Bloomberg)](https://thenextweb.com/news/uk-ai-security-institute-pre-release-access-openai-anthropic) [160]
-- Not yet↓ a statute replacing case-by-case measures with general rules as of 2026-10-22
+- Emerging↓ a statute replacing case-by-case measures with general rules as of 2026-12-06
+  A Senate bill introduced December 3 and two House drafts would replace voluntary testing with general rules for frontier developers. A task force vice chair said on December 1 that the White House wants to codify the September accord. No bill has moved. Bill texts were not read; the descriptions come from sponsors' releases.
+  - [Sen. Schiff — press release, MONITOR Act introduced (Dec 3, 2026)](https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/) [328]
+  - [Reps. Jacobs, Maloy, Beyer — discussion draft text of the SAFE AI Act (press release, Dec 2, 2026)](https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319) [329]
+  - [Rep. Trahan — Updated FRONTIER Act section-by-section (press release, Nov 19, 2026)](https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3871) [331]
+  - [Politico — White House seeking to codify AI accords, task force vice chair says (Kupor; Dec 1, 2026)](https://www.politico.com/news/2026/12/01/white-house-seeks-to-codify-ai-accords-task-force-vice-chair-says-01186668) [333]
 
 Proposers and analogues
 
@@ -123,7 +132,7 @@ id `A-adhoc-levers` · horizon 2030-12-31
 
 ### C. Frontier labs as users and partners of national facilities
 
-60%range 34–75%±0 pts
+55%range 32–72%−5 pts
 
 Frontier labs as users and partners of national facilities. AI follows the beamline pattern: government-owned compute (Solstice, Lux, Doudna) allocated by merit review, with company work handled as proprietary use at full cost recovery, CRADAs or Strategic Partnership Projects.[[134]](https://science.osti.gov/User-Facilities/Frequently-Asked-Questions)[[140]](https://doeleadershipcomputing.org/call-for-proposals)[[158]](https://www.energy.gov/sites/default/files/2024-12/TTWG_Partnering_Guide.pdf) This is the path most grounded in how Argonne and Berkeley Lab already work.
 
@@ -134,13 +143,23 @@ Resolves YES if between 2026-10-23 and 2030-12-31 a named frontier developer is 
 #### Signposts
 
 - Not yet↑ an INCITE-style call that allocates frontier-scale AI compute as of 2026-10-22
-- Emerging↑ Lux-type public-private co-investments repeated as of 2026-10-22
+- Emerging↑ Lux-type public-private co-investments repeated as of 2026-12-06
+  Lux opened to users on November 16, 2026. It is the first machine of this kind, not yet a repeat.
   - [DOE — New public-private partnership model, two supercomputers (Lux and Discovery at ORNL, Oct 27, 2025)](https://www.energy.gov/articles/energy-department-announces-new-public-private-partnership-model-two-supercomputers) [144]
-- Emerging↑ Genesis awards moving from credits to company-led frontier-model work as of 2026-10-22
+  - [Oak Ridge National Laboratory — Lux SI+HPC supercomputer debuts in the Top500 (Nov 16, 2026)](https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/) [372]
+- Emerging↑ Genesis awards moving from credits to company-led frontier-model work as of 2026-12-06
+  The Energy Department's science chief said the labs will not build frontier models on their own. A December 2 call offers up to $20 million for open-weight models and tools for the Genesis platform. No award for company-led frontier-model work was found.
   - [DOE — First Genesis Mission projects selected (278 awards, Jul 22, 2026)](https://www.energy.gov/articles/secretary-energy-chris-wright-announces-first-genesis-mission-projects-selected-accelerate) [147]
+  - [NVIDIA blog — DOE's Darío Gil and NVIDIA's Ian Buck on Genesis Mission's first year (Dec 2, 2026)](https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/) [371]
+  - [DOE Office of Science — Up to $20 million to advance the Genesis Mission Platform (Dec 2, 2026)](https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform) [373]
 - Emerging↓ user-facility openness 'without regard to nationality' colliding with access restrictions on frontier models as of 2026-10-22
   - [Anthropic: Statement on the directive to suspend Fable 5 access (Jun 12, 2026)](https://www.anthropic.com/news/fable-mythos-access) [111]
   - [DOE Office of Science — User Facilities Frequently Asked Questions (definition of a user facility)](https://science.osti.gov/User-Facilities/Frequently-Asked-Questions) [134]
+- Happened↓ national labs obtaining frontier models as customers of the developers (subcontracts, hosted access) instead of hosting the developers' own frontier research as of 2026-12-06
+  Added 2026-12-06. A continuing condition since 2025, now at larger scale: weekly use of OpenAI models on Los Alamos's machine grew twentyfold between February and August 2026, and the Energy Department's science chief says the labs will not build frontier models on their own. One report of contract values rests on a single outlet.
+  - [Los Alamos Reporter (LANL news release) — Los Alamos National Laboratory and OpenAI mark one year of partnership (Nov 20, 2026)](https://losalamosreporter.com/2026/11/20/los-alamos-national-laboratory-and-open-ai-mark-one-year-of-partnership/) [374]
+  - [The Autonomous Observer — Los Alamos's operator signed $24.5 million in OpenAI subcontracts (Dec 4, 2026; single outlet, cites federal spending records)](https://autonomousobserver.com/story/los-alamos-openai-subcontracts-24-million) [375]
+  - [NVIDIA blog — DOE's Darío Gil and NVIDIA's Ian Buck on Genesis Mission's first year (Dec 2, 2026)](https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/) [371]
 
 Proposers and analogues
 
@@ -194,77 +213,9 @@ Proposers and analogues
 
 id `D-national-champion-bargain` · horizon 2030-12-31
 
-### E. A public lab spins out a company
+### E. The regulated circuit
 
-25%range 12–40%±0 pts
-
-A public lab spins out a company. A government lab builds a capability and hands it to a new firm, as ITRI did with TSMC in 1987.[[196]](https://50th.itri.org.tw/en/history/semiconductors/2) ITRI had earlier licensed IC technology from RCA in 1976 and spun off UMC in 1980.[[196]](https://50th.itri.org.tw/en/history/semiconductors/2)[[197]](https://itritoday.itri.org/114/content/en/unit_01-2.html) The flow runs opposite to the thesis, from public to private.
-
-#### Resolves YES if
-
-Resolves YES if by 2030-12-31 a model trained at a DOE national laboratory, or the core team that built it, moves to a new company or nonprofit under a license, CRADA or similar agreement that is publicly announced.
-
-#### Signposts
-
-- Not yet↑ a DOE science model such as AuroraGPT, or its team, moving into a company or nonprofit as of 2026-10-22
-  - [ALCF — Argonne releases Aurora exascale supercomputer to researchers (Jan 28, 2025)](https://www.alcf.anl.gov/news/argonne-releases-aurora-exascale-supercomputer-researchers) [141]
-- Not yet↑ Genesis platform tools licensed out under CRADA terms as of 2026-10-22
-  - [DOE — First Genesis Mission projects selected (278 awards, Jul 22, 2026)](https://www.energy.gov/articles/secretary-energy-chris-wright-announces-first-genesis-mission-projects-selected-accelerate) [147]
-  - [DOE Technology Transfer Working Group — Partnering Guide (CRADA, SPP; Dec 2024)](https://www.energy.gov/sites/default/files/2024-12/TTWG_Partnering_Guide.pdf) [158]
-- Not yet↑ an explicit DOE spin-out policy for lab-trained models as of 2026-10-22
-- Emerging↓ frontier developers supplying the models the labs use as of 2026-10-22
-  - [DOE — First Genesis Mission projects selected (278 awards, Jul 22, 2026)](https://www.energy.gov/articles/secretary-energy-chris-wright-announces-first-genesis-mission-projects-selected-accelerate) [147]
-
-Proposers and analogues
-
-##### International analogues
-
-- **Taiwan**: ITRI transferred fabs, equipment, technology and staff to TSMC (1987); earlier UMC spin-off [[196]](https://50th.itri.org.tw/en/history/semiconductors/2)[[197]](https://itritoday.itri.org/114/content/en/unit_01-2.html)
-
-id `E-public-lab-spinout` · horizon 2030-12-31
-
-### F. An AI FFRDC under an M&O contract
-
-20%range 8–35%±0 pts
-
-An AI FFRDC under an M&O contract. The government owns a secure AI facility and contracts an operator, possibly an LLC of companies and universities on the Triad or UT-Battelle pattern, with performance ratings and recompetes as the accountability tool.[[148]](https://www.energy.gov/documents/nnsa-2018pdf)[[149]](https://www.washingtontechnology.com/2018/06/new-22b-los-alamos-management-contract-awarded/347794)[[152]](https://www.battelle.org/laboratory-management)
-
-#### Resolves YES if
-
-Resolves YES if by 2030-12-31 Congress or a federal agency establishes a new FFRDC, or awards a management-and-operating contract, for a government-owned secure facility whose stated mission includes frontier-AI development or evaluation.
-
-#### Signposts
-
-- Not yet↑ legislation or appropriations naming an AI FFRDC as of 2026-10-22
-- Not yet↑ a DOE or DoD solicitation for an AI facility operator as of 2026-10-22
-- Not yet↑ the 2025 Action Plan's high-security data centers becoming a government-owned site as of 2026-10-22
-  - [White House: America's AI Action Plan (Jul 2025)](https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf) [91]
-- Emerging↓ continued reliance on company-owned compute and in-kind pledges as of 2026-11-19
-  Anthropic's final prospectus reports about $900.9 billion of purchase and lease commitments, substantially all for compute and infrastructure.
-  - [White House: Fact sheet, science initiatives incl. $2.4B Genesis Mission Consortium pledges (Oct 8, 2026)](https://www.whitehouse.gov/fact-sheets/2026/10/fact-sheet-trump-administration-announces-the-most-ambitious-set-of-science-initiatives-this-century) [95]
-  - [DOE — New partnership with NVIDIA and Oracle to build largest DOE AI supercomputer (Solstice/Equinox, Oct 28, 2025)](https://www.energy.gov/articles/energy-department-announces-new-partnership-nvidia-and-oracle-build-largest-doe-ai) [143]
-  - [Anthropic, PBC — final prospectus, Form 424B4 (dated Nov 18, 2026; filed Nov 19, 2026)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) [305]
-- Not yet↑ a lease for a private AI data center on federal land that states security or access terms for the government as of 2026-11-19
-  Added 2026-11-19. The Energy Department chose four federal sites for private AI data centers in July 2025. No lease with stated government security or access terms has been read for this tracker.
-  - [DOE — DOE Announces Site Selection for AI Data Center and Energy Infrastructure Development on Federal Lands (Jul 24, 2025)](https://www.energy.gov/articles/doe-announces-site-selection-ai-data-center-and-energy-infrastructure-development-federal) [313]
-
-Proposers and analogues
-
-##### Who proposes it
-
-- **Aschenbrenner**: Government project; labs merge [[74]](https://situational-awareness.ai/the-project)
-- **USCC**: Manhattan Project-like AGI program [[76]](https://www.uscc.gov/recommendations)
-- **RAND**: Security levels for model weights that such a site would need [[208]](https://www.rand.org/pubs/research_reports/RRA2849-1.html)
-
-##### International analogues
-
-- **European Union**: Gigafactory consortia that build and operate public AI sites [[170]](https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en)
-
-id `F-ai-ffrdc` · horizon 2030-12-31
-
-### G. The regulated circuit
-
-15%range 7–30%±0 pts
+30%range 10–52%+15 pts
 
 The regulated circuit. Compute and model access are licensed, covering both training runs and distillation through APIs.[[125]](https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks)[[126]](https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a)
 
@@ -286,17 +237,41 @@ Resolves YES if by 2030-12-31 a federal statute or final rule requires licensing
   - [Federal Register: Commerce proposed IaaS KYC rule (Jan 29, 2024)](https://www.federalregister.gov/documents/2024/01/29/2024-01580/taking-additional-steps-to-address-the-national-emergency-with-respect-to-significant-malicious) [84]
   - [Reuters via Yahoo Finance — Nvidia spy allegations likely to spur laws to tighten China's access to AI chips (Nov 9, 2026)](https://ca.finance.yahoo.com/news/nvidia-spy-allegations-likely-spur-215426258.html) [298]
   - [CNAS Insights — Unpacking the Remote Access Rule (Nov 2026)](https://www.cnas.org/publications/cnas-insights/insights-unpacking-the-remote-access-rule) [309]
-- Not yet↑ a statute making pre-release access mandatory as of 2026-10-22
+- Emerging↑ a statute making pre-release access mandatory as of 2026-12-06
+  The MONITOR Act, introduced in the Senate on December 3, would require federal approval before the most advanced systems are released, by its sponsor's summary. A bipartisan House discussion draft would require evaluation before commercial release or broad internal access. Neither has moved, and the bill texts were not read.
   - [White House: EO 14409, Promoting Advanced AI Innovation and Security (Jun 2, 2026)](https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security) [94]
-- Not yet↑ a federal code of practice tied to a safe harbor as of 2026-10-22
+  - [Sen. Schiff — press release, MONITOR Act introduced (Dec 3, 2026)](https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/) [328]
+  - [Reps. Jacobs, Maloy, Beyer — discussion draft text of the SAFE AI Act (press release, Dec 2, 2026)](https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319) [329]
+- Not yet↑ a federal code of practice tied to a safe harbor as of 2026-12-06
+  On November 12 the White House task force recommended that agencies limit regulatory liability for good-faith reporting of cyber incidents. On December 1 a vice chair said the White House wants to codify the September accord. Neither is yet a code of practice with a safe harbor.
   - [European Commission — The General-Purpose AI Code of Practice (published Jul 10, 2025; signatories)](https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai) [172]
   - [Ball — A Framework for the Private Governance of Frontier Artificial Intelligence (arXiv, Apr 15, 2025)](https://arxiv.org/abs/2504.11501) [200]
+  - [Cloud Security Alliance — Liability Relief for Good-Faith Cyber Reporting (Super Intelligence Force second meeting, Nov 12; note published Nov 25, 2026; cites Cybersecurity Dive)](https://labs.cloudsecurityalliance.org/research/csa-research-note-white-house-ai-task-force-enforcement-reli/) [337]
+  - [Politico — White House seeking to codify AI accords, task force vice chair says (Kupor; Dec 1, 2026)](https://www.politico.com/news/2026/12/01/white-house-seeks-to-codify-ai-accords-task-force-vice-chair-says-01186668) [333]
 - Not yet↑ personnel-security duties, such as vetting or insider-threat programs, required by statute or rule for staff or executives of frontier developers or makers of advanced AI chips as of 2026-11-12
   Added 2026-11-12. Today such duties reach companies only through the clearance process for government contractors, and government counterintelligence help is advisory. Companies are hiring counterintelligence staff on their own. Some members of Congress expect to examine the risk next year.
   - [Nextgov/FCW — Nvidia spying allegations test Washington's defenses against tech espionage (Nov 11, 2026)](https://www.nextgov.com/cybersecurity/2026/11/nvidia-spying-allegations-test-washingtons-defenses-against-tech-espionage/417170/) [302]
   - [Reuters via Euronext — Help wanted: AI firms court ex-spies as Nvidia crisis spotlights security risks (Nov 12, 2026)](https://live.euronext.com/en/financial-news/help-wanted-ai-firms-court-ex-spies-nvidia-crisis-spotlights-security-risks) [303]
 - Not yet↓ further federal preemption of state rules without new duties as of 2026-10-22
   - [OpenAI — OpenAI's Economic Blueprint (Jan 13, 2025)](https://openai.com/global-affairs/openais-economic-blueprint) [213]
+- Emerging↑ a federal statute or rule requiring government-assigned or licensed evaluators inside frontier developers as of 2026-12-06
+  Added 2026-12-06. Asked for by Anthropic's chief executive on November 30 and written into three bills or drafts, by their sponsors' summaries. Anthropic and OpenAI already admit outside evaluators voluntarily. An examiner requirement alone would not meet this path's test.
+  - [Amodei — We Must Pace the Frontier, Part 2 (Nov 30, 2026)](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) [317]
+  - [Sen. Schiff — press release, MONITOR Act introduced (Dec 3, 2026)](https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/) [328]
+  - [Reps. Jacobs, Maloy, Beyer — discussion draft text of the SAFE AI Act (press release, Dec 2, 2026)](https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319) [329]
+  - [Rep. Trahan — Updated FRONTIER Act section-by-section (press release, Nov 19, 2026)](https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3871) [331]
+  - [Anthropic — An update on independent evaluators (METR embedded with employee-like access; Oct 2026)](https://www.anthropic.com/news/an-update-on-independent-evaluators) [320]
+  - [OpenAI — Our first phase of embedded assessments (Apollo, METR, Transluce, Goodfire; Nov 16, 2026)](https://openai.com/index/our-first-phase-of-embedded-assessments/) [323]
+- Emerging↑ a federal statute or rule that limits internal use of a new model for AI research (a waiting period or a cap) or requires reports on how much AI research is automated as of 2026-12-06
+  Added 2026-12-06. Reporting is in two bills. A waiting period exists only as a proposal and as Anthropic's 14-day experiment. A limit on internal use alone would not meet this path's test.
+  - [Politico — House duo wants oversight for self-improving AI models (RSI Safety Act, Gottheimer and Moran; Nov 24, 2026)](https://www.politico.com/live-updates/2026/11/24/congress/house-oversight-self-improving-ai-01181751) [330]
+  - [Sen. Schiff — press release, MONITOR Act introduced (Dec 3, 2026)](https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/) [328]
+  - [Amodei — We Must Pace the Frontier, Part 2 (Nov 30, 2026)](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) [317]
+  - [Dwarkesh Patel — Anthropic & OpenAI should release their secret internal models (Dwarkesh Podcast essay, Dec 2, 2026; text read from the site's RSS feed copy)](https://www.dwarkesh.com/p/no-internal-external-gap) [316]
+- Not yet↑ a state law that caps or licenses automated AI research at frontier developers as of 2026-12-06
+  Added 2026-12-06. Recommended in a California state report of November 2026 and written into a New York bill. A state law raises pressure for a federal rule but does not itself resolve this path, which needs a federal statute or final rule.
+  - [Governor of California — announcement of recommendations on mandatory AI safety standards, shutdown authority and authority to cap RSI (Nov 18, 2026)](https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight/) [356]
+  - [NY State Senate — Sen. Gounardes proposes 'RAISE Act 2.0', S.10731 (press release, Oct 29, 2026)](https://www.nysenate.gov/newsroom/press-releases/2026/andrew-gounardes/sen-gounardes-proposes-major-new-ai-safety-and) [357]
 
 Proposers and analogues
 
@@ -313,6 +288,81 @@ Proposers and analogues
 - **European Union**: AI Act plus General-Purpose AI Code of Practice [[172]](https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai)
 
 id `G-regulated-circuit` · horizon 2030-12-31
+
+### F. A public lab spins out a company
+
+20%range 10–38%−5 pts
+
+A public lab spins out a company. A government lab builds a capability and hands it to a new firm, as ITRI did with TSMC in 1987.[[196]](https://50th.itri.org.tw/en/history/semiconductors/2) ITRI had earlier licensed IC technology from RCA in 1976 and spun off UMC in 1980.[[196]](https://50th.itri.org.tw/en/history/semiconductors/2)[[197]](https://itritoday.itri.org/114/content/en/unit_01-2.html) The flow runs opposite to the thesis, from public to private.
+
+#### Resolves YES if
+
+Resolves YES if by 2030-12-31 a model trained at a DOE national laboratory, or the core team that built it, moves to a new company or nonprofit under a license, CRADA or similar agreement that is publicly announced.
+
+#### Signposts
+
+- Not yet↑ a DOE science model such as AuroraGPT, or its team, moving into a company or nonprofit as of 2026-10-22
+  - [ALCF — Argonne releases Aurora exascale supercomputer to researchers (Jan 28, 2025)](https://www.alcf.anl.gov/news/argonne-releases-aurora-exascale-supercomputer-researchers) [141]
+- Not yet↑ Genesis platform tools licensed out under CRADA terms as of 2026-10-22
+  - [DOE — First Genesis Mission projects selected (278 awards, Jul 22, 2026)](https://www.energy.gov/articles/secretary-energy-chris-wright-announces-first-genesis-mission-projects-selected-accelerate) [147]
+  - [DOE Technology Transfer Working Group — Partnering Guide (CRADA, SPP; Dec 2024)](https://www.energy.gov/sites/default/files/2024-12/TTWG_Partnering_Guide.pdf) [158]
+- Not yet↑ an explicit DOE spin-out policy for lab-trained models as of 2026-10-22
+- Happened↓ frontier developers supplying the models the labs use as of 2026-12-06
+  The Genesis platform launched a gateway to models from several industry providers. OpenAI models running on Los Alamos's own machine now serve all three weapons labs.
+  - [DOE — First Genesis Mission projects selected (278 awards, Jul 22, 2026)](https://www.energy.gov/articles/secretary-energy-chris-wright-announces-first-genesis-mission-projects-selected-accelerate) [147]
+  - [DOE — Fact sheet: The Energy Department is Delivering on President Trump's Genesis Mission (one-year mark, Nov 24, 2026)](https://www.energy.gov/articles/fact-sheet-energy-department-delivering-president-trumps-genesis-mission) [369]
+  - [Los Alamos Reporter (LANL news release) — Los Alamos National Laboratory and OpenAI mark one year of partnership (Nov 20, 2026)](https://losalamosreporter.com/2026/11/20/los-alamos-national-laboratory-and-open-ai-mark-one-year-of-partnership/) [374]
+
+Proposers and analogues
+
+##### International analogues
+
+- **Taiwan**: ITRI transferred fabs, equipment, technology and staff to TSMC (1987); earlier UMC spin-off [[196]](https://50th.itri.org.tw/en/history/semiconductors/2)[[197]](https://itritoday.itri.org/114/content/en/unit_01-2.html)
+
+id `E-public-lab-spinout` · horizon 2030-12-31
+
+### G. An AI FFRDC under an M&O contract
+
+20%range 8–35%±0 pts
+
+An AI FFRDC under an M&O contract. The government owns a secure AI facility and contracts an operator, possibly an LLC of companies and universities on the Triad or UT-Battelle pattern, with performance ratings and recompetes as the accountability tool.[[148]](https://www.energy.gov/documents/nnsa-2018pdf)[[149]](https://www.washingtontechnology.com/2018/06/new-22b-los-alamos-management-contract-awarded/347794)[[152]](https://www.battelle.org/laboratory-management)
+
+#### Resolves YES if
+
+Resolves YES if by 2030-12-31 Congress or a federal agency establishes a new FFRDC, or awards a management-and-operating contract, for a government-owned secure facility whose stated mission includes frontier-AI development or evaluation.
+
+#### Signposts
+
+- Not yet↑ legislation or appropriations naming an AI FFRDC as of 2026-10-22
+- Not yet↑ a DOE or DoD solicitation for an AI facility operator as of 2026-10-22
+- Not yet↑ the 2025 Action Plan's high-security data centers becoming a government-owned site as of 2026-10-22
+  - [White House: America's AI Action Plan (Jul 2025)](https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf) [91]
+- Emerging↓ continued reliance on company-owned compute and in-kind pledges as of 2026-12-06
+  Anthropic says it is building its own restricted clusters for its most sensitive models. None of the bills introduced or drafted since November 19 names a government-owned facility, by their sponsors' summaries.
+  - [White House: Fact sheet, science initiatives incl. $2.4B Genesis Mission Consortium pledges (Oct 8, 2026)](https://www.whitehouse.gov/fact-sheets/2026/10/fact-sheet-trump-administration-announces-the-most-ambitious-set-of-science-initiatives-this-century) [95]
+  - [DOE — New partnership with NVIDIA and Oracle to build largest DOE AI supercomputer (Solstice/Equinox, Oct 28, 2025)](https://www.energy.gov/articles/energy-department-announces-new-partnership-nvidia-and-oracle-build-largest-doe-ai) [143]
+  - [Anthropic, PBC — final prospectus, Form 424B4 (dated Nov 18, 2026; filed Nov 19, 2026)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) [305]
+  - [Amodei — We Must Pace the Frontier, Part 2 (Nov 30, 2026)](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) [317]
+  - [Sen. Schiff — press release, MONITOR Act introduced (Dec 3, 2026)](https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/) [328]
+  - [Reps. Jacobs, Maloy, Beyer — discussion draft text of the SAFE AI Act (press release, Dec 2, 2026)](https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319) [329]
+- Not yet↑ a lease for a private AI data center on federal land that states security or access terms for the government as of 2026-12-06
+  Two leases for private AI data centers on Energy Department cleanup land (Paducah and Portsmouth) are reported signed, per a secondary reading of an October 2026 GAO audit. No lease terms have been read for this tracker, so whether they state security or access terms for the government is unknown.
+  - [DOE — DOE Announces Site Selection for AI Data Center and Energy Infrastructure Development on Federal Lands (Jul 24, 2025)](https://www.energy.gov/articles/doe-announces-site-selection-ai-data-center-and-energy-infrastructure-development-federal) [313]
+  - [Federal Hiring Data — DOE's AI cleanup-site push: 974 acres in two documented leases (reads GAO-27-108063; Nov 9, 2026)](https://www.federalhiringdata.com/articles/doe-cleanup-land-ai-leases-2026) [377]
+
+Proposers and analogues
+
+##### Who proposes it
+
+- **Aschenbrenner**: Government project; labs merge [[74]](https://situational-awareness.ai/the-project)
+- **USCC**: Manhattan Project-like AGI program [[76]](https://www.uscc.gov/recommendations)
+- **RAND**: Security levels for model weights that such a site would need [[208]](https://www.rand.org/pubs/research_reports/RRA2849-1.html)
+
+##### International analogues
+
+- **European Union**: Gigafactory consortia that build and operate public AI sites [[170]](https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en)
+
+id `F-ai-ffrdc` · horizon 2030-12-31
 
 ### H. A contestable national-champion program
 
@@ -355,10 +405,13 @@ Resolves YES if by 2030-12-31 the US joins a treaty or intergovernmental agreeme
 
 #### Signposts
 
-- Emerging↑ shared evaluations between CAISI and the UK AI Security Institute as of 2026-10-22
+- Emerging↑ shared evaluations between CAISI and the UK AI Security Institute as of 2026-12-06
+  The UK prime minister offered the AI Security Institute's capabilities to other countries and will seek a G20 compact on guardrails. The EU's scientific panel chair recommended an international initiative for common requirements. Neither is a shared facility.
   - [NIST: CAISI signs frontier AI national security testing agreements with Google DeepMind, Microsoft, xAI (May 5, 2026)](https://content.govdelivery.com/accounts/USNIST/bulletins/415cadf) [118]
   - [GOV.UK: AI Safety Institute renamed AI Security Institute (Feb 14, 2025)](https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change) [119]
   - [UK AISI — Pre-deployment evaluation of OpenAI's o1 model (joint with US AISI, Dec 18, 2024)](https://www.aisi.gov.uk/blog/pre-deployment-evaluation-of-openais-o1-model) [161]
+  - [GOV.UK — Prime Minister Andy Burnham: humans must remain in control of AI (four guardrails, 'Manchester Compact'; Nov 30, 2026)](https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai) [361]
+  - [European Commission — Special meeting of the AI Scientific Panel (chair's recommendations incl. governance of internal models; updated Oct 13, 2026)](https://digital-strategy.ec.europa.eu/en/news/special-meeting-ai-scientific-panel) [363]
 - Not yet↑ EU gigafactories opening access to US firms as of 2026-10-22
   - [Simon Institute: CERN for AI: One Analogy, Many Visions (2025; page date not confirmed)](https://simoninstitute.ch/blog/post/cern-for-ai-one-analogy-many-visions) [123]
 - Emerging↓ competition between the US and allies over pre-release access reported as of 2026-10-22
@@ -406,12 +459,12 @@ Re-score quarterly, and also within two weeks of any event that changes a signpo
 [Chart: Probability of each path over time, with ranges]
 
 - A. Steering through conditions on chips and contracts 100% (100–100%)
-- B. Ad hoc levers continue (the status quo) 92% (72–97%)
-- C. Frontier labs as users and partners of national facilities 60% (34–75%)
+- B. Ad hoc levers continue (the status quo) 89% (71–97%)
+- C. Frontier labs as users and partners of national facilities 55% (32–72%)
 - D. A national-champion bargain 35% (20–52%)
-- E. A public lab spins out a company 25% (12–40%)
-- F. An AI FFRDC under an M&O contract 20% (8–35%)
-- G. The regulated circuit 15% (7–30%)
+- E. The regulated circuit 30% (10–52%)
+- F. A public lab spins out a company 20% (10–38%)
+- G. An AI FFRDC under an M&O contract 20% (8–35%)
 - H. A contestable national-champion program 12% (5–25%)
 - I. An international lab 5% (2–12%)
 
@@ -421,19 +474,45 @@ Hollow dots, dashed lines and columns marked simulated are backfilled: simulated
 
 Data table
 
-| Path | 2026-03-31 simulated | 2026-06-30 simulated | 2026-09-30 simulated | 2026-10-22 | 2026-11-12 | 2026-11-19 | 2026-11-20 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Ad hoc levers continue (the status quo) | 80% (68–90%) | 85% (75–93%) | 83% (73–92%) | 85% (75–93%) | 90% (80–96%) | 92% (72–97%) | 92% (72–97%) |
-| Steering through conditions on chips and contracts | 78% (62–88%) | 80% (65–90%) | 80% (65–90%) | 80% (65–90%) | 82% (62–92%) | 85% (65–94%) | 100% (100–100%) |
-| Frontier labs as users and partners of national facilities | 55% (40–70%) | 53% (38–68%) | 60% (45–75%) | 60% (45–75%) | 60% (45–75%) | 60% (34–75%) | 60% (34–75%) |
-| A national-champion bargain | 22% (10–38%) | 30% (15–45%) | 30% (15–45%) | 30% (15–45%) | 35% (20–52%) | 35% (20–52%) | 35% (20–52%) |
-| A public lab spins out a company | 21% (10–36%) | 22% (10–38%) | 20% (9–35%) | 25% (12–40%) | 25% (12–40%) | 25% (12–40%) | 25% (12–40%) |
-| An AI FFRDC under an M&O contract | 18% (7–33%) | 19% (8–34%) | 20% (8–35%) | 20% (8–35%) | 20% (8–35%) | 20% (8–35%) | 20% (8–35%) |
-| The regulated circuit | 15% (7–30%) | 14% (6–28%) | 15% (7–30%) | 15% (7–30%) | 15% (7–30%) | 15% (7–30%) | 15% (7–30%) |
-| A contestable national-champion program | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) |
-| An international lab | 5% (2–12%) | 5% (2–12%) | 6% (2–14%) | 5% (2–12%) | 5% (2–12%) | 5% (2–12%) | 5% (2–12%) |
+| Path | 2026-03-31 simulated | 2026-06-30 simulated | 2026-09-30 simulated | 2026-10-22 | 2026-11-12 | 2026-11-19 | 2026-11-20 | 2026-12-06 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ad hoc levers continue (the status quo) | 80% (68–90%) | 85% (75–93%) | 83% (73–92%) | 85% (75–93%) | 90% (80–96%) | 92% (72–97%) | 92% (72–97%) | 89% (71–97%) |
+| Steering through conditions on chips and contracts | 78% (62–88%) | 80% (65–90%) | 80% (65–90%) | 80% (65–90%) | 82% (62–92%) | 85% (65–94%) | 100% (100–100%) | 100% (100–100%) |
+| Frontier labs as users and partners of national facilities | 55% (40–70%) | 53% (38–68%) | 60% (45–75%) | 60% (45–75%) | 60% (45–75%) | 60% (34–75%) | 60% (34–75%) | 55% (32–72%) |
+| A national-champion bargain | 22% (10–38%) | 30% (15–45%) | 30% (15–45%) | 30% (15–45%) | 35% (20–52%) | 35% (20–52%) | 35% (20–52%) | 35% (20–52%) |
+| A public lab spins out a company | 21% (10–36%) | 22% (10–38%) | 20% (9–35%) | 25% (12–40%) | 25% (12–40%) | 25% (12–40%) | 25% (12–40%) | 20% (10–38%) |
+| An AI FFRDC under an M&O contract | 18% (7–33%) | 19% (8–34%) | 20% (8–35%) | 20% (8–35%) | 20% (8–35%) | 20% (8–35%) | 20% (8–35%) | 20% (8–35%) |
+| The regulated circuit | 15% (7–30%) | 14% (6–28%) | 15% (7–30%) | 15% (7–30%) | 15% (7–30%) | 15% (7–30%) | 15% (7–30%) | 30% (10–52%) |
+| A contestable national-champion program | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) |
+| An international lab | 5% (2–12%) | 5% (2–12%) | 6% (2–14%) | 5% (2–12%) | 5% (2–12%) | 5% (2–12%) | 5% (2–12%) | 5% (2–12%) |
 
 ## Changelog
+
+### [2026-11-20](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-20.html) → [2026-12-06](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-12-06.html)
+
+The proposals on the table now reach inside the frontier developers. On November 30 Anthropic's chief executive asked Congress for a law covering training and internal use, with outside evaluators inside the companies and a waiting period before a new model may help build its successor.[317] A Senate bill and two House drafts written in the same weeks say much the same,[328][329][331] and a task force vice chair said the White House wants to codify the September accord.[333] None of this is law. The regulated-circuit path moves from 0.15 to 0.30, with a much wider range. That is more than the signpost step alone gives (about 0.20); the point is set higher by editorial judgment, because the test can be met by several different routes over four years. The spin-out path moves from 0.25 to 0.20 because frontier developers now supply the models the national labs use,[369][374] and the path for labs as users of national facilities moves from 0.60 to 0.55 for the same reason.[371] The status-quo path moves from 0.92 to 0.89 because general rules are now proposed. No resolution test changed and no path resolved.
+
+- **E. The regulated circuit** 15% → 30% +15 pts range 7–30% → 10–52% letter G → E
+  - Not yet → Emerging↑ a statute making pre-release access mandatory (+2 evidence)
+  - Not yet → Not yet↑ a federal code of practice tied to a safe harbor (+2 evidence)
+  - new signpost Emerging↑ a federal statute or rule requiring government-assigned or licensed evaluators inside frontier developers (+6 evidence)
+  - new signpost Emerging↑ a federal statute or rule that limits internal use of a new model for AI research (a waiting period or a cap) or requires reports on how much AI research is automated (+4 evidence)
+  - new signpost Not yet↑ a state law that caps or licenses automated AI research at frontier developers (+2 evidence)
+- **C. Frontier labs as users and partners of national facilities** 60% → 55% −5 pts range 34–75% → 32–72%
+  - Emerging → Emerging↑ Lux-type public-private co-investments repeated (+1 evidence)
+  - Emerging → Emerging↑ Genesis awards moving from credits to company-led frontier-model work (+2 evidence)
+  - new signpost Happened↓ national labs obtaining frontier models as customers of the developers (subcontracts, hosted access) instead of hosting the developers' own frontier research (+3 evidence)
+- **F. A public lab spins out a company** 25% → 20% −5 pts range 12–40% → 10–38% letter E → F
+  - Emerging → Happened↓ frontier developers supplying the models the labs use (+2 evidence)
+- **B. Ad hoc levers continue (the status quo)** 92% → 89% −3 pts range 72–97% → 71–97%
+  - Emerging → Emerging↑ more firm- or model-specific federal directives or designations after 2026-10-22 (+2 evidence)
+  - Emerging → Emerging↑ the Anthropic supply-chain-risk litigation reaching rehearing or the Supreme Court (+2 evidence)
+  - Not yet → Emerging↓ a statute replacing case-by-case measures with general rules (+4 evidence)
+- **G. An AI FFRDC under an M&O contract** 20% → 20% ±0 pts letter F → G
+  - Emerging → Emerging↓ continued reliance on company-owned compute and in-kind pledges (+3 evidence)
+  - Not yet → Not yet↑ a lease for a private AI data center on federal land that states security or access terms for the government (+1 evidence)
+- **I. An international lab** 5% → 5% ±0 pts
+  - Emerging → Emerging↑ shared evaluations between CAISI and the UK AI Security Institute (+2 evidence)
 
 ### [2026-11-19](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-19.html) → [2026-11-20](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-20.html)
 
@@ -547,19 +626,20 @@ SIMULATED BACKFILL (2026-06-30, end of Q2 2026). A retrospective agent estimate 
 
 ## Snapshot history
 
-1. [2026-11-20](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-20.html)
-2. [2026-11-19](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-19.html)
-3. [2026-11-12](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-12.html)
-4. [2026-10-22](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-10-22.html)
-5. [2026-09-30](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-09-30.html) simulated backfill
-6. [2026-06-30](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-06-30.html) simulated backfill
-7. [2026-03-31](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-03-31.html) simulated backfill
+1. [2026-12-06](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-12-06.html)
+2. [2026-11-20](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-20.html)
+3. [2026-11-19](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-19.html)
+4. [2026-11-12](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-12.html)
+5. [2026-10-22](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-10-22.html)
+6. [2026-09-30](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-09-30.html) simulated backfill
+7. [2026-06-30](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-06-30.html) simulated backfill
+8. [2026-03-31](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-03-31.html) simulated backfill
 
 ---
 
 ## About this page
 
-- Cite as: Alex Pico. “Frontier labs paths tracker.” xanderpico.com, published October 22, 2026, updated November 20, 2026. https://xanderpico.com/resources/frontier-labs-paths/index.html
+- Cite as: Alex Pico. “Frontier labs paths tracker.” xanderpico.com, published October 22, 2026, updated December 6, 2026. https://xanderpico.com/resources/frontier-labs-paths/index.html
 - Tables as CSV: https://xanderpico.com/resources/frontier-labs-paths/data/table-1.csv
 - Thread: [Frontier labs as national laboratories](https://xanderpico.com/threads/frontier-labs-national-labs.md)
 - Next in this thread: [Frontier AI labs are already treated like national labs. Just not the way that counts.](https://xanderpico.com/resources/frontier-labs-newsletter/index.md)

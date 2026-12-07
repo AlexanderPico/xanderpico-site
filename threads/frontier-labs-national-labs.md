@@ -3,7 +3,7 @@ title: "Frontier labs as national laboratories"
 url: https://xanderpico.com/threads/frontier-labs-national-labs.html
 author: Alex Pico
 published: 2026-10-22
-updated: 2026-11-20
+updated: 2026-12-06
 kind: thread
 tags: ["Frontier AI labs", "National laboratories", "AI policy", "AI safety"]
 feed: https://xanderpico.com/feeds/frontier-labs-national-labs.xml
@@ -48,6 +48,6 @@ Limits: The probabilities are judgment-based estimates that can co-occur and do 
 
 ---
 
-- Cite as: Alex Pico. “Frontier labs as national laboratories.” xanderpico.com, published October 22, 2026, updated November 20, 2026. https://xanderpico.com/threads/frontier-labs-national-labs.html
+- Cite as: Alex Pico. “Frontier labs as national laboratories.” xanderpico.com, published October 22, 2026, updated December 6, 2026. https://xanderpico.com/threads/frontier-labs-national-labs.html
 - Updates for this thread: https://xanderpico.com/feeds/frontier-labs-national-labs.xml
 - Site index: https://xanderpico.com/llms.txt · connections between threads: https://xanderpico.com/site.json
