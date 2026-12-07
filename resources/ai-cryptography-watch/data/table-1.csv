@@ -5,4 +5,5 @@ Dec 2,Valsorda publishes his reading that 256-bit curves are weakened.3,Inferred
 Dec 3,"NIST promises a faster timeline for retiring older methods.8 Chrome says it will stop trusting certificate authorities' 256-bit standard-curve keys on March 15, 2027.7 Mozilla, Let's Encrypt and Cloudflare speed up their plans.16,22,23",Confirmed
 Dec 3,"An Ethereum researcher asserts, without a source, that AI found a better attack on the curve mathematics.24",Speculation
 Dec 3 to 4,Bitcoin falls 11 to 14% to a two-year low.25 Nine Bitcoin developers make new signature schemes their top priority while saying they know of no concrete attack.26,Reported
+Dec 4,"Microsoft says its Edge browser will also stop trusting certificate authorities' 256-bit standard-curve keys by March 15, 2027.27",Confirmed
 Dec 5,Anthropic and OpenAI confirm they found the weaknesses and will move their own systems by mid-2027.1,Confirmed
