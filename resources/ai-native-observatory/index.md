@@ -9,7 +9,7 @@ thread: "AI-native biology, beyond the announcements"
 thread_url: https://xanderpico.com/threads/ai-native-biotech.html
 summary: "A living record of what AI-native biotech companies said they would do, set against what their later filings say. First entries: Recursion (see its own page), Absci, Relay and Schrödinger, with a dated map of 41 companies. Work in progress."
 ---
-RESOURCE · AI-NATIVE BIOTECH · observatory · last checked 2026-12-06
+RESOURCE · AI-NATIVE BIOTECH · observatory · last checked 2026-12-07
 
 # AI-native biotech observatory
 
@@ -24,7 +24,7 @@ A map of 41 companies, plus a growing ledger of what a few of them said they wou
 Three companies so far, from their annual reports (10-K), FY2022 to FY2025, and their third-quarter 2026 reports.
 
 - Absci: 12 plans, 8 with later statements
-- Relay Therapeutics: 11 plans, 8 with later statements
+- Relay Therapeutics: 11 plans, 10 with later statements
 - Schrödinger: 12 plans, 6 with later statements
 
 ### Absci
@@ -56,8 +56,8 @@ Three companies so far, from their annual reports (10-K), FY2022 to FY2025, and 
 | RLY-2608 (zovegalisib) Phase 3 ReDiscover-2 start due: none stated | “We also intend to initiate a Phase 3 registrational study, or the ReDiscover-2 Trial, which will evaluate the safety and efficacy of RLY-2608 plus fulvestrant in PI3Kα-mutated, HR+/HER2- advanced breast cancer patients previously treated with a CDK4/6 inhibitor.” [FY2024 10-K](https://www.sec.gov/Archives/edgar/data/1812364/000095017025027756/rlay-20241231.htm), 2025-02-26 | “In the second quarter of 2025, we initiated a global Phase 3 registrational study, or the ReDiscover-2 Trial, which is designed to evaluate the safety and efficacy of zovegalisib plus fulvestrant in PI3Kα-mutated, HR+/HER2- advanced breast cancer patients previously treated with a CDK4/6 inhibitor.” [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1812364/000119312526076739/rlay-20251231.htm), 2026-02-26 My reading: No date was stated in the FY2024 plan. | done unreviewed |
 | RLY-2608 in vascular malformations due: none stated | “In connection with this program, we intend to initiate clinical development of RLY-2608 in vascular malformations.” [FY2024 10-K](https://www.sec.gov/Archives/edgar/data/1812364/000095017025027756/rlay-20241231.htm), 2025-02-26 | “In the first quarter of 2025, we initiated the global Phase 1/2 clinical trial for zovegalisib in patients with PIK3CA-related overgrowth spectrum, or PROS, and vascular anomalies driven by PIK3CA mutations, or the ReInspire Trial.” [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1812364/000119312526076739/rlay-20251231.htm), 2026-02-26 My reading: No date was stated in the FY2024 plan. | done unreviewed |
 | Relay: cash runway into 2029 due: into 2029 | “will enable us to fund our operating expenses and capital expenditure requirements into 2029” [Relay FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1812364/000119312526076739/rlay-20251231.htm), 2026-02-26 | “The company expects its current cash, cash equivalents, and investments will be sufficient to fund its operating expenses and capital expenditure requirements into 2029.” [Relay Q3 2026 press release (Nov 4)](https://finance.yahoo.com/healthcare/articles/relay-therapeutics-reports-third-quarter-210500376.html), 2026-11-04 My reading: Unchanged. | on_plan unreviewed |
-| Relay: regulatory update on 1L Phase 3 design due: by year-end 2026 | “Regulatory update to confirm design for planned Phase 3 trial in 1L endocrine-sensitive breast cancer by year-end 2026” [Relay Q3 2026 press release (Nov 4)](https://finance.yahoo.com/healthcare/articles/relay-therapeutics-reports-third-quarter-210500376.html), 2026-11-04 | No later statement matched yet. | open unreviewed |
-| Relay: ReDiscover-2 enrollment complete due: mid-2027 | “Complete enrollment of Phase 3 ReDiscover-2 trial in 2L breast cancer estimated in mid-2027” [Relay Q3 2026 press release (Nov 4)](https://finance.yahoo.com/healthcare/articles/relay-therapeutics-reports-third-quarter-210500376.html), 2026-11-04 | No later statement matched yet. | open unreviewed |
+| Relay: regulatory update on 1L Phase 3 design due: by year-end 2026 | “Regulatory update to confirm design for planned Phase 3 trial in 1L endocrine-sensitive breast cancer by year-end 2026” [Relay Q3 2026 press release (Nov 4)](https://finance.yahoo.com/healthcare/articles/relay-therapeutics-reports-third-quarter-210500376.html), 2026-11-04 | “today announced that it has completed a meeting with the U.S. Food and Drug Administration (FDA) to discuss the design of a Phase 3 trial” [Relay press release and 8-K, Dec 7 2026](https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm), 2026-12-07 My reading: Relay says it held the FDA meeting on the front-line Phase 3 design before year-end. | done unreviewed |
+| Relay: ReDiscover-2 enrollment complete due: mid-2027 | “Complete enrollment of Phase 3 ReDiscover-2 trial in 2L breast cancer estimated in mid-2027” [Relay Q3 2026 press release (Nov 4)](https://finance.yahoo.com/healthcare/articles/relay-therapeutics-reports-third-quarter-210500376.html), 2026-11-04 | “Full enrollment of Phase 3 ReDiscover-2 trial in 2L breast cancer estimated in mid-2027” [Relay press release and 8-K, Dec 7 2026](https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm), 2026-12-07 My reading: Relay repeats mid-2027 for full enrollment of ReDiscover-2. | on_plan unreviewed |
 | Relay claim: ReDiscover-2 enrollment about one year faster than benchmarks due: none stated | “approximately one year faster than recent benchmarks” [Relay Q3 2026 press release (Nov 4)](https://finance.yahoo.com/healthcare/articles/relay-therapeutics-reports-third-quarter-210500376.html), 2026-11-04 | No later statement matched yet. | open unreviewed |
 
 ### Schrödinger
@@ -79,7 +79,7 @@ Three companies so far, from their annual reports (10-K), FY2022 to FY2025, and 
 
 ## Method and limits
 
-Sources: SEC EDGAR filings and company interview transcripts (machine-made, not checked against audio). Plan selection and pairing were proposed by a language model and have not been reviewed by a person. Filings last checked 2026-12-06. Entries are corrected, added or removed as the record changes.
+Sources: SEC EDGAR filings and company interview transcripts (machine-made, not checked against audio). Plan selection and pairing were proposed by a language model and have not been reviewed by a person. Filings last checked 2026-12-07. Entries are corrected, added or removed as the record changes.
 
 ---
 
