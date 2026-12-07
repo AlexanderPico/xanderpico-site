@@ -9,7 +9,7 @@ thread: "AI-native biology, beyond the announcements"
 thread_url: https://xanderpico.com/threads/ai-native-biotech.html
 summary: "Four AI-first drug discovery companies name the same shortage, accuracy in molecule design, yet own very different labs. A plot and table of what each says, with sources. Work in progress."
 ---
-RESOURCE · AI-NATIVE BIOTECH · October 2026 · work in progress
+RESOURCE · AI-NATIVE BIOTECH · October 2026
 
 # Same shortage, different labs
 
@@ -47,7 +47,7 @@ Confidence in brackets is the reading’s confidence, not the company’s. Genes
 - Genesis Therapeutics: Latent Space podcast (2026); [Supercharging Discovery with Evan Feinberg](https://podcasts.apple.com/ee/podcast/supercharging-discovery-with-evan-feinberg/) (2023).
 - Absci, Manas AI, Recursion: conference, earnings-call and interview transcripts; page-level references are kept in the project record.
 
-Method: each company’s quoted statements were read together and sorted into a small set of categories by an automated reader, with a confidence level. Companies whose sources conflicted were placed at their most common position. Speaker identity in the transcripts is unconfirmed. This page will be updated as more sources are read and human review is added.
+Method: each company’s quoted statements were read together and sorted into a small set of categories by an automated reader, with a confidence level. Companies whose sources conflicted were placed at their most common position. Speaker identity in the transcripts is unconfirmed. Readings are as of October 2026 and have not been reviewed by a person.
 
 ---
 
