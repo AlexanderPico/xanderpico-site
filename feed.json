@@ -13,6 +13,23 @@
  ],
  "items": [
   {
+   "id": "https://xanderpico.com/resources/frontier-labs-newsletter-issue-2/index.html",
+   "url": "https://xanderpico.com/resources/frontier-labs-newsletter-issue-2/index.html",
+   "title": "Newsletter: The fight moved inside the lab",
+   "date_published": "2026-12-07T00:00:00Z",
+   "summary": "The second written issue: a lab chief, a Senate bill and a podcaster all want a say in what AI companies do with a model before release. Three answers (supervision, exposure, the national lab), and why the tracker's regulated-circuit estimate doubled. Read online.",
+   "content_text": "The second written issue: a lab chief, a Senate bill and a podcaster all want a say in what AI companies do with a model before release. Three answers (supervision, exposure, the national lab), and why the tracker's regulated-circuit estimate doubled. Read online.",
+   "tags": [
+    "newsletter",
+    "Frontier labs as national laboratories"
+   ],
+   "_thread": {
+    "id": "frontier-labs-national-labs",
+    "url": "https://xanderpico.com/threads/frontier-labs-national-labs.html",
+    "markdown": "https://xanderpico.com/threads/frontier-labs-national-labs.md"
+   }
+  },
+  {
    "id": "https://xanderpico.com/resources/ai-cryptography-watch/index.html",
    "url": "https://xanderpico.com/resources/ai-cryptography-watch/index.html",
    "title": "Tracker: AI found a weakness in everyday cryptography. Which one, and what now?",

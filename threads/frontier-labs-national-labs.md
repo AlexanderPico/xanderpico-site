@@ -3,7 +3,7 @@ title: "Frontier labs as national laboratories"
 url: https://xanderpico.com/threads/frontier-labs-national-labs.html
 author: Alex Pico
 published: 2026-10-22
-updated: 2026-12-06
+updated: 2026-12-07
 kind: thread
 tags: ["Frontier AI labs", "National laboratories", "AI policy", "AI safety"]
 feed: https://xanderpico.com/feeds/frontier-labs-national-labs.xml
@@ -33,6 +33,7 @@ Limits: The probabilities are judgment-based estimates that can co-occur and do 
 - Tracker, 2026-10-22: [Frontier labs paths tracker](https://xanderpico.com/resources/frontier-labs-paths/index.md) ([web page](https://xanderpico.com/resources/frontier-labs-paths/index.html)). Nine possible paths for how the US government and frontier AI labs might relate, each with signposts and an estimated probability of happening by 2030. A living page, revised as the picture changes.
 - Newsletter, 2026-10-22: [Frontier AI labs are already treated like national labs. Just not the way that counts.](https://xanderpico.com/resources/frontier-labs-newsletter/index.md) ([web page](https://xanderpico.com/resources/frontier-labs-newsletter/index.html)). The short written issue behind the paths tracker: what the US government does to frontier AI labs now, why it is not the national-lab contract, and where it probably goes by 2030. Read online.
 - Article, 2026-11-19: [Anthropic goes public... to stay private.](https://xanderpico.com/resources/anthropic-goes-public/index.md) ([web page](https://xanderpico.com/resources/anthropic-goes-public/index.html)). What Anthropic's final prospectus and the court record show on its first day of trading: who holds the votes, who holds the contracts and where the government's leverage sits. No government stake or seat, and listing makes the national-lab comparison less convincing.
+- Newsletter, 2026-12-07: [The fight moved inside the lab](https://xanderpico.com/resources/frontier-labs-newsletter-issue-2/index.md) ([web page](https://xanderpico.com/resources/frontier-labs-newsletter-issue-2/index.html)). The second written issue: a lab chief, a Senate bill and a podcaster all want a say in what AI companies do with a model before release. Three answers (supervision, exposure, the national lab), and why the tracker's regulated-circuit estimate doubled. Read online.
 
 ## Podcast
 
@@ -49,6 +50,6 @@ Limits: The probabilities are judgment-based estimates that can co-occur and do 
 
 ---
 
-- Cite as: Alex Pico. “Frontier labs as national laboratories.” xanderpico.com, published October 22, 2026, updated December 6, 2026. https://xanderpico.com/threads/frontier-labs-national-labs.html
+- Cite as: Alex Pico. “Frontier labs as national laboratories.” xanderpico.com, published October 22, 2026, updated December 7, 2026. https://xanderpico.com/threads/frontier-labs-national-labs.html
 - Updates for this thread: https://xanderpico.com/feeds/frontier-labs-national-labs.xml
 - Site index: https://xanderpico.com/llms.txt · connections between threads: https://xanderpico.com/site.json

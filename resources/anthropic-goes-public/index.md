@@ -104,5 +104,6 @@ Written with AI assistance. Estimates are draft estimates by the research team, 
 - Cite as: Alex Pico. “Anthropic goes public... to stay private..” xanderpico.com, published November 19, 2026. https://xanderpico.com/resources/anthropic-goes-public/index.html
 - Thread: [Frontier labs as national laboratories](https://xanderpico.com/threads/frontier-labs-national-labs.md)
 - Previous in this thread: [Frontier AI labs are already treated like national labs. Just not the way that counts.](https://xanderpico.com/resources/frontier-labs-newsletter/index.md)
+- Next in this thread: [The fight moved inside the lab](https://xanderpico.com/resources/frontier-labs-newsletter-issue-2/index.md)
 - Updates for this thread: https://xanderpico.com/feeds/frontier-labs-national-labs.xml
 - Site index: https://xanderpico.com/llms.txt · connections between threads: https://xanderpico.com/site.json
