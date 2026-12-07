@@ -638,21 +638,21 @@ The documents mostly say who writes the rules: 10 of the 12 rows answer that fro
 
 - Each row is one way AI is being checked. Each of the five questions is answered from the arrangement's own documents, with a quotation, a link and the date the page was read.
 - "Not stated" means the pages read do not say. It is shown as plainly as any other answer, and it is not a verdict.
-- The answers come from fixed lists written before any row was filled (listed below). The page does not grade, rank or total the rows, and the set of rows was chosen by hand, so counts across it are not a measurement of the field.
+- The answers come from short lists (shown below) so rows can be compared. The page does not grade, rank or total the rows, and the set of rows was chosen by hand, so counts across it are not a measurement of the field.
 
 ### Rules
 
-- Rows are added by hand and kept once added. A row's id never changes.
+- Rows are added by hand. A row is removed when its arrangement ends or stops being informative, and the questions and answer lists are revised when they no longer fit.
 - Every filled answer carries a verbatim quotation (checked by script against the saved page text), the page's address and the date it was read. Secondary sources are labeled as such and never carry a row alone.
 - Where two sources disagree, both are shown in the row's note and the conflict is not resolved by guesswork.
-- Snapshots are quarterly. Each is kept at its own address, and an earlier snapshot is never edited.
+- The page is updated when a source changes and re-read in full about once a quarter. Corrections are made in place with a dated note.
 - Compiled with AI assistance. Every quotation is checked by script against the saved text of the page it came from; the judgment calls are the choice of rows and which listed answer a quotation supports.
 
 ### Disputing a row
 
-To dispute a row, send a quotation from a primary document that contradicts it, through any of the profile links in the footer of the site's home page. A correction is added in the next snapshot with a dated note; earlier snapshots stay as they were.
+To dispute a row, send a quotation from a primary document that contradicts it, through any of the profile links in the footer of the site's home page. The row is corrected when the quotation checks out, with a dated note.
 
-The fixed answer lists
+The answer lists
 
 #### Who writes the definitions
 
