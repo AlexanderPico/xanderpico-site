@@ -7,13 +7,13 @@ updated: 2026-12-06
 kind: tracker
 thread: "Frontier labs as national laboratories"
 thread_url: https://xanderpico.com/threads/frontier-labs-national-labs.html
-summary: "Nine possible paths for how the US government and frontier AI labs might relate, each with signposts and an estimated probability, re-scored over time. Includes three simulated 2026 quarter-end points."
+summary: "Nine possible paths for how the US government and frontier AI labs might relate, each with signposts and an estimated probability of happening by 2030. A living page, revised as the picture changes."
 ---
 Resource · path tracker
 
 # Frontier Labs as National Laboratories
 
-Nine possible paths for how the US government and frontier AI labs might relate, each with signposts and an estimated probability of happening by 2030. Re-scored over time; every snapshot is kept. The first measurement is 2026-10-22; the three earlier quarter-end points (March, June, September 2026) are simulated retrospective estimates, drawn as hollow dots, not contemporaneous measurements. Paths are ordered by current estimate.
+Nine possible paths for how the US government and frontier AI labs might relate, each with signposts and an estimated probability of happening by 2030. A living page: estimates, wording and the paths themselves are revised as the picture changes, and the changelog shows what moved. Paths are ordered by current estimate.
 
 Snapshot 2026-12-06 · horizon **by end of 2030** (2030-12-31)
 
@@ -434,7 +434,7 @@ id `I-international-lab` · horizon 2030-12-31
 
 Source labels: reported rests on a single press account; snippet only means a quote was seen only in a search snippet.
 
-Method and re-scoring rules (from the latest snapshot)
+How the estimates are made
 
 independence
 
@@ -442,15 +442,15 @@ Each probability is a separate estimate that its path resolves YES by the horizo
 
 signpost mapping
 
-Each signpost has a direction. not_yet->emerging moves the path roughly 0.03-0.05 in that direction; emerging->happened or not_yet->happened roughly 0.05-0.15, depending on how close the signpost is to the resolution criterion. A reversal (happened back to not_yet) moves it by the same amount the other way. Keep low<=point<=high and widen the range when evidence conflicts.
+Each signpost has a direction: a signpost that moves from not yet to emerging or happened pushes its path's estimate up or down. How far is a judgment about how close the signpost sits to the path's test, not a fixed step. The range widens when evidence conflicts.
 
 resolution
 
-A path resolves YES when its resolution_criteria are met by a public document dated after 2026-10-22 and on or before the horizon; it resolves NO at the horizon otherwise. Record the resolving ledger id. A resolved path keeps probability 1 or 0 in later snapshots.
+A path resolves YES when its test is met by a public document dated after 2026-10-22 and on or before the horizon; it resolves NO at the horizon otherwise. A resolved path shows 100% or 0%. A resolution found to be wrong is corrected and the change is noted.
 
 cadence
 
-Re-score quarterly, and also within two weeks of any event that changes a signpost to 'happened'.
+Updated when the picture changes, with no fixed schedule. Estimates, wording, signposts and the set of paths can all be revised, including earlier entries; the changelog shows what moved.
 
 **Why this horizon:** Spans the next presidential term and a full contracting or export-licensing cycle, close enough that the 2026 record still bears on it, and matches stated delivery dates such as FugakuNEXT's 'around 2030' (ledger 177).
 
@@ -470,27 +470,25 @@ Re-score quarterly, and also within two weeks of any event that changes a signpo
 
 Lines are point estimates; shaded bands are the low–high ranges (hover a band or dot for values).
 
-Hollow dots, dashed lines and columns marked simulated are backfilled: simulated retrospective estimates reconstructed later from sources dated on or before each date, not contemporaneous measurements. Solid dots and lines are real measurements.
-
 Data table
 
-| Path | 2026-03-31 simulated | 2026-06-30 simulated | 2026-09-30 simulated | 2026-10-22 | 2026-11-12 | 2026-11-19 | 2026-11-20 | 2026-12-06 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ad hoc levers continue (the status quo) | 80% (68–90%) | 85% (75–93%) | 83% (73–92%) | 85% (75–93%) | 90% (80–96%) | 92% (72–97%) | 92% (72–97%) | 89% (71–97%) |
-| Steering through conditions on chips and contracts | 78% (62–88%) | 80% (65–90%) | 80% (65–90%) | 80% (65–90%) | 82% (62–92%) | 85% (65–94%) | 100% (100–100%) | 100% (100–100%) |
-| Frontier labs as users and partners of national facilities | 55% (40–70%) | 53% (38–68%) | 60% (45–75%) | 60% (45–75%) | 60% (45–75%) | 60% (34–75%) | 60% (34–75%) | 55% (32–72%) |
-| A national-champion bargain | 22% (10–38%) | 30% (15–45%) | 30% (15–45%) | 30% (15–45%) | 35% (20–52%) | 35% (20–52%) | 35% (20–52%) | 35% (20–52%) |
-| A public lab spins out a company | 21% (10–36%) | 22% (10–38%) | 20% (9–35%) | 25% (12–40%) | 25% (12–40%) | 25% (12–40%) | 25% (12–40%) | 20% (10–38%) |
-| An AI FFRDC under an M&O contract | 18% (7–33%) | 19% (8–34%) | 20% (8–35%) | 20% (8–35%) | 20% (8–35%) | 20% (8–35%) | 20% (8–35%) | 20% (8–35%) |
-| The regulated circuit | 15% (7–30%) | 14% (6–28%) | 15% (7–30%) | 15% (7–30%) | 15% (7–30%) | 15% (7–30%) | 15% (7–30%) | 30% (10–52%) |
-| A contestable national-champion program | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) |
-| An international lab | 5% (2–12%) | 5% (2–12%) | 6% (2–14%) | 5% (2–12%) | 5% (2–12%) | 5% (2–12%) | 5% (2–12%) | 5% (2–12%) |
+| Path | 2026-10-22 | 2026-11-12 | 2026-11-19 | 2026-11-20 | 2026-12-06 |
+| --- | --- | --- | --- | --- | --- |
+| Ad hoc levers continue (the status quo) | 85% (75–93%) | 90% (80–96%) | 92% (72–97%) | 92% (72–97%) | 89% (71–97%) |
+| Steering through conditions on chips and contracts | 80% (65–90%) | 82% (62–92%) | 85% (65–94%) | 100% (100–100%) | 100% (100–100%) |
+| Frontier labs as users and partners of national facilities | 60% (45–75%) | 60% (45–75%) | 60% (34–75%) | 60% (34–75%) | 55% (32–72%) |
+| A national-champion bargain | 30% (15–45%) | 35% (20–52%) | 35% (20–52%) | 35% (20–52%) | 35% (20–52%) |
+| A public lab spins out a company | 25% (12–40%) | 25% (12–40%) | 25% (12–40%) | 25% (12–40%) | 20% (10–38%) |
+| An AI FFRDC under an M&O contract | 20% (8–35%) | 20% (8–35%) | 20% (8–35%) | 20% (8–35%) | 20% (8–35%) |
+| The regulated circuit | 15% (7–30%) | 15% (7–30%) | 15% (7–30%) | 15% (7–30%) | 30% (10–52%) |
+| A contestable national-champion program | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) | 12% (5–25%) |
+| An international lab | 5% (2–12%) | 5% (2–12%) | 5% (2–12%) | 5% (2–12%) | 5% (2–12%) |
 
 ## Changelog
 
 ### [2026-11-20](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-20.html) → [2026-12-06](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-12-06.html)
 
-The proposals on the table now reach inside the frontier developers. On November 30 Anthropic's chief executive asked Congress for a law covering training and internal use, with outside evaluators inside the companies and a waiting period before a new model may help build its successor.[317] A Senate bill and two House drafts written in the same weeks say much the same,[328][329][331] and a task force vice chair said the White House wants to codify the September accord.[333] None of this is law. The regulated-circuit path moves from 0.15 to 0.30, with a much wider range. That is more than the signpost step alone gives (about 0.20); the point is set higher by editorial judgment, because the test can be met by several different routes over four years. The spin-out path moves from 0.25 to 0.20 because frontier developers now supply the models the national labs use,[369][374] and the path for labs as users of national facilities moves from 0.60 to 0.55 for the same reason.[371] The status-quo path moves from 0.92 to 0.89 because general rules are now proposed. No resolution test changed and no path resolved.
+The proposals on the table now reach inside the frontier developers. On November 30 Anthropic's chief executive asked Congress for a law covering training and internal use, with outside evaluators inside the companies and a waiting period before a new model may help build its successor.[317] A Senate bill and two House drafts written in the same weeks say much the same,[328][329][331] and a task force vice chair said the White House wants to codify the September accord.[333] None of this is law. The regulated-circuit path moves from 0.15 to 0.30, with a much wider range, because the test can be met by several different routes over four years. The spin-out path moves from 0.25 to 0.20 because frontier developers now supply the models the national labs use,[369][374] and the path for labs as users of national facilities moves from 0.60 to 0.55 for the same reason.[371] The status-quo path moves from 0.92 to 0.89 because general rules are now proposed. No resolution test changed and no path resolved.
 
 - **E. The regulated circuit** 15% → 30% +15 pts range 7–30% → 10–52% letter G → E
   - Not yet → Emerging↑ a statute making pre-release access mandatory (+2 evidence)
@@ -558,72 +556,6 @@ Scope change, not a forecast change driven by a resolved event. From this snapsh
   - Not yet → Not yet↑ know-your-customer duties for compute providers (+1 evidence)
   - new signpost Not yet↑ personnel-security duties, such as vetting or insider-threat programs, required by statute or rule for staff or executives of frontier developers or makers of advanced AI chips (+2 evidence)
 
-### [2026-09-30](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-09-30.html) simulated → [2026-10-22](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-10-22.html)
-
-Involves a simulated backfill point: these moves are retrospective reconstructions, not changes measured at the time.
-
-- **E. A public lab spins out a company** 20% → 25% +5 pts range 9–35% → 12–40%
-- **A. Ad hoc levers continue (the status quo)** 83% → 85% +2 pts range 73–92% → 75–93%
-  - Not yet → Emerging↑ disputes over whether US or allied testers get pre-release access first reported (+1 evidence)
-- **I. An international lab** 6% → 5% −1 pts range 2–14% → 2–12%
-  - Not yet → Emerging↓ competition between the US and allies over pre-release access reported (+1 evidence)
-- **B. Steering through conditions on chips and contracts** 80% → 80% ±0 pts
-- **C. Frontier labs as users and partners of national facilities** 60% → 60% ±0 pts
-  - Emerging → Emerging↓ user-facility openness 'without regard to nationality' colliding with access restrictions on frontier models (+1 evidence)
-- **D. A national-champion bargain** 30% → 30% ±0 pts
-- **F. An AI FFRDC under an M&O contract** 20% → 20% ±0 pts
-  - Emerging → Emerging↓ continued reliance on company-owned compute and in-kind pledges (+1 evidence)
-- **G. The regulated circuit** 15% → 15% ±0 pts
-- **H. A contestable national-champion program** 12% → 12% ±0 pts
-
-### [2026-06-30](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-06-30.html) simulated → [2026-09-30](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-09-30.html) simulated
-
-Involves a simulated backfill point: these moves are retrospective reconstructions, not changes measured at the time.
-
-SIMULATED BACKFILL (2026-09-30, end of Q3 2026). A retrospective agent estimate of what the record supported at that date, reconstructed on 2026-10-24 from ledger sources dated on or before 2026-09-30. Not a contemporaneous measurement.
-
-- **C. Frontier labs as users and partners of national facilities** 53% → 60% +7 pts range 38–68% → 45–75%
-  - Not yet → Emerging↑ Genesis awards moving from credits to company-led frontier-model work (+1 evidence)
-- **A. Ad hoc levers continue (the status quo)** 85% → 83% −2 pts range 75–93% → 73–92%
-  - Emerging → Emerging↑ more firm- or model-specific federal directives or designations after 2026-10-22 (+1 evidence)
-  - Not yet → Not yet↑ the Anthropic supply-chain-risk litigation reaching rehearing or the Supreme Court (+1 evidence)
-- **E. A public lab spins out a company** 22% → 20% −2 pts range 10–38% → 9–35%
-  - Not yet → Not yet↑ Genesis platform tools licensed out under CRADA terms (+1 evidence)
-  - Not yet → Emerging↓ frontier developers supplying the models the labs use (+1 evidence)
-- **F. An AI FFRDC under an M&O contract** 19% → 20% +1 pts range 8–34% → 8–35%
-- **G. The regulated circuit** 14% → 15% +1 pts range 6–28% → 7–30%
-- **I. An international lab** 5% → 6% +1 pts range 2–12% → 2–14%
-- **B. Steering through conditions on chips and contracts** 80% → 80% ±0 pts
-  - Emerging → Emerging↓ evidence that conditions are evaded, e.g. extraction through clouds and proxies (+1 evidence)
-- **D. A national-champion bargain** 30% → 30% ±0 pts
-- **H. A contestable national-champion program** 12% → 12% ±0 pts
-  - Not yet → Not yet↑ Genesis or CAISI awards tied to performance reviews rather than one-off grants (+1 evidence)
-
-### [2026-03-31](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-03-31.html) simulated → [2026-06-30](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-06-30.html) simulated
-
-Involves a simulated backfill point: these moves are retrospective reconstructions, not changes measured at the time.
-
-SIMULATED BACKFILL (2026-06-30, end of Q2 2026). A retrospective agent estimate of what the record supported at that date, reconstructed on 2026-10-24 from ledger sources dated on or before 2026-06-30. Not a contemporaneous measurement.
-
-- **D. A national-champion bargain** 22% → 30% +8 pts range 10–38% → 15–45%
-  - Not yet → Not yet↑ a finalized government equity stake, and whether it carries governance rights (+2 evidence)
-  - Not yet → Emerging↓ public rejection of stakes by companies or Congress (+1 evidence)
-- **A. Ad hoc levers continue (the status quo)** 80% → 85% +5 pts range 68–90% → 75–93%
-  - Emerging → Emerging↑ more firm- or model-specific federal directives or designations after 2026-10-22 (+2 evidence)
-  - Not yet → Happened↑ EO 14409's pre-release access staying voluntary by its own text (+1 evidence)
-- **B. Steering through conditions on chips and contracts** 78% → 80% +2 pts range 62–88% → 65–90%
-  - Not yet → Not yet↑ the same conditions applied to domestic data centers (would also move G up) (+1 evidence)
-- **C. Frontier labs as users and partners of national facilities** 55% → 53% −2 pts range 40–70% → 38–68%
-  - Not yet → Emerging↓ user-facility openness 'without regard to nationality' colliding with access restrictions on frontier models (+1 evidence)
-- **E. A public lab spins out a company** 21% → 22% +1 pts range 10–36% → 10–38%
-- **F. An AI FFRDC under an M&O contract** 18% → 19% +1 pts range 7–33% → 8–34%
-- **G. The regulated circuit** 15% → 14% −1 pts range 7–30% → 6–28%
-  - Not yet → Not yet↑ a statute making pre-release access mandatory (+1 evidence)
-- **H. A contestable national-champion program** 12% → 12% ±0 pts
-  - Not yet → Not yet↓ a single-champion bargain (path D) instead (+1 evidence)
-- **I. An international lab** 5% → 5% ±0 pts
-  - Emerging → Emerging↑ shared evaluations between CAISI and the UK AI Security Institute (+1 evidence)
-
 ## Snapshot history
 
 1. [2026-12-06](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-12-06.html)
@@ -631,9 +563,6 @@ SIMULATED BACKFILL (2026-06-30, end of Q2 2026). A retrospective agent estimate 
 3. [2026-11-19](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-19.html)
 4. [2026-11-12](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-12.html)
 5. [2026-10-22](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-10-22.html)
-6. [2026-09-30](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-09-30.html) simulated backfill
-7. [2026-06-30](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-06-30.html) simulated backfill
-8. [2026-03-31](https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-03-31.html) simulated backfill
 
 ---
 

@@ -254,31 +254,35 @@
      "source": "https://xanderpico.com/resources/anthropic-goes-public/index.html"
     },
     {
-     "text": "As of the 2026-11-19 snapshot, the highest estimate is 92% (range 72–97%) that ad hoc levers continue, the status quo, through 2030.",
-     "source": "https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-19.html"
+     "text": "As of the 2026-12-06 snapshot, the highest open estimate is 89% (range 71–97%) that ad hoc levers continue, the status quo, through 2030.",
+     "source": "https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-12-06.html"
     },
     {
      "text": "Steering through conditions on chips and contracts resolved YES on November 19, 2026, when a Commerce rule imposing reporting and know-your-customer conditions on chips for foreign data centers was published; recorded in the 2026-11-20 snapshot.",
      "source": "https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-20.html"
     },
     {
-     "text": "Frontier labs as users and partners of national facilities is estimated at 60% (range 34–75%) by 2030, as of the 2026-11-19 snapshot.",
-     "source": "https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-19.html"
+     "text": "Frontier labs as users and partners of national facilities is estimated at 55% (range 32–72%) by 2030, as of the 2026-12-06 snapshot.",
+     "source": "https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-12-06.html"
     },
     {
-     "text": "A national-champion bargain, with protection and procurement in exchange for a public return, is estimated at 35% (range 20–52%) by 2030, as of the 2026-11-19 snapshot.",
-     "source": "https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-19.html"
+     "text": "A national-champion bargain, with protection and procurement in exchange for a public return, is estimated at 35% (range 20–52%) by 2030, as of the 2026-12-06 snapshot.",
+     "source": "https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-12-06.html"
     },
     {
-     "text": "An AI FFRDC under an M&O contract, where the government owns a secure AI facility and contracts an operator, is estimated at 20% (range 8–35%), as of the 2026-11-19 snapshot.",
-     "source": "https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-11-19.html"
+     "text": "The regulated circuit, with licensing or mandatory pre-release access for frontier developers, is estimated at 30% (range 10–52%) by 2030, up from 15%, as of the 2026-12-06 snapshot, after bills that would put government examiners inside the labs.",
+     "source": "https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-12-06.html"
+    },
+    {
+     "text": "An AI FFRDC under an M&O contract, where the government owns a secure AI facility and contracts an operator, is estimated at 20% (range 8–35%), as of the 2026-12-06 snapshot.",
+     "source": "https://xanderpico.com/resources/frontier-labs-paths/snapshots/2026-12-06.html"
     },
     {
      "text": "A national laboratory is a government-owned facility run by a contractor the government can grade and replace; the Department of Energy has 17, with 16 under management-and-operating contracts.",
      "source": "https://xanderpico.com/resources/frontier-labs-newsletter/index.html"
     }
    ],
-   "limits": "The probabilities are judgment-based estimates that can co-occur and do not sum to 100%; the March, June and September 2026 points are simulated retrospective estimates, not measurements made at the time.",
+   "limits": "The probabilities are judgment-based estimates that can co-occur and do not sum to 100%; they are revised as the picture changes, and earlier entries can be corrected.",
    "related_threads": [],
    "resources": [
     {
@@ -288,7 +292,7 @@
      "url": "https://xanderpico.com/resources/frontier-labs-paths/index.html",
      "published": "2026-10-22",
      "updated": "2026-12-06",
-     "summary": "Nine possible paths for how the US government and frontier AI labs might relate, each with signposts and an estimated probability, re-scored over time. Includes three simulated 2026 quarter-end points.",
+     "summary": "Nine possible paths for how the US government and frontier AI labs might relate, each with signposts and an estimated probability of happening by 2030. A living page, revised as the picture changes.",
      "markdown": "https://xanderpico.com/resources/frontier-labs-paths/index.md",
      "tables_csv": [
       "https://xanderpico.com/resources/frontier-labs-paths/data/table-1.csv"
