@@ -1,6 +1,6 @@
 Chance,Scenario,What it means for R1 and K1,
-55%,,All 256-bit curves are weaker by size. Larger curves hold for now.,No difference in strength. R1 is the bigger job because far more depends on it.
+60% was 55% until Dec 9,,All 256-bit curves are weaker by size. Larger curves hold for now.,No difference in strength. R1 is the bigger job because far more depends on it.
 12%,,"A curve weakness that is broader or still improving. Larger curves are eroded too, or the cost keeps falling fast.",Both hit. Larger-curve stopgaps fail early.
 5%,,"A weakness in how R1 and its sister curves were built that spares K1, with no sign of intent.",R1 worse than K1.
 1%,,A deliberate backdoor in R1 is demonstrated.,R1 compromised by design; K1 untouched.
-27%,,"Mainly something else, such as RSA or older methods, or a milder result. Curves were listed as a precaution.",Neither curve is the main story.
+22% was 27% until Dec 9,,"Mainly something else, such as RSA or older methods, or a milder result. Curves were listed as a precaution.",Neither curve is the main story.

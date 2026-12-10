@@ -1,10 +1,11 @@
 2026,Event,Status
-Oct 16,"Anthropic publishes the seed finding; the bounty is paid.6,11",Confirmed
-Dec 2,"NSA advisory and three-agency statement. A group of large technology companies backs the guidance.16,2,24",Confirmed
+Oct 16,"Anthropic publishes the seed finding; the bounty is paid.6,12",Confirmed
+Dec 2,"NSA advisory and three-agency statement. A group of large technology companies backs the guidance.17,2,25",Confirmed
 Dec 2,Valsorda publishes his reading that 256-bit curves are weakened.3,Inferred
-Dec 3,"NIST promises a faster timeline for retiring older methods.8 Chrome says it will stop trusting certificate authorities' 256-bit standard-curve keys on March 15, 2027.7 Mozilla, Let's Encrypt and Cloudflare speed up their plans.18,25,26",Confirmed
-Dec 3,"An Ethereum researcher asserts, without a source, that AI found a better attack on the curve mathematics.27",Speculation
-Dec 3 to 4,Bitcoin falls 11 to 14% to a two-year low.28 Nine Bitcoin developers make new signature schemes their top priority while saying they know of no concrete attack.29,Reported
-Dec 4,"Microsoft says its Edge browser will also stop trusting certificate authorities' 256-bit standard-curve keys by March 15, 2027.30",Confirmed
+Dec 3,"NIST promises a faster timeline for retiring older methods.8 Chrome says it will stop trusting certificate authorities' 256-bit standard-curve keys on March 15, 2027.7 Mozilla, Let's Encrypt and Cloudflare speed up their plans.19,26,27",Confirmed
+Dec 3,"An Ethereum researcher asserts, without a source, that AI found a better attack on the curve mathematics.28",Speculation
+Dec 3 to 4,Bitcoin falls 11 to 14% to a two-year low.29 Nine Bitcoin developers make new signature schemes their top priority while saying they know of no concrete attack.30,Reported
+Dec 4,"Microsoft says its Edge browser will also stop trusting certificate authorities' 256-bit standard-curve keys by March 15, 2027.31",Confirmed
 Dec 5,Anthropic and OpenAI confirm they found the weaknesses and will move their own systems by mid-2027.1,Confirmed
-Dec 6 to 9,"Nearly 400 security leaders publish a ""champions of calm"" statement urging faster migration without alarm;9 Schneier writes in The Guardian that the elliptic-curve attack is not yet practical, and that a Shanghai lab has published a report on AI-discovered breaks of other schemes.10,31",Inferred
+Dec 6 to 9,"Nearly 400 security leaders publish a ""champions of calm"" statement urging faster migration without alarm;9 Schneier writes in The Guardian that the elliptic-curve attack is not yet practical, and that a Shanghai lab has published a report on AI-discovered breaks of other schemes.10,32",Inferred
+Dec 9,"The Times reports that Anthropic told a briefing that cracking elliptic-curve cryptography would cost ""hundreds of millions to billions"" and was ""a real possibility"", with no quantum computer needed. Anthropic also barred Claude users from developing new methods to break widely used cryptography.11",Reported
