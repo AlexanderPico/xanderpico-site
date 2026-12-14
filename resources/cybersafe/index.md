@@ -59,7 +59,7 @@ AI can help skilled attackers inspect code and adapt known attacks against login
 
 **Best defence:** update software you control. If a provider reports a breach, use its official notice, review account changes, and distrust breach-related “support.”
 
-## You AI buddy needs limits too
+## Your AI buddy needs limits too
 
 Do not connect a general AI assistant to a password vault or financial account. Avoid broad unattended access to email or a logged-in browser. Never upload password exports, recovery codes, private keys, identity documents, or a complete browser profile. Prefer one task, limited access, and approval before sending, deleting, buying, or changing security settings.
 
