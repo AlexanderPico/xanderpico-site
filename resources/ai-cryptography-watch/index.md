@@ -9,7 +9,7 @@ thread: "Passwords in the Age of AI"
 thread_url: https://xanderpico.com/threads/passwords-in-the-age-of-ai.html
 summary: "Two AI labs say their models found flaws in the mathematics behind some everyday cryptography, and have not said which. What is confirmed, what experts infer, working odds on the main outcomes, and steps for individuals, institutions and governments. Revised as news arrives."
 ---
-TRACKER · PASSWORDS IN THE AGE OF AI · Facts as of December 12, 2026
+TRACKER · PASSWORDS IN THE AGE OF AI · Facts as of December 14, 2026
 
 # AI found a weakness in everyday cryptography. Which one, and what now?
 
@@ -91,11 +91,11 @@ Speculation The most discussed guess is a faster "cube-root" attack. It would cu
 | Dec 6 to 9 | Nearly 400 security leaders publish a "champions of calm" statement urging faster migration without alarm;[9](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s9) Schneier writes in The Guardian that the elliptic-curve attack is not yet practical, and that a Shanghai lab has published a report on AI-discovered breaks of other schemes.[10](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s10),[32](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s32) | Inferred |
 | Dec 9 | The Times reports that Anthropic told a briefing that cracking elliptic-curve cryptography would cost "hundreds of millions to billions" and was "a real possibility", with no quantum computer needed. Anthropic also barred Claude users from developing new methods to break widely used cryptography.[11](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s11) | Reported |
 | Dec 7 to 9 | Ten Bitcoin developers, including Pieter Wuille and Matt Corallo, publish a design for a new Bitcoin output type built on the hash-based SHRINCS scheme with a larger-curve option, leaving out Bitcoin's own 256-bit curve: "Confidence in one of these assumptions, secp256k1's ECDLP, seems to be eroding today."[33](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s33) A research preprint claims a faster general method for elliptic-curve discrete logarithms, built on an OpenAI result, but its own authors put the crossover with today's attacks "far beyond the group sizes of deployed curves such as NIST P-256".[34](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s34) | Reported |
-| Dec 10 | Apple's root program says P-256 certificate-authority keys must stop signing subscriber certificates on January 15, 2027 and will be blocked on March 15; Mozilla says Firefox will stop trusting them on March 15.[5](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s5) A House Homeland Security subcommittee hearing is told that AI-assisted research "narrowed the margin of safety for certain encryption algorithms, though officials do not see an immediate, widespread threat".[35](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s35) | Confirmed |
+| Dec 10 | Apple's root program says P-256 certificate-authority keys must stop signing subscriber certificates on January 15, 2027 and will be blocked on March 15; Mozilla says Firefox will stop trusting them on March 15.[5](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s5) A House Homeland Security subcommittee hearing is told that AI-assisted research "narrowed the margin of safety for certain encryption algorithms, though officials do not see an immediate, widespread threat".[35](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s35) Google says Android "is working to follow similar timelines" for moving off those certificate-authority keys, and tells app developers to "strongly consider migrating server keys off ECDSA P-256 as well".[36](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s36) | Confirmed |
 
 ## 2. Scenarios and probabilities
 
-My reading Every percentage in this section is an estimate made for this page, current as of December 12, 2026. None is a measured or sourced figure. They are meant to be argued with, and they move when the evidence does. The anchors I used are listed at the end of the section.
+My reading Every percentage in this section is an estimate made for this page, current as of December 14, 2026. None is a measured or sourced figure. They are meant to be argued with, and they move when the evidence does. The anchors I used are listed at the end of the section.
 
 ### What the undisclosed finding turns out to be
 
@@ -119,7 +119,7 @@ Each row is its own yes-or-no question. The rows do not sum.
 | 80% |  | It is officially named by the end of 2027. |
 | 45% |  | The full method is published by the end of 2027. |
 | 40% |  | Someone outside the two US labs announces the same discovery by the end of 2027. |
-| 35% |  | A public elliptic-curve challenge of 131 bits or more is solved by the end of 2027. The record is about 117 bits.[36](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s36) |
+| 35% |  | A public elliptic-curve challenge of 131 bits or more is solved by the end of 2027. The record is about 117 bits.[37](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s37) |
 | 8% |  | A real 256-bit key on R1 or K1 is publicly shown to have been recovered by the end of 2027. |
 | 85% was 80% until Dec 10 |  | Chrome's March 15, 2027 cut-off for R1 certificate-authority keys holds or moves earlier. Apple, Microsoft Edge and Firefox have now set the same date, and Apple's is earlier for the authorities themselves. |
 
@@ -155,13 +155,13 @@ One risk cannot be observed from outside. I put at about 20% the chance that at 
 
 ### What these estimates lean on
 
-- **Betting markets, one snapshot on December 6.** Polymarket gave 57.5% that the finding is confirmed as an elliptic-curve weakness by March 31, 2027, and 30% that Bitcoin's curve is "broken" by the end of 2027 on very thin trading and a loose definition.37,38 I am below the market on both.
-- **History is usually slow.** The SHA-1 hash went from theoretical attack in 2005 to a real collision in 2017.39 MD5 took about four years from full break to a forged certificate.40
-- **History is sometimes instant.** A post-quantum candidate, SIKE, was broken outright in 2022 on a single computer in about an hour.41
-- **Published math is far from real key sizes.** A preprint posted to the main cryptography archive claims a faster classical method for elliptic-curve discrete logarithms, but it depends on an unconfirmed OpenAI result.42 A news report counts it as the third such claim in a month and says none has shown an advantage at the key sizes in use.43 A newer preprint by a German university group claims a genuinely general faster method, but its authors state the crossover with today's attacks lies "far beyond the group sizes of deployed curves such as NIST P-256, NIST P-521, and Ed25519".34
-- **The public record is far away.** The largest elliptic-curve problem publicly solved is about 117 bits.36
+- **Betting markets, one snapshot on December 6.** Polymarket gave 57.5% that the finding is confirmed as an elliptic-curve weakness by March 31, 2027, and 30% that Bitcoin's curve is "broken" by the end of 2027 on very thin trading and a loose definition.38,39 I am below the market on both.
+- **History is usually slow.** The SHA-1 hash went from theoretical attack in 2005 to a real collision in 2017.40 MD5 took about four years from full break to a forged certificate.41
+- **History is sometimes instant.** A post-quantum candidate, SIKE, was broken outright in 2022 on a single computer in about an hour.42
+- **Published math is far from real key sizes.** A preprint posted to the main cryptography archive claims a faster classical method for elliptic-curve discrete logarithms, but it depends on an unconfirmed OpenAI result.43 A news report counts it as the third such claim in a month and says none has shown an advantage at the key sizes in use.44 A newer preprint by a German university group claims a genuinely general faster method, but its authors state the crossover with today's attacks lies "far beyond the group sizes of deployed curves such as NIST P-256, NIST P-521, and Ed25519".34
+- **The public record is far away.** The largest elliptic-curve problem publicly solved is about 117 bits.37
 - **Official wording.** "No immediate and widespread threat" fits an attack that is real but expensive.2
-- **A reported price tag.** Anthropic's researchers put a break of elliptic-curve cryptography at "hundreds of millions to billions" for a state, and called it "a real possibility", per the Times. Out of reach of ordinary attackers, within reach of nations.11 A security vendor's analysis, citing cryptographers not involved in the research, puts the starting cost of an attack at about $10 million — an order of magnitude below the reported range, so the cost is not yet settled.44 The Times also reports the labs warned China was likely close to the same discovery.45
+- **A reported price tag.** Anthropic's researchers put a break of elliptic-curve cryptography at "hundreds of millions to billions" for a state, and called it "a real possibility", per the Times. Out of reach of ordinary attackers, within reach of nations.11 A security vendor's analysis, citing cryptographers not involved in the research, puts the starting cost of an attack at about $10 million — an order of magnitude below the reported range, so the cost is not yet settled.45 The Times also reports the labs warned China was likely close to the same discovery.46
 - **AI cryptanalysis is moving broadly.** A Shanghai lab with openly downloadable models has published a report describing "several new AI-discovered cryptanalytic attacks", though a review of the report says "none of the targets are standardized, in-use cryptography".10,32
 - **Why not higher for a backdoor.** The October finding, and the labs' statement that the weakness lies in the mathematics.6,1
 
@@ -171,89 +171,89 @@ Most of these steps hold up under every scenario above, because they are the sam
 
 ### Individuals
 
-1. **Turn on automatic updates** for your phone, computer and browser. New algorithms arrive through updates.46,3
+1. **Turn on automatic updates** for your phone, computer and browser. New algorithms arrive through updates.47,3
 2. **Plan to replace devices that no longer receive updates.** They cannot be switched to new algorithms. My reading
-3. **Keep your passkeys and security keys.** Do not go back to texted or app codes; phishing remains the larger everyday risk. Keep two keys enrolled, and expect to re-enroll when services offer a newer algorithm. This is one engineer's analysis; I found no official consumer guidance.47 One password manager has been creating post-quantum passkeys where a site accepts them since October, and says existing passkeys are safe and will be upgraded without you doing anything.48
-4. **For sensitive conversations, use a messaging app that has confirmed post-quantum protection.** Signal and iMessage have it when updated.46
-5. **If you hold cryptocurrency, do not rush.** One prominent researcher says holders under $10 million need not act yet, and Solana's foundation says no action is needed today.28,49 Follow your wallet maker's instructions when a migration is announced.
+3. **Keep your passkeys and security keys.** Do not go back to texted or app codes; phishing remains the larger everyday risk. Keep two keys enrolled, and expect to re-enroll when services offer a newer algorithm. This is one engineer's analysis; I found no official consumer guidance.48 One password manager has been creating post-quantum passkeys where a site accepts them since October, and says existing passkeys are safe and will be upgraded without you doing anything.49
+4. **For sensitive conversations, use a messaging app that has confirmed post-quantum protection.** Signal and iMessage have it when updated.47
+5. **If you hold cryptocurrency, do not rush.** One prominent researcher says holders under $10 million need not act yet, and Solana's foundation says no action is needed today.28,50 Follow your wallet maker's instructions when a migration is announced.
 6. **Treat any urgent "move your funds now" or "re-secure your account" message as a likely scam.** My reading
 
 ### Institutions
 
-1. **List where 256-bit curves are used:** web connections, certificates, server login, software signing, login tokens, devices. Finding such a key does not mean it has been compromised.17,50
+1. **List where 256-bit curves are used:** web connections, certificates, server login, software signing, login tokens, devices. Finding such a key does not mean it has been compromised.17,51
 2. **Fix key agreement first.** Turn on the hybrid method that pairs an existing curve with a post-quantum one. Where that is unavailable, prefer the larger P-384 curve.17,19
-3. **Check certificate chains before March 15, 2027.** Chrome, Edge and Firefox will reject any chain containing a certificate authority's 256-bit standard-curve key, and Chrome warns the date may move earlier. Apple blocks those authority keys the same day and requires them to stop signing from January 15, 2027, so the practical deadline for many sites is sooner. Automate renewal so certificates can be swapped quickly.51,19,5
-4. **Ask for larger keys by default:** 384-bit curves or 3072-bit RSA, until post-quantum certificates are available.52
-5. **Plan to re-sign software and firmware,** and make sure verifiers stop accepting the old key. Rotating the key alone is not enough.17,47
-6. **Keep keys inside hardware.** Cloud key services and most hardware security modules can switch to a larger key type. Older chips and existing security keys limited to one 256-bit curve need a replacement plan.47
-7. **If your site offers passkey login, plan that change too.** OWASP, a security standards body, now treats the 256-bit standard curve as broken for passkeys: it says to stop offering P-256 and EdDSA for new sign-ups wherever a tested replacement exists, and to stop accepting them by December 31, 2027. Offer the post-quantum ML-DSA first, with the larger P-384 curve as a stopgap.53
-8. **Test before swapping.** Changing certificates or server keys untested can break clients and automated processes.50
-9. **If you run blockchain systems,** list the contracts that verify 256-bit curve signatures, including passkey wallets, and track each network's migration dates.49 My reading
+3. **Check certificate chains before March 15, 2027.** Chrome, Edge and Firefox will reject any chain containing a certificate authority's 256-bit standard-curve key, and Chrome warns the date may move earlier. Apple blocks those authority keys the same day and requires them to stop signing from January 15, 2027, so the practical deadline for many sites is sooner. Automate renewal so certificates can be swapped quickly.52,19,5
+4. **Ask for larger keys by default:** 384-bit curves or 3072-bit RSA, until post-quantum certificates are available.53
+5. **Plan to re-sign software and firmware,** and make sure verifiers stop accepting the old key. Rotating the key alone is not enough.17,48
+6. **Keep keys inside hardware.** Cloud key services and most hardware security modules can switch to a larger key type. Older chips and existing security keys limited to one 256-bit curve need a replacement plan.48
+7. **If your site offers passkey login, plan that change too.** OWASP, a security standards body, now treats the 256-bit standard curve as broken for passkeys: it says to stop offering P-256 and EdDSA for new sign-ups wherever a tested replacement exists, and to stop accepting them by December 31, 2027. Offer the post-quantum ML-DSA first, with the larger P-384 curve as a stopgap.54
+8. **Test before swapping.** Changing certificates or server keys untested can break clients and automated processes.51
+9. **If you run blockchain systems,** list the contracts that verify 256-bit curve signatures, including passkey wallets, and track each network's migration dates.50 My reading
 
 ### Governments
 
 1. **Carry out the six NSA actions in order:** inventory, modernize web connections, stand up new certificate roots, replace certificates and signing, update software, and isolate what cannot be upgraded.17
 2. **Use larger keys as a bridge,** P-384 or 3072-bit RSA, on the way to the post-quantum methods ML-KEM and ML-DSA.17
-3. **Publish revised retirement dates quickly.** NIST has promised a "more aggressive" timeline; today's dates are still 2030 and 2035.8,54 Industry plans to these dates.
+3. **Publish revised retirement dates quickly.** NIST has promised a "more aggressive" timeline; today's dates are still 2030 and 2035.8,55 Industry plans to these dates.
 4. **Protect long-lived secrets first,** since traffic recorded today can be decrypted later.13,3
-5. **Plan reissue of identity credentials.** US federal ID cards allow the 256-bit standard curve, so cards and readers need a path to larger keys.55 My reading
-6. **Coordinate with allies.** Several other governments issued statements without changing any deadline; the UK kept its 2031 priority date.56,57
-7. **Set a disclosure plan.** Defenders outside the briefings, including a major browser maker, are prioritizing without knowing what was found.19 A reported request that labs pause this research is unconfirmed.58 My reading
+5. **Plan reissue of identity credentials.** US federal ID cards allow the 256-bit standard curve, so cards and readers need a path to larger keys.56 My reading
+6. **Coordinate with allies.** Several other governments issued statements without changing any deadline; the UK kept its 2031 priority date.57,58
+7. **Set a disclosure plan.** Defenders outside the briefings, including a major browser maker, are prioritizing without knowing what was found.19 A reported request that labs pause this research is unconfirmed.59 My reading
 
 ### Where the experts disagree on the remedy
 
 - **Bigger curves or new mathematics?** One view is that if the attack is the guessed one, moving to 384-bit curves is enough, and a jump to purely post-quantum methods is hasty.21 The other is that larger curves are only a stopgap because "attacks only get better".3
-- **New methods alone, or paired with old?** The NSA's own standard specifies post-quantum methods alone. Many cryptographers want a classical method kept alongside in case the newer mathematics also weakens.59,18
-- **How fast?** The NSA says immediately and Chrome set a three-month deadline, while the UK kept its existing timetable.13,51,57
+- **New methods alone, or paired with old?** The NSA's own standard specifies post-quantum methods alone. Many cryptographers want a classical method kept alongside in case the newer mathematics also weakens.60,18
+- **How fast?** The NSA says immediately and Chrome set a three-month deadline, while the UK kept its existing timetable.13,52,58
 
 ## 4. Signals to watch
 
 - **NIST's revised timeline.** Which methods it retires first will come close to naming what is affected.8
 - **A solved public challenge.** One skeptic notes the labs could prove a practical attack by solving a standing elliptic-curve challenge, and have not.21
-- **Chrome's date moving.** Earlier, or widened to websites' own keys, would signal rising concern.51
+- **Chrome's date moving.** Earlier, or widened to websites' own keys, would signal rising concern.52
 - **A second, independent discovery,** especially from outside the United States or from an openly available model.
-- **The December 10 House hearing** happened as scheduled. Its witnesses came from industry and policy groups, not the labs or the NSA, and the written testimony I read matched the official line: a narrowed margin of safety, no immediate widespread threat.60,35 Watch for a hearing with lab or agency witnesses.
-- **Statements from hardware makers.** As of one December 5 review, none had responded.47
-- **Passkeys changing algorithm.** A password manager already creates post-quantum passkeys where sites accept them,48 and OWASP has set retirement dates for P-256 passkey logins.53 Watch for Apple's and Google's platforms following, and for sites asking users to re-enroll.
+- **The December 10 House hearing** happened as scheduled. Its witnesses came from industry and policy groups, not the labs or the NSA, and the written testimony I read matched the official line: a narrowed margin of safety, no immediate widespread threat.61,35 Watch for a hearing with lab or agency witnesses.
+- **Statements from hardware makers.** As of one December 5 review, none had responded.48
+- **Passkeys changing algorithm.** A password manager already creates post-quantum passkeys where sites accept them,49 and OWASP has set retirement dates for P-256 passkey logins.54 Watch for Apple's and Google's platforms following, and for sites asking users to re-enroll.
 
 ## 5. Background: the two best-known 256-bit curves, R1 and K1
 
-A "curve" here is a fixed set of numbers that software uses to make digital signatures and to agree on secret keys. It is not an encryption scheme. R1 and K1 were published side by side by the same industry group as its two 256-bit options, and were rated equally strong.61,62 The "r" stands for "verifiably random" numbers and the "k" for a Koblitz curve, a type built for speed.61
+A "curve" here is a fixed set of numbers that software uses to make digital signatures and to agree on secret keys. It is not an encryption scheme. R1 and K1 were published side by side by the same industry group as its two 256-bit options, and were rated equally strong.62,63 The "r" stands for "verifiably random" numbers and the "k" for a Koblitz curve, a type built for speed.62
 
 The difference that matters now is reach. If the weakness depends on curve size, both are affected equally. R1 is far harder to replace because so much more depends on it.
 
 |  | R1 | K1 |
 | --- | --- | --- |
-| **Other names** | secp256r1, NIST P-256, prime256v1[63](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s63) | secp256k1 |
-| **Adopted by** | The US standards agency NIST and the banking standard ANSI X9.62; chosen by the NSA for government use in 2005[61](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s61),[16](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s16) | The industry group SECG only; NIST did not pick it up[61](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s61) |
-| **How its numbers were chosen** | From a 160-bit seed supplied by the NSA with no explanation[6](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s6),[61](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s61) | Small fixed constants with no seed; the equation is y² = x³ + 7[61](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s61),[64](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s64) |
-| **Rated strength** | 128-bit[61](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s61) | 128-bit[61](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s61),[62](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s62) |
-| **US government status** | NIST-recommended. The NSA stopped allowing it for national security systems in 2016, requiring the larger P-384, and gave a "higher standard" as its reason[65](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s65),[66](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s66) | Not recommended; allowed only "for blockchain-related applications"[62](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s62) |
-| **Main home** | The web, phones, identity cards, passkeys | Bitcoin, Ethereum and similar systems[67](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s67),[68](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s68) |
-| **Long-running doubt** | The unexplained seed left room to suspect the NSA had steered the choice[16](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s16) | Fewer choices to steer; one independent review rates it "somewhat rigid" against R1's "manipulatable"[69](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s69) |
+| **Other names** | secp256r1, NIST P-256, prime256v1[64](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s64) | secp256k1 |
+| **Adopted by** | The US standards agency NIST and the banking standard ANSI X9.62; chosen by the NSA for government use in 2005[62](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s62),[16](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s16) | The industry group SECG only; NIST did not pick it up[62](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s62) |
+| **How its numbers were chosen** | From a 160-bit seed supplied by the NSA with no explanation[6](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s6),[62](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s62) | Small fixed constants with no seed; the equation is y² = x³ + 7[62](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s62),[65](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s65) |
+| **Rated strength** | 128-bit[62](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s62) | 128-bit[62](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s62),[63](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s63) |
+| **US government status** | NIST-recommended. The NSA stopped allowing it for national security systems in 2016, requiring the larger P-384, and gave a "higher standard" as its reason[66](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s66),[67](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s67) | Not recommended; allowed only "for blockchain-related applications"[63](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s63) |
+| **Main home** | The web, phones, identity cards, passkeys | Bitcoin, Ethereum and similar systems[68](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s68),[69](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s69) |
+| **Long-running doubt** | The unexplained seed left room to suspect the NSA had steered the choice[16](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s16) | Fewer choices to steer; one independent review rates it "somewhat rigid" against R1's "manipulatable"[70](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s70) |
 
 ### How much runs on R1
 
-The standard for secure web connections makes R1 the one curve every implementation must support.70 Each example below is confirmed from the vendor's or standard's own documentation unless marked.
+The standard for secure web connections makes R1 the one curve every implementation must support.71 Each example below is confirmed from the vendor's or standard's own documentation unless marked.
 
 | Layer | What depends on R1 |
 | --- | --- |
-| **Device security chips** | Apple's Secure Enclave works only with R1 keys.[71](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s71) Android's StrongBox chip supports R1 as its only curve.[72](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s72) YubiKey security keys use R1 for passkeys and offer it for smart-card functions.[73](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s73) Amazon's and Google's cloud key services support it; Google labels it the recommended choice.[74](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s74),[75](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s75) |
+| **Device security chips** | Apple's Secure Enclave works only with R1 keys.[72](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s72) Android's StrongBox chip supports R1 as its only curve.[73](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s73) YubiKey security keys use R1 for passkeys and offer it for smart-card functions.[74](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s74) Amazon's and Google's cloud key services support it; Google labels it the recommended choice.[75](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s75),[76](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s76) |
 | **Web certificates** | Of 629 million certificates issued in November 2026, 50.8% certify an R1 key for the website, and 27.5% were signed by a certificate authority using an R1 key.[5](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s5) Every public certificate log that Chrome relies on signs with R1.[5](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s5) |
-| **Sign-in** | R1 is one of the algorithms the passkey standard tells websites to accept, and the one its phone-attestation examples use.[76](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s76) It is the leading recommended signature type for the login tokens (JWT) that many apps pass around.[77](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s77) |
-| **Internet plumbing** | Signing of domain-name records (DNSSEC algorithm 13, mandatory to support).[78](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s78) Remote server login (SSH, a required curve).[79](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s79) Browser push notifications (no alternative allowed).[80](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s80) |
-| **Nearby devices** | Bluetooth's secure pairing is built on R1.[81](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s81) The Matter smart-home standard uses it, according to a chip vendor's documentation.[82](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s82) |
-| **Government identity** | US federal PIV identity cards may use only RSA or the curves R1 and P-384 for their authentication key.[55](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s55) |
-| **Blockchains and smart contracts** | Ethereum added a built-in R1 signature check so contracts can accept signatures from phone chips and passkeys; an earlier version runs on several layer-2 networks.[83](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s83),[84](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s84) Solana has an equivalent.[85](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s85) Sui, Flow, Tezos and Neo accept R1 account keys directly.[86](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s86),[87](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s87),[88](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s88),[89](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s89) Coinbase Smart Wallet and Safe let a passkey own a wallet contract.[90](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s90),[91](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s91) |
+| **Sign-in** | R1 is one of the algorithms the passkey standard tells websites to accept, and the one its phone-attestation examples use.[77](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s77) It is the leading recommended signature type for the login tokens (JWT) that many apps pass around.[78](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s78) |
+| **Internet plumbing** | Signing of domain-name records (DNSSEC algorithm 13, mandatory to support).[79](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s79) Remote server login (SSH, a required curve).[80](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s80) Browser push notifications (no alternative allowed).[81](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s81) |
+| **Nearby devices** | Bluetooth's secure pairing is built on R1.[82](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s82) The Matter smart-home standard uses it, according to a chip vendor's documentation.[83](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s83) |
+| **Government identity** | US federal PIV identity cards may use only RSA or the curves R1 and P-384 for their authentication key.[56](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s56) |
+| **Blockchains and smart contracts** | Ethereum added a built-in R1 signature check so contracts can accept signatures from phone chips and passkeys; an earlier version runs on several layer-2 networks.[84](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s84),[85](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s85) Solana has an equivalent.[86](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s86) Sui, Flow, Tezos and Neo accept R1 account keys directly.[87](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s87),[88](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s88),[89](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s89),[90](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s90) Coinbase Smart Wallet and Safe let a passkey own a wallet contract.[91](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s91),[92](https://xanderpico.com/resources/ai-cryptography-watch/index.html#s92) |
 
-**What runs on K1 instead.** Bitcoin's signatures, old and new, and ordinary Ethereum accounts.67,68 Also the Nostr social protocol and the coins a hardware wallet such as Trezor lists under K1, including Ripple and Tron.92,93 Outside cryptocurrency its footprint is small: phone security chips do not offer it, and Amazon describes its K1 key type simply as "commonly used for cryptocurrency".74
+**What runs on K1 instead.** Bitcoin's signatures, old and new, and ordinary Ethereum accounts.68,69 Also the Nostr social protocol and the coins a hardware wallet such as Trezor lists under K1, including Ripple and Tron.93,94 Outside cryptocurrency its footprint is small: phone security chips do not offer it, and Amazon describes its K1 key type simply as "commonly used for cryptocurrency".75
 
-**A third family matters too.** Curve25519 is neither R1 nor K1 but is also 256 bits. It is the default for new SSH keys and is used by Signal.94,95 Any weakness tied to curve size would reach it as well.
+**A third family matters too.** Curve25519 is neither R1 nor K1 but is also 256 bits. It is the default for new SSH keys and is used by Signal.95,96 Any weakness tied to curve size would reach it as well.
 
 ## 6. Limits
 
 - **The central fact is undisclosed.** Everything about which algorithm, how severe and how costly is inference or estimate.
-- **Some sources were out of reach.** Paywalled reports from the New York Times, Financial Times and Reuters were not read; the claim that the NSA asked labs to pause research comes second-hand.58 Several social-media posts were read through mirrors or news quotations.
+- **Some sources were out of reach.** Paywalled reports from the New York Times, Financial Times and Reuters were not read; the claim that the NSA asked labs to pause research comes second-hand.59 Several social-media posts were read through mirrors or news quotations.
 - **Not yet confirmed as R1 users:** Apple Pay, chip payment cards, mobile driving licenses, e-passports, the EU identity wallet, the security chips in PCs, and the EOS, Internet Computer, Hyperledger Fabric and Aptos networks. They are left out of section 5 until sourced.
 - **Historical dates** in section 2 come from Wikipedia, not the original papers.
 - **Market prices** are a single reading and one market is thinly traded.
@@ -263,12 +263,13 @@ The standard for secure web connections makes R1 the one curve every implementat
 
 Newest first. When an estimate moves, its row above shows the earlier figure and the reason is given here.
 
-- **December 12, 2026.** Material update, no estimate changed. OWASP, a security standards body, published a passkey migration schedule that treats the 256-bit standard curve as broken: stop offering P-256 and EdDSA passkeys for new registrations wherever a tested replacement exists, and stop accepting them by December 31, 2027, offering the post-quantum ML-DSA first with P-384 as a stopgap.53 I added this to the institutions advice and the signals to watch. Also noted that 1Password has created post-quantum passkeys where sites accept them since October and tells users existing passkeys need no action.48 No percentage moved: this is guidance built on the official statements, not new evidence about the finding itself.
-- **December 11, 2026.** Material update. All four browser root programs have now set dates: Mozilla said on December 10 that Firefox will stop trusting 256-bit certificate-authority keys on March 15, 2027, matching Chrome and Edge, and Apple's root program set the same blocking date while requiring those keys to stop signing from January 15, 2027.5 With the whole browser ecosystem committed, I raised the chance that the March 15 cut-off holds or moves earlier from 80% to 85%. Also added: ten Bitcoin developers published a design that drops Bitcoin's own 256-bit curve (“Confidence in one of these assumptions, secp256k1's ECDLP, seems to be eroding today”)33; a German university preprint claims a general faster method for elliptic-curve discrete logarithms but puts the practical crossover “far beyond” deployed key sizes34; a security vendor's analysis puts an attack's starting cost near $10 million, far below the reported Anthropic range, so the cost is not settled44; and the December 10 House hearing's written testimony matched the official line: a narrowed margin of safety, no immediate widespread threat.35
+- **December 14, 2026.** Minor update, no estimate changed. Added Google's December 10 Android security post: Android "is working to follow similar timelines" to Chrome's March 15, 2027 cut-off for 256-bit standard-curve certificate-authority keys, and Google tells app developers to "strongly consider migrating server keys off ECDSA P-256 as well".36 This is developer guidance from a company already on the record, so no percentage moved and the advice for readers is unchanged.
+- **December 12, 2026.** Material update, no estimate changed. OWASP, a security standards body, published a passkey migration schedule that treats the 256-bit standard curve as broken: stop offering P-256 and EdDSA passkeys for new registrations wherever a tested replacement exists, and stop accepting them by December 31, 2027, offering the post-quantum ML-DSA first with P-384 as a stopgap.54 I added this to the institutions advice and the signals to watch. Also noted that 1Password has created post-quantum passkeys where sites accept them since October and tells users existing passkeys need no action.49 No percentage moved: this is guidance built on the official statements, not new evidence about the finding itself.
+- **December 11, 2026.** Material update. All four browser root programs have now set dates: Mozilla said on December 10 that Firefox will stop trusting 256-bit certificate-authority keys on March 15, 2027, matching Chrome and Edge, and Apple's root program set the same blocking date while requiring those keys to stop signing from January 15, 2027.5 With the whole browser ecosystem committed, I raised the chance that the March 15 cut-off holds or moves earlier from 80% to 85%. Also added: ten Bitcoin developers published a design that drops Bitcoin's own 256-bit curve (“Confidence in one of these assumptions, secp256k1's ECDLP, seems to be eroding today”)33; a German university preprint claims a general faster method for elliptic-curve discrete logarithms but puts the practical crossover “far beyond” deployed key sizes34; a security vendor's analysis puts an attack's starting cost near $10 million, far below the reported Anthropic range, so the cost is not settled45; and the December 10 House hearing's written testimony matched the official line: a narrowed margin of safety, no immediate widespread threat.35
 - **December 10, 2026.** Material update. The Times reports that Anthropic's researchers told a December 9 briefing of top internet companies and government agencies that cracking elliptic-curve cryptography would cost an adversary "like China" "hundreds of millions to billions" of dollars, and that they called an attack "a real possibility", with no quantum computer needed.11 That puts the break within reach of states and out of reach of everyone else, so I raised the leading reading, all 256-bit curves weaker by size, from 55% to 60% (mainly something else down from 27% to 22%), and the chance that a state can privately break selected 256-bit keys by the end of 2027 from 15% to 20%. Also added: Anthropic barred Claude users on December 8 from developing new methods to break widely used cryptography.11 No algorithm is officially named yet, so the friends and family advice is unchanged.
 - **December 9, 2026.** Minor update, no estimate changed. Added Bruce Schneier's December 9 assessment that the elliptic-curve attack "isn't practical enough to subvert any real-world security—yet",10 and a December 6 statement by nearly 400 security leaders, including former CISA and US cyber directors, that "we can absolutely handle this, and must be champions of calm".9 Also noted a Shanghai lab's published report of AI-discovered breaks of schemes that are not in standardized use.10,32 These support the current numbers rather than argue with them, so nothing moved.
 - **December 8, 2026.** Minor update, no estimate changed. Added a December 7 New York Times report, relayed by Gizmodo, that anonymous sources place the weakness in elliptic-curve cryptography, that no quantum computer is needed, and that Anthropic found it in October and OpenAI in November.20 It is anonymously sourced and unconfirmed, so it adds weight to the leading reading (still 55%) without changing the number.
-- **December 7, 2026.** Minor update, no estimate changed. Added Microsoft's December 4 announcement that Edge will also stop trusting 256-bit standard-curve certificate-authority keys on March 15, 2027, matching Chrome.31 Added a note that published elliptic-curve math claims (three preprints) show no advantage at real key sizes.4243 Added the December 10 House hearing to the signals to watch.60 I left the Chrome-date estimate at 80% because Edge's date is the same, not earlier.
+- **December 7, 2026.** Minor update, no estimate changed. Added Microsoft's December 4 announcement that Edge will also stop trusting 256-bit standard-curve certificate-authority keys on March 15, 2027, matching Chrome.31 Added a note that published elliptic-curve math claims (three preprints) show no advantage at real key sizes.4344 Added the December 10 House hearing to the signals to watch.61 I left the Chrome-date estimate at 80% because Edge's date is the same, not earlier.
 - **December 6, 2026.** First version. Facts as of December 6, 2026. All estimates are opening values.
 
 ## Sources
@@ -308,66 +309,67 @@ Newest first. When an estimate moves, its row above shows the earlier figure and
 33. [The Block: Bitcoin developers detail post-quantum upgrade (2026-12-08)](https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186)
 34. [IACR ePrint 2026/3187: A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm (2026-12-09)](https://eprint.iacr.org/2026/3187)
 35. [US House: Written testimony of Stacy O'Mara, Armadin (2026-12-10)](https://www.congress.gov/119/meeting/house/119613/witnesses/HHRG-119-HM08-Wstate-OMaraS-20261210.pdf)
-36. [Wikipedia: Discrete logarithm records](https://en.wikipedia.org/wiki/Discrete_logarithm_records)
-37. [Polymarket (API read): Cloudflare CEO's encryption warning: what was found?](https://gamma-api.polymarket.com/events?slug=cloudflare-ceos-encryption-warning-what-was-found)
-38. [Polymarket (API read): secp256k1 broken by...?](https://gamma-api.polymarket.com/events?slug=secp256k1-broken-by)
-39. [Wikipedia: SHA-1](https://en.wikipedia.org/wiki/SHA-1)
-40. [Wikipedia: MD5](https://en.wikipedia.org/wiki/MD5)
-41. [Wikipedia: Supersingular isogeny key exchange](https://en.wikipedia.org/wiki/Supersingular_isogeny_key_exchange)
-42. [IACR ePrint 2026/3020: A Deterministic Subexponential-time Algorithm for the Discrete Logarithm Problem (Nov 2026)](https://eprint.iacr.org/2026/3020)
-43. [PostQuantum.com: Zhejiang Researchers Add a Third Subexponential ECDLP Claim (Dec 2026)](https://postquantum.com/security-pqc/subexponential-ecdlp-attacks)
-44. [AIERA Blog: Anthropic Estimates AI Attack on ECC Could Cost Billions (2026-12-10)](https://aiera.blog/nyt-anthropic-ecc-attack-billions-china-close)
-45. [AI Weekly: Anthropic: China Likely Near ECC Weakness, Crack Costs Billions (2026-12-09)](https://aiweekly.co/alerts/anthropic-china-likely-near-ecc-weakness-crack-costs-billions)
-46. [EFF: What This Week's Cryptography News Means for You](https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you)
-47. [Viktor Petersson: Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic](https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe)
-48. [1Password launches post-quantum safe passkeys (2026-10-20)](https://1password.com/blog/post-quantum-passkeys)
-49. [Solana Foundation: Solana Is Going Post-Quantum: Lands on Mainnet by March 2027](https://solana.com/news/solana-is-going-post-quantum)
-50. [Sophos: AI and cryptography: What we know, what we don't, and what to do next](https://www.sophos.com/en-us/blog/ai-and-cryptography-what-we-know-what-to-do)
-51. [Chrome Root Program: Chrome will soon block certificate chains that include P-256 CA keys](https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o)
-52. [Let's Encrypt: Cryptographic Algorithm Plans and Recommendations](https://letsencrypt.org/2026/12/03/crypto-algorithms)
-53. [OWASP: Passkey Security Cheat Sheet (Retire P-256 and EdDSA credentials; fetched 2026-12-12)](https://cheatsheetseries.owasp.org/cheatsheets/Passkey_Security_Cheat_Sheet.html)
-54. [NIST IR 8547: Transition to Post-Quantum Cryptography Standards](https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf)
-55. [NIST SP 800-78-5: Cryptographic Algorithms and Key Sizes for PIV](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-78-5.pdf)
-56. [PostQuantum.com: Is P-256 Broken? What I'm Hearing and What to Do](https://postquantum.com/post-quantum/is-p256-broken)
-57. [NCSC advises urgent action on migration to post-quantum cryptography](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography)
-58. [heise online: NSA asked OpenAI and Anthropic to pause AI cryptography research (4 Dec 2026)](https://www.heise.de/en/news/NSA-asked-OpenAI-and-Anthropic-to-pause-AI-cryptography-research-11548799.html)
-59. [CIQ: What the NSA advisory and the industry joint statement mean for Enterprise Linux](https://ciq.com/blog/nsa-advisory-joint-statement-enterprise-linux)
-60. [House Homeland Security Committee: hearing notice, Not If, But When (Dec 10, 2026)](https://homeland.house.gov/hearing/not-if-but-when-frontier-ai-encryption-risks-and-americas-readiness-for-a-major-incident)
-61. [SEC 2: Recommended Elliptic Curve Domain Parameters, v2.0 (SECG / Certicom)](https://www.secg.org/sec2-v2.pdf)
-62. [NIST SP 800-186: Elliptic Curve Domain Parameters (Feb 2023)](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-186.pdf)
-63. [Announcing the $12k NIST Elliptic Curves Seeds Bounty (Filippo Valsorda, 5 Oct 2023)](https://words.filippo.io/seeds-bounty)
-64. [Secp256k1 - Bitcoin Wiki](https://en.bitcoin.it/wiki/Secp256k1)
-65. [FIPS 186-5 Digital Signature Standard (Feb 2023)](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-5.pdf)
-66. [NSA: Commercial National Security Algorithm Suite and Quantum Computing FAQ (Jan 2016; FOIA mirror copy)](https://nist.pqcrypto.org/foia/20230619/CNSA-Suite-and-Quantum-Computing-FAQ.pdf)
-67. [BIP 340: Schnorr Signatures for secp256k1](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0340.mediawiki)
-68. [RIP-7212: Precompile for secp256r1 Curve Support](https://raw.githubusercontent.com/ethereum/RIPs/master/RIPS/rip-7212.md)
-69. [SafeCurves: Rigidity (Bernstein & Lange)](https://safecurves.cr.yp.to/rigid.html)
-70. [RFC 8446: TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446.txt)
-71. [Protecting keys with the Secure Enclave (Apple Developer Documentation)](https://developer.apple.com/documentation/security/protecting-keys-with-the-secure-enclave)
-72. [Android Keystore system (Android Developers)](https://developer.android.com/privacy-and-security/keystore)
-73. [YubiKey Technical Manual: Protocols and Applications](https://docs.yubico.com/hardware/yubikey/yk-tech-manual/yk5-apps.html)
-74. [AWS KMS key spec reference](https://docs.aws.amazon.com/kms/latest/developerguide/symm-asymm-choose-key-spec.html)
-75. [Google Cloud KMS: Key purposes and algorithms](https://cloud.google.com/kms/docs/algorithms)
-76. [W3C Web Authentication Level 3](https://www.w3.org/TR/webauthn-3)
-77. [RFC 7518: JSON Web Algorithms](https://www.rfc-editor.org/rfc/rfc7518.txt)
-78. [RFC 8624: Algorithm Implementation Requirements and Usage Guidance for DNSSEC](https://www.rfc-editor.org/rfc/rfc8624.txt)
-79. [RFC 5656: Elliptic Curve Algorithm Integration in SSH](https://www.rfc-editor.org/rfc/rfc5656.txt)
-80. [RFC 8292: VAPID for Web Push](https://www.rfc-editor.org/rfc/rfc8292.txt)
-81. [Bluetooth Core 5.4, Vol 3 Part H: Security Manager Specification](https://bluetooth.com/wp-content/uploads/Files/Specification/HTML/Core-54/out/en/host/security-manager-specification.html)
-82. [Silicon Labs: Matter Security](https://docs.silabs.com/matter/latest/matter-fundamentals-security)
-83. [EIP-7951: Precompile for secp256r1 Curve Support](https://raw.githubusercontent.com/ethereum/EIPs/master/EIPS/eip-7951.md)
-84. [Ethereum Foundation Blog: Fusaka Mainnet Announcement](https://blog.ethereum.org/2025/11/06/fusaka-mainnet-announcement)
-85. [SIMD-0075: Precompile for verifying secp256r1 sig. (Solana)](https://raw.githubusercontent.com/solana-foundation/solana-improvement-documents/main/proposals/0075-precompile-for-secp256r1-sigverify.md)
-86. [Sui Documentation: Signatures](https://docs.sui.io/concepts/cryptography/transaction-auth/signatures)
-87. [Flow Developer Portal: Accounts](https://developers.flow.com/build/cadence/basics/accounts)
-88. [Octez documentation: Accounts and addresses (Tezos)](https://octez.tezos.com/docs/alpha/accounts.html)
-89. [Neo Documentation: Encryption algorithm](https://docs.neo.org/docs/n3/foundation/Cryptography/encryption_algorithm)
-90. [GitHub: coinbase/smart-wallet](https://github.com/coinbase/smart-wallet)
-91. [Safe Docs: Safe and Passkeys](https://docs.safe.global/advanced/passkeys/passkeys-safe)
-92. [Nostr NIP-01: Basic protocol flow description](https://raw.githubusercontent.com/nostr-protocol/nips/master/01.md)
-93. [Trezor Firmware docs: Coins' BIP-44 Paths](https://docs.trezor.io/trezor-firmware/misc/coins-bip44-paths.html)
-94. [OpenSSH 9.5 release notes](https://www.openssh.com/txt/release-9.5)
-95. [Signal: The X3DH Key Agreement Protocol](https://signal.org/docs/specifications/x3dh)
+36. [Google: Post-quantum security on Android: From hardware to applications (2026-12-10)](https://blog.google/security/post-quantum-security-on-android)
+37. [Wikipedia: Discrete logarithm records](https://en.wikipedia.org/wiki/Discrete_logarithm_records)
+38. [Polymarket (API read): Cloudflare CEO's encryption warning: what was found?](https://gamma-api.polymarket.com/events?slug=cloudflare-ceos-encryption-warning-what-was-found)
+39. [Polymarket (API read): secp256k1 broken by...?](https://gamma-api.polymarket.com/events?slug=secp256k1-broken-by)
+40. [Wikipedia: SHA-1](https://en.wikipedia.org/wiki/SHA-1)
+41. [Wikipedia: MD5](https://en.wikipedia.org/wiki/MD5)
+42. [Wikipedia: Supersingular isogeny key exchange](https://en.wikipedia.org/wiki/Supersingular_isogeny_key_exchange)
+43. [IACR ePrint 2026/3020: A Deterministic Subexponential-time Algorithm for the Discrete Logarithm Problem (Nov 2026)](https://eprint.iacr.org/2026/3020)
+44. [PostQuantum.com: Zhejiang Researchers Add a Third Subexponential ECDLP Claim (Dec 2026)](https://postquantum.com/security-pqc/subexponential-ecdlp-attacks)
+45. [AIERA Blog: Anthropic Estimates AI Attack on ECC Could Cost Billions (2026-12-10)](https://aiera.blog/nyt-anthropic-ecc-attack-billions-china-close)
+46. [AI Weekly: Anthropic: China Likely Near ECC Weakness, Crack Costs Billions (2026-12-09)](https://aiweekly.co/alerts/anthropic-china-likely-near-ecc-weakness-crack-costs-billions)
+47. [EFF: What This Week's Cryptography News Means for You](https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you)
+48. [Viktor Petersson: Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic](https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe)
+49. [1Password launches post-quantum safe passkeys (2026-10-20)](https://1password.com/blog/post-quantum-passkeys)
+50. [Solana Foundation: Solana Is Going Post-Quantum: Lands on Mainnet by March 2027](https://solana.com/news/solana-is-going-post-quantum)
+51. [Sophos: AI and cryptography: What we know, what we don't, and what to do next](https://www.sophos.com/en-us/blog/ai-and-cryptography-what-we-know-what-to-do)
+52. [Chrome Root Program: Chrome will soon block certificate chains that include P-256 CA keys](https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o)
+53. [Let's Encrypt: Cryptographic Algorithm Plans and Recommendations](https://letsencrypt.org/2026/12/03/crypto-algorithms)
+54. [OWASP: Passkey Security Cheat Sheet (Retire P-256 and EdDSA credentials; fetched 2026-12-12)](https://cheatsheetseries.owasp.org/cheatsheets/Passkey_Security_Cheat_Sheet.html)
+55. [NIST IR 8547: Transition to Post-Quantum Cryptography Standards](https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf)
+56. [NIST SP 800-78-5: Cryptographic Algorithms and Key Sizes for PIV](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-78-5.pdf)
+57. [PostQuantum.com: Is P-256 Broken? What I'm Hearing and What to Do](https://postquantum.com/post-quantum/is-p256-broken)
+58. [NCSC advises urgent action on migration to post-quantum cryptography](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography)
+59. [heise online: NSA asked OpenAI and Anthropic to pause AI cryptography research (4 Dec 2026)](https://www.heise.de/en/news/NSA-asked-OpenAI-and-Anthropic-to-pause-AI-cryptography-research-11548799.html)
+60. [CIQ: What the NSA advisory and the industry joint statement mean for Enterprise Linux](https://ciq.com/blog/nsa-advisory-joint-statement-enterprise-linux)
+61. [House Homeland Security Committee: hearing notice, Not If, But When (Dec 10, 2026)](https://homeland.house.gov/hearing/not-if-but-when-frontier-ai-encryption-risks-and-americas-readiness-for-a-major-incident)
+62. [SEC 2: Recommended Elliptic Curve Domain Parameters, v2.0 (SECG / Certicom)](https://www.secg.org/sec2-v2.pdf)
+63. [NIST SP 800-186: Elliptic Curve Domain Parameters (Feb 2023)](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-186.pdf)
+64. [Announcing the $12k NIST Elliptic Curves Seeds Bounty (Filippo Valsorda, 5 Oct 2023)](https://words.filippo.io/seeds-bounty)
+65. [Secp256k1 - Bitcoin Wiki](https://en.bitcoin.it/wiki/Secp256k1)
+66. [FIPS 186-5 Digital Signature Standard (Feb 2023)](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-5.pdf)
+67. [NSA: Commercial National Security Algorithm Suite and Quantum Computing FAQ (Jan 2016; FOIA mirror copy)](https://nist.pqcrypto.org/foia/20230619/CNSA-Suite-and-Quantum-Computing-FAQ.pdf)
+68. [BIP 340: Schnorr Signatures for secp256k1](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0340.mediawiki)
+69. [RIP-7212: Precompile for secp256r1 Curve Support](https://raw.githubusercontent.com/ethereum/RIPs/master/RIPS/rip-7212.md)
+70. [SafeCurves: Rigidity (Bernstein & Lange)](https://safecurves.cr.yp.to/rigid.html)
+71. [RFC 8446: TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446.txt)
+72. [Protecting keys with the Secure Enclave (Apple Developer Documentation)](https://developer.apple.com/documentation/security/protecting-keys-with-the-secure-enclave)
+73. [Android Keystore system (Android Developers)](https://developer.android.com/privacy-and-security/keystore)
+74. [YubiKey Technical Manual: Protocols and Applications](https://docs.yubico.com/hardware/yubikey/yk-tech-manual/yk5-apps.html)
+75. [AWS KMS key spec reference](https://docs.aws.amazon.com/kms/latest/developerguide/symm-asymm-choose-key-spec.html)
+76. [Google Cloud KMS: Key purposes and algorithms](https://cloud.google.com/kms/docs/algorithms)
+77. [W3C Web Authentication Level 3](https://www.w3.org/TR/webauthn-3)
+78. [RFC 7518: JSON Web Algorithms](https://www.rfc-editor.org/rfc/rfc7518.txt)
+79. [RFC 8624: Algorithm Implementation Requirements and Usage Guidance for DNSSEC](https://www.rfc-editor.org/rfc/rfc8624.txt)
+80. [RFC 5656: Elliptic Curve Algorithm Integration in SSH](https://www.rfc-editor.org/rfc/rfc5656.txt)
+81. [RFC 8292: VAPID for Web Push](https://www.rfc-editor.org/rfc/rfc8292.txt)
+82. [Bluetooth Core 5.4, Vol 3 Part H: Security Manager Specification](https://bluetooth.com/wp-content/uploads/Files/Specification/HTML/Core-54/out/en/host/security-manager-specification.html)
+83. [Silicon Labs: Matter Security](https://docs.silabs.com/matter/latest/matter-fundamentals-security)
+84. [EIP-7951: Precompile for secp256r1 Curve Support](https://raw.githubusercontent.com/ethereum/EIPs/master/EIPS/eip-7951.md)
+85. [Ethereum Foundation Blog: Fusaka Mainnet Announcement](https://blog.ethereum.org/2025/11/06/fusaka-mainnet-announcement)
+86. [SIMD-0075: Precompile for verifying secp256r1 sig. (Solana)](https://raw.githubusercontent.com/solana-foundation/solana-improvement-documents/main/proposals/0075-precompile-for-secp256r1-sigverify.md)
+87. [Sui Documentation: Signatures](https://docs.sui.io/concepts/cryptography/transaction-auth/signatures)
+88. [Flow Developer Portal: Accounts](https://developers.flow.com/build/cadence/basics/accounts)
+89. [Octez documentation: Accounts and addresses (Tezos)](https://octez.tezos.com/docs/alpha/accounts.html)
+90. [Neo Documentation: Encryption algorithm](https://docs.neo.org/docs/n3/foundation/Cryptography/encryption_algorithm)
+91. [GitHub: coinbase/smart-wallet](https://github.com/coinbase/smart-wallet)
+92. [Safe Docs: Safe and Passkeys](https://docs.safe.global/advanced/passkeys/passkeys-safe)
+93. [Nostr NIP-01: Basic protocol flow description](https://raw.githubusercontent.com/nostr-protocol/nips/master/01.md)
+94. [Trezor Firmware docs: Coins' BIP-44 Paths](https://docs.trezor.io/trezor-firmware/misc/coins-bip44-paths.html)
+95. [OpenSSH 9.5 release notes](https://www.openssh.com/txt/release-9.5)
+96. [Signal: The X3DH Key Agreement Protocol](https://signal.org/docs/specifications/x3dh)
 
 Researched and written with AI assistance. Estimates are working estimates by the research team, not forecasts from a model or market, and they are revised as evidence arrives. Quotes were checked against the pages cited. Research and commentary, not security, legal or investment advice for your situation. To save a copy, print this page to PDF.
 
