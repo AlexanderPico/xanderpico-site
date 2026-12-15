@@ -9,7 +9,7 @@ thread: "AI-native biology, beyond the announcements"
 thread_url: https://xanderpico.com/threads/ai-native-biotech.html
 summary: "A living record of what AI-native biotech companies said they would do, set against what their later filings say. First entries: Recursion (see its own page), Absci, Relay and Schrödinger, with a dated map of 41 companies. Work in progress."
 ---
-RESOURCE · AI-NATIVE BIOTECH · observatory · last checked 2026-12-07
+RESOURCE · AI-NATIVE BIOTECH · observatory · last checked 2026-12-15
 
 # AI-native biotech observatory
 
@@ -23,8 +23,8 @@ A map of 41 companies, plus a growing ledger of what a few of them said they wou
 
 Three companies so far, from their annual reports (10-K), FY2022 to FY2025, and their third-quarter 2026 reports.
 
-- Absci: 12 plans, 8 with later statements
-- Relay Therapeutics: 11 plans, 10 with later statements
+- Absci: 13 plans, 9 with later statements
+- Relay Therapeutics: 14 plans, 10 with later statements
 - Schrödinger: 12 plans, 6 with later statements
 
 ### Absci
@@ -41,8 +41,9 @@ Three companies so far, from their annual reports (10-K), FY2022 to FY2025, and 
 | ABS-201 Phase 2 in endometriosis Q4 2026; PoC data H2 2027 due: Q4 2026 (Phase 2 start); H2 2027 (PoC data) | “We believe that this study can also provide supporting first-in-human safety, tolerability, and PK data to support a Phase 2 clinical trial evaluating ABS-201 in patients with endometriosis, which we anticipate initiating in the fourth quarter of 2026, with potential proof-of-concept data in the second half of 2027.” [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1672688/000167268826000068/absi-20251231.htm), 2026-03-24 | “Absci anticipates initiation of this Phase 2 clinical trial in mid-2027.” [Absci Q3 2026 press release (Nov 12)](https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm), 2026-11-12 My reading: Endometriosis Phase 2 start: 'end of the year' (June 2026 conference) and 'this year' (later 2026 statement) and 'Q4 2026' (FY2025 10-K) became mid-2027, about six months later. The release does not give a reason. | moved |
 | Absci: cash runway into second half of 2028 due: into 2H 2028 | “Absci believes its cash, cash equivalents, and marketable securities will be sufficient to fund its operating plans into the second half of 2028.” [Absci Q3 2026 press release (Nov 12)](https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm), 2026-11-12 | No later statement matched yet. | open |
 | Absci: Phase 3 doses chosen from the 26-week cohorts due: early 2027 | “But we will plan our phase III doses based on what we get out of the cohorts at 26 weeks.” [Absci Q3 2026 call (Investing.com machine transcript)](https://www.investing.com/news/transcripts/earnings-call-transcript-absci-q3-2026-revenue-miss-weighs-on-shares-93CH-5022388), 2026-11-12 | No later statement matched yet. | open |
-| Absci: 13-week ABS-201 interim data in December 2026 due: December 2026 | “Absci anticipates reporting 13-week interim proof-of-concept data from this study in December 2026” [Absci Q3 2026 press release (Nov 12)](https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm), 2026-11-12 | No later statement matched yet. | open |
+| Absci: 13-week ABS-201 interim data in December 2026 due: December 2026 | “Absci anticipates reporting 13-week interim proof-of-concept data from this study in December 2026” [Absci Q3 2026 press release (Nov 12)](https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm), 2026-11-12 | “The lowest dose (300mg) cohort demonstrated an increase across all key hair growth parameters over time, including a mean placebo-adjusted increase of 30.6 hairs/cm² in non-vellus target area hair count (TAHC) and a mean placebo-adjusted increase of 52.3 hairs/cm² in total hair count (THC) at 26 weeks.” [Absci HEADLINE interim proof-of-concept press release (Dec 15, 2026)](https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm), 2026-12-15 My reading: The interim readout arrived and reports placebo-adjusted hair-count increases in the 300mg cohort at 26 weeks. | done |
 | Absci: STORYLINE Phase 2 is randomized and placebo-controlled due: mid-2027 | “The planned Phase 2, double-blind, randomized, placebo-controlled trial would assess efficacy and safety in participants with surgically-diagnosed endometriosis” [Absci Q3 2026 press release (Nov 12)](https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm), 2026-11-12 | No later statement matched yet. | open |
+| Absci: no treatment-related serious adverse events in interim HEADLINE data due: reported December 15, 2026 | “No treatment-related serious adverse events were reported.” [Absci HEADLINE interim proof-of-concept press release (Dec 15, 2026)](https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm), 2026-12-15 | No later statement matched yet. | done |
 
 ### Relay Therapeutics
 
@@ -59,6 +60,9 @@ Three companies so far, from their annual reports (10-K), FY2022 to FY2025, and 
 | Relay: regulatory update on 1L Phase 3 design due: by year-end 2026 | “Regulatory update to confirm design for planned Phase 3 trial in 1L endocrine-sensitive breast cancer by year-end 2026” [Relay Q3 2026 press release (Nov 4)](https://finance.yahoo.com/healthcare/articles/relay-therapeutics-reports-third-quarter-210500376.html), 2026-11-04 | “today announced that it has completed a meeting with the U.S. Food and Drug Administration (FDA) to discuss the design of a Phase 3 trial” [Relay press release and 8-K, Dec 7 2026](https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm), 2026-12-07 My reading: Relay says it held the FDA meeting on the front-line Phase 3 design before year-end. | done |
 | Relay: ReDiscover-2 enrollment complete due: mid-2027 | “Complete enrollment of Phase 3 ReDiscover-2 trial in 2L breast cancer estimated in mid-2027” [Relay Q3 2026 press release (Nov 4)](https://finance.yahoo.com/healthcare/articles/relay-therapeutics-reports-third-quarter-210500376.html), 2026-11-04 | “Full enrollment of Phase 3 ReDiscover-2 trial in 2L breast cancer estimated in mid-2027” [Relay press release and 8-K, Dec 7 2026](https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm), 2026-12-07 My reading: Relay repeats mid-2027 for full enrollment of ReDiscover-2. | on_plan |
 | Relay claim: ReDiscover-2 enrollment about one year faster than benchmarks due: none stated | “approximately one year faster than recent benchmarks” [Relay Q3 2026 press release (Nov 4)](https://finance.yahoo.com/healthcare/articles/relay-therapeutics-reports-third-quarter-210500376.html), 2026-11-04 | No later statement matched yet. | open |
+| Relay: topline ReInspire registrational data for a potential accelerated approval filing due: end of 2027 | “Relay Therapeutics anticipates topline data by the end of 2027 to support a potential accelerated approval filing.” [Relay ASH press release and ReInspire update (Dec 14, 2026)](https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm), 2026-12-14 | No later statement matched yet. | on_plan |
+| Relay: 400mg once daily selected as the recommended Phase 2 dose due: selected December 2026 | “Based on the interim safety and efficacy data of zovegalisib across doses, 400mg QD has been selected as the recommended Phase 2 dose.” [Relay ASH press release and ReInspire update (Dec 14, 2026)](https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm), 2026-12-14 | No later statement matched yet. | done |
+| Relay: ReInspire dose-randomization VRR of 75% (24/32) due: reported December 14, 2026 | “Volumetric response rate (VRR) was 75% (24/32) as of the data cut-off date and for all doses evaluated, showed improvement over time, with durable lesion reductions and clinical benefit” [Relay ASH press release and ReInspire update (Dec 14, 2026)](https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm), 2026-12-14 | No later statement matched yet. | done |
 
 ### Schrödinger
 
@@ -79,7 +83,7 @@ Three companies so far, from their annual reports (10-K), FY2022 to FY2025, and 
 
 ## Method and limits
 
-Sources: SEC EDGAR filings and company interview transcripts (machine-made, not checked against audio). Plans, pairings and readings are drafted by my AI research system, and every quote is checked by program against the saved source text. I correct entries when I find errors. [How this site is made](https://xanderpico.com/about.html#made). Filings last checked 2026-12-07. Entries are corrected, added or removed as the record changes.
+Sources: SEC EDGAR filings and company interview transcripts (machine-made, not checked against audio). Plans, pairings and readings are drafted by my AI research system, and every quote is checked by program against the saved source text. I correct entries when I find errors. [How this site is made](https://xanderpico.com/about.html#made). Filings last checked 2026-12-15. Entries are corrected, added or removed as the record changes.
 
 ---
 
