@@ -1,8 +1,8 @@
 ,R1,K1
-Other names,"secp256r1, NIST P-256, prime256v168",secp256k1
-Adopted by,"The US standards agency NIST and the banking standard ANSI X9.62; chosen by the NSA for government use in 200566,18",The industry group SECG only; NIST did not pick it up66
-How its numbers were chosen,"From a 160-bit seed supplied by the NSA with no explanation6,66","Small fixed constants with no seed; the equation is y² = x³ + 766,69"
-Rated strength,128-bit66,"128-bit66,67"
-US government status,"NIST-recommended. The NSA stopped allowing it for national security systems in 2016, requiring the larger P-384, and gave a ""higher standard"" as its reason70,71","Not recommended; allowed only ""for blockchain-related applications""67"
-Main home,"The web, phones, identity cards, passkeys","Bitcoin, Ethereum and similar systems72,73"
-Long-running doubt,The unexplained seed left room to suspect the NSA had steered the choice18,"Fewer choices to steer; one independent review rates it ""somewhat rigid"" against R1's ""manipulatable""74"
+Other names,"secp256r1, NIST P-256, prime256v170",secp256k1
+Adopted by,"The US standards agency NIST and the banking standard ANSI X9.62; chosen by the NSA for government use in 200568,18",The industry group SECG only; NIST did not pick it up68
+How its numbers were chosen,"From a 160-bit seed supplied by the NSA with no explanation6,68","Small fixed constants with no seed; the equation is y² = x³ + 768,71"
+Rated strength,128-bit68,"128-bit68,69"
+US government status,"NIST-recommended. The NSA stopped allowing it for national security systems in 2016, requiring the larger P-384, and gave a ""higher standard"" as its reason72,73","Not recommended; allowed only ""for blockchain-related applications""69"
+Main home,"The web, phones, identity cards, passkeys","Bitcoin, Ethereum and similar systems74,75"
+Long-running doubt,The unexplained seed left room to suspect the NSA had steered the choice18,"Fewer choices to steer; one independent review rates it ""somewhat rigid"" against R1's ""manipulatable""76"
