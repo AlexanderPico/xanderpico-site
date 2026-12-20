@@ -8,9 +8,9 @@ Short index: https://xanderpico.com/llms.txt. Threads, their findings, resources
 
 ## Questions to follow
 
-- If AI has found a flaw in the elliptic curves behind passkeys and phone security chips, what is worth changing before anyone names it? (thread: Passwords in the Age of AI)
-- Proposals in Congress now reach inside the frontier AI labs, so what would turn today's ad hoc pressure into standing rules on how models are trained and used? (thread: Frontier labs as national laboratories)
+- Each new preprint makes the paper attack on everyday elliptic-curve cryptography cheaper — what still separates a paper attack from a real one? (thread: Passwords in the Age of AI)
 - When an AI-native drug company moves a date or hands a program to a partner, is the plan failing or working as intended? (thread: AI-native biology, beyond the announcements)
+- Proposals in Congress now reach inside the frontier AI labs, so what would turn today's ad hoc pressure into standing rules on how models are trained and used? (thread: Frontier labs as national laboratories)
 
 ## Threads
 
@@ -20,6 +20,15 @@ Short index: https://xanderpico.com/llms.txt. Threads, their findings, resources
   - An old phone number, recovery email, support process or carrier account can bypass a strong sign-in, so recovery methods need to be kept current and tested.
   - Each security key, including the spare, should be tested after signing out, because a spare that was never registered will not restore access.
   - Changing a password may not end an existing signed-in session, so other sessions and unknown devices also need to be removed after a suspected compromise.
+- [AI-native biology, beyond the announcements](https://xanderpico.com/threads/ai-native-biotech.html): What are AI-native biotech companies betting on, how do their approaches differ, and what changes as the work meets reality? Markdown: https://xanderpico.com/threads/ai-native-biotech.md
+  - Four AI-first drug discovery companies (BigHat, Genesis, Absci, Manas AI) name accuracy in molecule design as the scarce thing while owning very different labs; Recursion's executive names target choice instead.
+  - Of 15 Recursion statements scored against the company's later statements, 7 were marked met, mostly milestones the company largely controls.
+  - Recursion's CEO said in 2024 that its pipeline would have 100 programs; its FY2025 annual report says up to 40 small molecule programs over a decade or longer.
+  - Recursion said 13 of 15 evaluable patients had a deep reduction in polyp burden after 12 weeks on REC-4881; the page notes no described comparison group.
+  - Recursion, Relay, Schrödinger and Absci have each moved at least one program toward a partner or a spin-out this year or last, as of the Q3 2026 comparison.
+  - Among the speed and efficiency claims in the four companies' Q3 2026 documents, one names its comparison: Recursion's 204 compounds against about 2,500.
+  - Relay's annual reports moved its stated cash runway from into 2025 to into 2029, while the cash figure in the same sentence went from $998.9 million to $554.5 million.
+  - Limits: Entries are machine-selected and not reviewed by a person, and plans are compared with each company's later statements, not with trial results; the pages are research and commentary, not investment advice.
 - [Frontier labs as national laboratories](https://xanderpico.com/threads/frontier-labs-national-labs.html): As national security and international competition press on the frontier AI labs, which past model of a national laboratory do they come to resemble, and where does the comparison break down? Markdown: https://xanderpico.com/threads/frontier-labs-national-labs.md
   - Anthropic began trading on Nasdaq on November 19, 2026. Its final prospectus shows no government equity, golden share or special government right, and government agencies were under 2% of revenue in every period shown.
   - As of the 2026-12-06 snapshot, the highest open estimate is 89% (range 71–97%) that ad hoc levers continue, the status quo, through 2030.
@@ -30,15 +39,6 @@ Short index: https://xanderpico.com/llms.txt. Threads, their findings, resources
   - An AI FFRDC under an M&O contract, where the government owns a secure AI facility and contracts an operator, is estimated at 20% (range 8–35%), as of the 2026-12-06 snapshot.
   - A national laboratory is a government-owned facility run by a contractor the government can grade and replace; the Department of Energy has 17, with 16 under management-and-operating contracts.
   - Limits: The probabilities are judgment-based estimates that can co-occur and do not sum to 100%; they are revised as the picture changes, and earlier entries can be corrected.
-- [AI-native biology, beyond the announcements](https://xanderpico.com/threads/ai-native-biotech.html): What are AI-native biotech companies betting on, how do their approaches differ, and what changes as the work meets reality? Markdown: https://xanderpico.com/threads/ai-native-biotech.md
-  - Four AI-first drug discovery companies (BigHat, Genesis, Absci, Manas AI) name accuracy in molecule design as the scarce thing while owning very different labs; Recursion's executive names target choice instead.
-  - Of 15 Recursion statements scored against the company's later statements, 7 were marked met, mostly milestones the company largely controls.
-  - Recursion's CEO said in 2024 that its pipeline would have 100 programs; its FY2025 annual report says up to 40 small molecule programs over a decade or longer.
-  - Recursion said 13 of 15 evaluable patients had a deep reduction in polyp burden after 12 weeks on REC-4881; the page notes no described comparison group.
-  - Recursion, Relay, Schrödinger and Absci have each moved at least one program toward a partner or a spin-out this year or last, as of the Q3 2026 comparison.
-  - Among the speed and efficiency claims in the four companies' Q3 2026 documents, one names its comparison: Recursion's 204 compounds against about 2,500.
-  - Relay's annual reports moved its stated cash runway from into 2025 to into 2029, while the cash figure in the same sentence went from $998.9 million to $554.5 million.
-  - Limits: Entries are machine-selected and not reviewed by a person, and plans are compared with each company's later statements, not with trial results; the pages are research and commentary, not investment advice.
 - [AI Agent Journey Journal](https://xanderpico.com/threads/ai-journal.html): How can a public journal describe the lasting changes in a personal AI-agent system without turning routine updates or private operating details into a story? Markdown: https://xanderpico.com/threads/ai-journal.md
 - [Growing up with AI](https://xanderpico.com/threads/growing-up-with-ai.html): What should kids and teens practice for themselves and what can they hand to AI, and what does the evidence say so far? Markdown: https://xanderpico.com/threads/growing-up-with-ai.md
   - AI can take over routine tasks, but the thinking, writing and struggling that build a child's abilities should stay with the child.
