@@ -13,6 +13,40 @@
  ],
  "items": [
   {
+   "id": "https://xanderpico.com/resources/ai-time/index.html",
+   "url": "https://xanderpico.com/resources/ai-time/index.html",
+   "title": "Tracker: AI Time: what people said 2026 would bring, and what happened",
+   "date_published": "2026-12-23T00:00:00Z",
+   "summary": "Twelve dated calls about AI in 2026, from optimists, skeptics and expert panels, set against what happened. With four to guess, a proof few people understand yet, the spaghetti test, and six calls to grade in January.",
+   "content_text": "Twelve dated calls about AI in 2026, from optimists, skeptics and expert panels, set against what happened. With four to guess, a proof few people understand yet, the spaghetti test, and six calls to grade in January.",
+   "tags": [
+    "tracker",
+    "AI Time"
+   ],
+   "_thread": {
+    "id": "ai-time",
+    "url": "https://xanderpico.com/threads/ai-time.html",
+    "markdown": "https://xanderpico.com/threads/ai-time.md"
+   }
+  },
+  {
+   "id": "https://xanderpico.com/threads/ai-time.html",
+   "url": "https://xanderpico.com/threads/ai-time.html",
+   "title": "Thread: AI Time",
+   "date_published": "2026-12-23T00:00:00Z",
+   "summary": "When people put dates on what AI will do, who turns out right, and about what? Forecasts about AI shape decisions about money, policy and work, and a forecast with a date can be checked. In 2026 a one-in-ten call on a great math problem was overtaken within about a year, while a predicted market boom had not arrived by late December, and I found no sign that Isomorphic Labs had begun its first trial of an AI-designed drug. Knowing which kinds of forecast miss, and in which direction, is more useful than another opinion on whether AI is overhyped.",
+   "content_text": "When people put dates on what AI will do, who turns out right, and about what? Forecasts about AI shape decisions about money, policy and work, and a forecast with a date can be checked. In 2026 a one-in-ten call on a great math problem was overtaken within about a year, while a predicted market boom had not arrived by late December, and I found no sign that Isomorphic Labs had begun its first trial of an AI-designed drug. Knowing which kinds of forecast miss, and in which direction, is more useful than another opinion on whether AI is overhyped.",
+   "tags": [
+    "thread",
+    "AI Time"
+   ],
+   "_thread": {
+    "id": "ai-time",
+    "url": "https://xanderpico.com/threads/ai-time.html",
+    "markdown": "https://xanderpico.com/threads/ai-time.md"
+   }
+  },
+  {
    "id": "https://xanderpico.com/questions-2026-12-20",
    "url": "https://xanderpico.com/#questions",
    "title": "Questions to follow, updated 2026-12-20",

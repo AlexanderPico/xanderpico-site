@@ -528,6 +528,74 @@
    ]
   },
   {
+   "id": "ai-time",
+   "title": "AI Time",
+   "url": "https://xanderpico.com/threads/ai-time.html",
+   "markdown": "https://xanderpico.com/threads/ai-time.md",
+   "feed": "https://xanderpico.com/feeds/ai-time.xml",
+   "kind": "research",
+   "stage": "in development",
+   "published": "2026-12-23",
+   "updated": "2026-12-23",
+   "guiding_question": "When people put dates on what AI will do, who turns out right, and about what?",
+   "summary": "Forecasts about AI shape decisions about money, policy and work, and a forecast with a date can be checked. In 2026 a one-in-ten call on a great math problem was overtaken within about a year, while a predicted market boom had not arrived by late December, and I found no sign that Isomorphic Labs had begun its first trial of an AI-designed drug. Knowing which kinds of forecast miss, and in which direction, is more useful than another opinion on whether AI is overhyped.",
+   "tags": [
+    "AI & society",
+    "AI & machine learning"
+   ],
+   "related_threads": [],
+   "resources": [
+    {
+     "slug": "ai-time",
+     "title": "AI Time: what people said 2026 would bring, and what happened",
+     "kind": "tracker",
+     "url": "https://xanderpico.com/resources/ai-time/index.html",
+     "published": "2026-12-23",
+     "updated": "2026-12-23",
+     "summary": "Twelve dated calls about AI in 2026, from optimists, skeptics and expert panels, set against what happened. With four to guess, a proof few people understand yet, the spaghetti test, and six calls to grade in January.",
+     "markdown": "https://xanderpico.com/resources/ai-time/index.md"
+    }
+   ],
+   "podcast": [],
+   "records": [
+    {
+     "date": "2026-11-21",
+     "title": "Lean verification of the Riemann Hypothesis",
+     "kind": "milestone",
+     "source": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+     "why": "Two organizations behind the Lean proof checker certify that both the statement and the proof of the Riemann Hypothesis are correct."
+    },
+    {
+     "date": "2026-11-20",
+     "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+     "kind": "paper",
+     "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+     "why": "Estimates how long a software task AI models can complete at about even odds, and says the measurements are getting harder to make."
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Wave 13: Short-Term Cruxes (LEAP)",
+     "kind": "paper",
+     "source": "https://leap.forecastingresearch.org/reports/wave13",
+     "why": "Experts, superforecasters and the public put probabilities on near-term AI events, including a 20% median expert chance that AI solves or substantially assists in solving another Millennium problem by the end of 2026."
+    },
+    {
+     "date": "2025-12-31",
+     "title": "17 predictions for AI in 2026",
+     "kind": "paper",
+     "source": "https://www.understandingai.org/p/17-predictions-for-ai-in-2026",
+     "why": "Dated predictions for 2026, each with a stated probability, including US economic growth under 3.5% and AI completing 20-hour software tasks."
+    },
+    {
+     "date": "2025-12-20",
+     "title": "Six (or seven) predictions for AI 2026 from a Generative AI realist",
+     "kind": "paper",
+     "source": "https://garymarcus.substack.com/p/six-or-seven-predictions-for-ai-2026",
+     "why": "A prominent critic puts his skepticism on the record: no artificial general intelligence in 2026 or 2027, and home robots that stay mostly demonstration."
+    }
+   ]
+  },
+  {
    "id": "growing-up-with-ai",
    "title": "Growing up with AI",
    "url": "https://xanderpico.com/threads/growing-up-with-ai.html",
