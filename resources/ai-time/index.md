@@ -342,5 +342,6 @@ I used Claude, an AI model made by Anthropic, to research and draft this page. T
 
 - Cite as: Alex Pico. “AI Time: what people said 2026 would bring, and what happened.” xanderpico.com, published December 23, 2026. https://xanderpico.com/resources/ai-time/index.html
 - Thread: [AI Time](https://xanderpico.com/threads/ai-time.md)
+- Next in this thread: [Tree of AI Outcomes](https://xanderpico.com/resources/tree-of-ai-outcomes/index.md)
 - Updates for this thread: https://xanderpico.com/feeds/ai-time.xml
 - Site index: https://xanderpico.com/llms.txt · connections between threads: https://xanderpico.com/site.json

@@ -13,6 +13,23 @@
  ],
  "items": [
   {
+   "id": "https://xanderpico.com/resources/tree-of-ai-outcomes/index.html",
+   "url": "https://xanderpico.com/resources/tree-of-ai-outcomes/index.html",
+   "title": "Tracker: Tree of AI Outcomes",
+   "date_published": "2026-12-25T00:00:00Z",
+   "summary": "Five ways AI and the world around it could look by the end of 2028, how likely each seems now, and the dated events that would change the odds. A living page.",
+   "content_text": "Five ways AI and the world around it could look by the end of 2028, how likely each seems now, and the dated events that would change the odds. A living page.",
+   "tags": [
+    "tracker",
+    "AI Time"
+   ],
+   "_thread": {
+    "id": "ai-time",
+    "url": "https://xanderpico.com/threads/ai-time.html",
+    "markdown": "https://xanderpico.com/threads/ai-time.md"
+   }
+  },
+  {
    "id": "https://xanderpico.com/resources/ai-time/index.html",
    "url": "https://xanderpico.com/resources/ai-time/index.html",
    "title": "Tracker: AI Time: what people said 2026 would bring, and what happened",

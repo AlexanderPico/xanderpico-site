@@ -3,7 +3,7 @@ title: "AI Time"
 url: https://xanderpico.com/threads/ai-time.html
 author: Alex Pico
 published: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-25
 kind: thread
 tags: ["AI & society", "AI & machine learning"]
 feed: https://xanderpico.com/feeds/ai-time.xml
@@ -18,6 +18,7 @@ Forecasts about AI shape decisions about money, policy and work, and a forecast 
 ## Resources
 
 - Tracker, 2026-12-23: [AI Time: what people said 2026 would bring, and what happened](https://xanderpico.com/resources/ai-time/index.md) ([web page](https://xanderpico.com/resources/ai-time/index.html)). Twelve dated calls about AI in 2026, from optimists, skeptics and expert panels, set against what happened. With four to guess, a proof few people understand yet, the spaghetti test, and six calls to grade in January.
+- Tracker, 2026-12-25: [Tree of AI Outcomes](https://xanderpico.com/resources/tree-of-ai-outcomes/index.md) ([web page](https://xanderpico.com/resources/tree-of-ai-outcomes/index.html)). Five ways AI and the world around it could look by the end of 2028, how likely each seems now, and the dated events that would change the odds. A living page.
 
 ## Records on this thread
 
@@ -29,6 +30,6 @@ Forecasts about AI shape decisions about money, policy and work, and a forecast 
 
 ---
 
-- Cite as: Alex Pico. “AI Time.” xanderpico.com, published December 23, 2026. https://xanderpico.com/threads/ai-time.html
+- Cite as: Alex Pico. “AI Time.” xanderpico.com, published December 23, 2026, updated December 25, 2026. https://xanderpico.com/threads/ai-time.html
 - Updates for this thread: https://xanderpico.com/feeds/ai-time.xml
 - Site index: https://xanderpico.com/llms.txt · connections between threads: https://xanderpico.com/site.json

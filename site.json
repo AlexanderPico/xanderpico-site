@@ -536,7 +536,7 @@
    "kind": "research",
    "stage": "in development",
    "published": "2026-12-23",
-   "updated": "2026-12-23",
+   "updated": "2026-12-25",
    "guiding_question": "When people put dates on what AI will do, who turns out right, and about what?",
    "summary": "Forecasts about AI shape decisions about money, policy and work, and a forecast with a date can be checked. In 2026 a one-in-ten call on a great math problem was overtaken within about a year, while a predicted market boom had not arrived by late December, and I found no sign that Isomorphic Labs had begun its first trial of an AI-designed drug. Knowing which kinds of forecast miss, and in which direction, is more useful than another opinion on whether AI is overhyped.",
    "tags": [
@@ -554,6 +554,25 @@
      "updated": "2026-12-23",
      "summary": "Twelve dated calls about AI in 2026, from optimists, skeptics and expert panels, set against what happened. With four to guess, a proof few people understand yet, the spaghetti test, and six calls to grade in January.",
      "markdown": "https://xanderpico.com/resources/ai-time/index.md"
+    },
+    {
+     "slug": "tree-of-ai-outcomes",
+     "title": "Tree of AI Outcomes",
+     "kind": "tracker",
+     "url": "https://xanderpico.com/resources/tree-of-ai-outcomes/index.html",
+     "published": "2026-12-25",
+     "updated": "2026-12-25",
+     "summary": "Five ways AI and the world around it could look by the end of 2028, how likely each seems now, and the dated events that would change the odds. A living page.",
+     "markdown": "https://xanderpico.com/resources/tree-of-ai-outcomes/index.md",
+     "tables_csv": [
+      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-1.csv",
+      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-2.csv",
+      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-3.csv",
+      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-4.csv",
+      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-5.csv",
+      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-6.csv",
+      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-7.csv"
+     ]
     }
    ],
    "podcast": [],
