@@ -394,7 +394,7 @@ Art. 99(4) fines up to EUR 15 000 000 or 3% of turnover, listing notified-body r
 
 NIST · Public framework · checks: Organizations that design, develop, deploy or use AI systems (voluntary self-use) · [www.nist.gov](https://www.nist.gov/itl/ai-risk-management-framework)
 
-**Status:** AI RMF 1.0 (January 2023) in use; NIST states a revision is under way ([source](https://www.nist.gov/itl/ai-risk-management-framework), read 2026-11-16)
+**Status:** AI RMF 1.0 (January 2023) in use; a draft version 2.0 is open for public comment until February 8, 2027 ([source](https://www.nist.gov/itl/ai-risk-management-framework), read 2026-12-24)
 
 Who writes the definitions
 
@@ -420,7 +420,7 @@ Until changed by its author
 
 > [nvlpubs.nist.gov](https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf) primary read 2026-11-16
 
-NIST web page (read same date) says a revision is in progress under the White House AI Action Plan; no revised version published in pages read.
+NIST web page (read 2026-12-24) says a draft version 2.0 was released on December 9, 2026, with comments open until February 8, 2027. The quotation is from version 1.0; the draft was not read for this row.
 
 Whose evidence the checker uses
 
@@ -727,7 +727,7 @@ Does the document say what happens to the checker if its judgment turns out wron
 
 First snapshot: 12 arrangements chosen by hand, read on 2026-11-16 from their own documents. The set is not a sample of the field, so no count across it measures the field.
 
-First snapshot. Nothing to compare with yet.
+- 2026-12-24: NIST AI RMF status changed from "a revision is under way" to a draft version 2.0, released December 9, 2026 and open for comment.
 
 ## Snapshot history
 
