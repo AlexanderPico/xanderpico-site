@@ -239,7 +239,7 @@ Show the exact tests and both estimates
 
 - **25 December 2026.** First published: five futures to the end of 2028, with dated tests.
 
-Signposts are checked monthly; odds are revisited each quarter and after big events. Related: [AI Time](https://xanderpico.com/resources/ai-time/index.html) looks back at what was predicted for 2026, and the [frontier labs paths tracker](https://xanderpico.com/resources/frontier-labs-paths/index.html) follows US policy to 2030. Research and commentary, not investment advice.
+Signposts are checked monthly and settled ones are marked; odds are revisited each quarter and after big events. Related: [AI Time](https://xanderpico.com/resources/ai-time/index.html) looks back at what was predicted for 2026, and the [frontier labs paths tracker](https://xanderpico.com/resources/frontier-labs-paths/index.html) follows US policy to 2030. Research and commentary, not investment advice.
 
 ---
 
