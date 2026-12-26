@@ -25,7 +25,7 @@ An attacker only needs one opening: a leaked password, a convincing call, weak r
 
 A password from an old site is tried against email or shopping accounts. AI adds little here; ordinary automation already does most of this.
 
-**Best defence:** use a generated password for each account and protect email first.
+**Best defense:** use a generated password for each account and protect email first.
 
 2
 
@@ -33,7 +33,7 @@ A password from an old site is tried against email or shopping accounts. AI adds
 
 AI can imitate writing or a familiar voice and tailor a story using public information. Caller ID, tone, and personal details are not proof.
 
-**Best defence:** end the incoming contact and call back using a saved number or the number on your card.
+**Best defense:** end the incoming contact and call back using a saved number or the number on your card.
 
 3
 
@@ -41,7 +41,7 @@ AI can imitate writing or a familiar voice and tailor a story using public infor
 
 An old phone number, recovery email, support process, or carrier account can bypass a strong sign-in. AI can help gather details and adapt a script.
 
-**Best defence:** keep a tested recovery method for your most important accounts.
+**Best defense:** keep a tested recovery method for your most important accounts.
 
 4
 
@@ -49,7 +49,7 @@ An old phone number, recovery email, support process, or carrier account can byp
 
 Malware or a stolen browser session can act as though the device is already signed in. Changing the password may not end that access.
 
-**Best defence:** update devices, use a strong device passcode, and revoke sessions after suspected compromise.
+**Best defense:** update devices, use a strong device passcode, and revoke sessions after suspected compromise.
 
 5
 
@@ -57,7 +57,7 @@ Malware or a stolen browser session can act as though the device is already sign
 
 AI can help skilled attackers inspect code and adapt known attacks against login, messaging, payment, or password systems.
 
-**Best defence:** update software you control. If a provider reports a breach, use its official notice, review account changes, and distrust breach-related “support.”
+**Best defense:** update software you control. If a provider reports a breach, use its official notice, review account changes, and distrust breach-related “support.”
 
 ## Your AI buddy needs limits too
 

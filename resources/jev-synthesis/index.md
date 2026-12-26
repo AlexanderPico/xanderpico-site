@@ -60,7 +60,7 @@ Every live run used the pinned version `jev-1.13.0`, logged each call in our log
 | B1–B5, bias battery | Rated alone, it scored the conjunction above its part; shown side by side, it picked the conjunction on none. anchored on unknowable quantities, showed outcome bias, and showed recency rather than primacy. |
 | S1, word similarity | It ranked the 999 pairs like people, r = 0.854 [0.841, 0.868], while using lower numeric levels. |
 | L1, senses of words | Touch was strongest, r = 0.783 [0.745, 0.818]; interoception was weakest, r = 0.494 [0.431, 0.557]. |
-| W1–W4b, sentence-engineering tests | A 64-neuron worm slice saturated and failed as a behavioural test; silent inputs leaked when mixed with active ones, a separate inactive-input list fixed that leak, and edited sentences were followed 88–90% of the time. |
+| W1–W4b, sentence-engineering tests | A 64-neuron worm slice saturated and failed as a behavioral test; silent inputs leaked when mixed with active ones, a separate inactive-input list fixed that leak, and edited sentences were followed 88–90% of the time. |
 
 ### Word pairs: good rank agreement, different levels
 
@@ -78,7 +78,7 @@ Across six perceptual senses, Jev and people selected the same highest-rated sen
 
 ### The headline reversal
 
-The bias battery provides the sharper behavioural contrast. In B3 and B4, the same positive and negative traits were presented in opposite orders. Jev’s rating was lower when the negative traits came last. The later information carried more weight. The later B5 run found the same direction across trait-list lengths and in job-candidate facts. This is the reverse of the first-impression direction used as the human comparison in the project’s Asch-style framing.
+The bias battery provides the sharper behavioral contrast. In B3 and B4, the same positive and negative traits were presented in opposite orders. Jev’s rating was lower when the negative traits came last. The later information carried more weight. The later B5 run found the same direction across trait-list lengths and in job-candidate facts. This is the reverse of the first-impression direction used as the human comparison in the project’s Asch-style framing.
 
 That reversal matters more than a vague claim that an AI “has biases.” It gives builders a testable input property: order belongs in the specification. It gives cognitive researchers a non-human system with a measurable, opposite pattern. We do not know why the reversal happens. It could be a property of list processing, bad-news placement, the wording, or the model’s learned text patterns. The experiments do not separate these explanations.
 
@@ -103,7 +103,7 @@ For AI developers, the message is practical. Calibrate the exact question you wi
 9. No results for other AI models or other methods were looked up here.
 10. Correlation does not show equal scale use, shared representation, or shared mechanism.
 11. The human norms cover English words and the selected samples, not all language.
-12. The worm slice failed because the simple comparison model saturated; it cannot support a behavioural claim about the worm.
+12. The worm slice failed because the simple comparison model saturated; it cannot support a behavioral claim about the worm.
 
 The scorecards are also a limit on our forecasting. B1 had 1 of 6 guesses right. B2 had 4 of 5. S1 had 1.5 of 4 if the mixed order result counts as half right. L1 had 2 of 4, treating its mixed first guess as no point.
 

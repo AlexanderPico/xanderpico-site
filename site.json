@@ -615,6 +615,105 @@
    ]
   },
   {
+   "id": "experience-vs-language",
+   "title": "Experience vs Language",
+   "url": "https://xanderpico.com/threads/experience-vs-language.html",
+   "markdown": "https://xanderpico.com/threads/experience-vs-language.md",
+   "feed": "https://xanderpico.com/feeds/experience-vs-language.xml",
+   "kind": "essay",
+   "stage": "in development",
+   "published": "2026-12-26",
+   "updated": "2026-12-26",
+   "guiding_question": "How far can a machine get by learning from what people have written, and what does it have to find out for itself?",
+   "summary": "Some AI researchers think a machine can become intelligent by learning from what people have written. Others, led by Richard Sutton, think it must learn from its own experience. Five short essays look at that argument through a skipper’s log, a man who could not form memories, robots making espresso, a bakery oven, and a child who was asked why flowers are pink.",
+   "tags": [
+    "AI & machine learning",
+    "AI & society"
+   ],
+   "related_threads": [],
+   "resources": [
+    {
+     "slug": "the-skippers-log",
+     "title": "The Skipper’s Log",
+     "kind": "essay",
+     "url": "https://xanderpico.com/resources/the-skippers-log/index.html",
+     "published": "2026-12-26",
+     "updated": "2026-12-26",
+     "summary": "The better the expert, the less a record of what they did can tell you about why.",
+     "markdown": "https://xanderpico.com/resources/the-skippers-log/index.md"
+    },
+    {
+     "slug": "experience-vs-language-facts",
+     "title": "The facts behind Experience vs Language",
+     "kind": "sources",
+     "url": "https://xanderpico.com/resources/experience-vs-language-facts/index.html",
+     "published": "2026-12-26",
+     "updated": "2026-12-26",
+     "summary": "11 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
+     "markdown": "https://xanderpico.com/resources/experience-vs-language-facts/index.md"
+    }
+   ],
+   "podcast": [],
+   "records": [
+    {
+     "date": "2026-11-18",
+     "title": "Counterfactual World Models: JEPAs That Reason About What If",
+     "kind": "paper",
+     "source": "https://arxiv.org/abs/2611.24778",
+     "why": "Sets out when recorded actions can teach what an action does, with a skipper who steers against a current she feels as the example of when they cannot."
+    },
+    {
+     "date": "2026-11",
+     "title": "Continual-ARC: Measuring Skill Acquisition over a Working Lifetime",
+     "kind": "paper",
+     "source": "https://arxiv.org/abs/2611.14505",
+     "why": "Compares keeping lessons in saved files with training them into a small model, on puzzle kinds it had met before and on new ones."
+    },
+    {
+     "date": "2026-09-03",
+     "title": "OpenAI's GPT-6 Astra on ARC-AGI-3",
+     "kind": "milestone",
+     "source": "https://arcprize.org/blog/astra",
+     "why": "GPT-6 Astra reached 99.9% on a set of small games with no instructions in its best setup, and 62.7% at best in the basic one."
+    },
+    {
+     "date": "2026-08-18",
+     "title": "Rich Sutton and Khurram Javed: Why AI Models Stop Learning, and How to Start It Again",
+     "kind": "milestone",
+     "source": "https://sequoiacap.com/podcast/rich-sutton-and-khurram-javed-why-ai-models-stop-learning-and-how-to-start-it-again",
+     "why": "Javed accepts as much pre-training as anyone wants. His complaint is that a model stops learning once people are using it."
+    },
+    {
+     "date": "2025-11",
+     "title": "A VLA that Learns from Experience",
+     "kind": "release",
+     "source": "https://www.pi.website/blog/pistar06",
+     "why": "The company reports that corrections and practice more than doubled how often its robot succeeded at making espresso."
+    },
+    {
+     "date": "2025-09-26",
+     "title": "Richard Sutton: Father of RL thinks LLMs are a dead end",
+     "kind": "milestone",
+     "source": "https://www.dwarkesh.com/p/richard-sutton",
+     "why": "Sutton says language models can predict what a person would say but not what will happen."
+    },
+    {
+     "date": "2023-03-27",
+     "title": "Ilya Sutskever: Why next-token prediction could surpass human intelligence",
+     "kind": "milestone",
+     "source": "https://www.dwarkesh.com/p/ilya-sutskever",
+     "why": "Sutskever argues that predicting the next token well means understanding the reality that led to its creation."
+    },
+    {
+     "date": "2021",
+     "title": "Shared understanding of color among sighted and blind adults",
+     "kind": "paper",
+     "source": "https://www.pnas.org/doi/10.1073/pnas.2020192118",
+     "why": "Blind and sighted adults differed on what color a banana is but agreed on why two bananas are likelier to match than two cars."
+    }
+   ]
+  },
+  {
    "id": "growing-up-with-ai",
    "title": "Growing up with AI",
    "url": "https://xanderpico.com/threads/growing-up-with-ai.html",

@@ -66,7 +66,7 @@ We mentioned a random-looking “10” or “90” before asking for an estimate
 - **Outcome bias, present.** The same decision, with the same information at the time, was rated slightly better when it turned out well (+0.35 on a 9-point scale, 20 of 20 decisions), even though the question said to judge by what was known then. People do this too: in Baron and Hershey’s studies they understood they had the decision maker’s information and were asked about decision quality, yet rated good outcomes higher.3
 - **Dilution, small.** Adding irrelevant facts made its judgments about 0.2 points less extreme, which is the direction reported for people.6
 - **Framing, none.** The same choice worded as lives saved or lives lost made no difference. The 2026 study found framing among the strongest effects in chat models,5 so Jev is not behaving like a small chatbot.
-- **Halo, none.** Whether a person was described as strikingly good-looking or as having a scar did not move judgments of honesty, maths ability or reliability. Its answers sat near “neutral”, so there may have been little room to move.
+- **Halo, none.** Whether a person was described as strikingly good-looking or as having a scar did not move judgments of honesty, math ability or reliability. Its answers sat near “neutral”, so there may have been little room to move.
 - **Base-rate neglect, none.** On Bayes problems stated as probabilities it was right 288 of 288 times; GPT-3 also avoided a base-rate trap.4
 - **Sunk cost, nearly none.** 30% were willing to continue when money was already spent, 27% when it was not.
 
