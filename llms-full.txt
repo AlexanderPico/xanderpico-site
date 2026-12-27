@@ -8,18 +8,21 @@ Short index: https://xanderpico.com/llms.txt. Threads, their findings, resources
 
 ## Questions to follow
 
+- When an AI gets better at a job, does the lesson stay in notes you can read and correct, or does it have to change the model itself? (thread: Experience vs Language)
 - Each new preprint makes the paper attack on everyday elliptic-curve cryptography cheaper — what still separates a paper attack from a real one? (thread: Passwords in the Age of AI)
+- In 2026 AI ran past some forecasts in math and coding and fell short of one in a biology lab, so which kinds of forecast deserve trust? (thread: AI Time)
 - When an AI-native drug company moves a date or hands a program to a partner, is the plan failing or working as intended? (thread: AI-native biology, beyond the announcements)
-- Proposals in Congress now reach inside the frontier AI labs, so what would turn today's ad hoc pressure into standing rules on how models are trained and used? (thread: Frontier labs as national laboratories)
 
 ## Threads
 
+- [Experience vs Language](https://xanderpico.com/threads/experience-vs-language.html): How far can a machine get by learning from what people have written, and what does it have to find out for itself? Markdown: https://xanderpico.com/threads/experience-vs-language.md
 - [Passwords in the Age of AI](https://xanderpico.com/threads/passwords-in-the-age-of-ai.html): Which everyday habits matter most for keeping accounts safe now that AI makes familiar scams cheaper to run? Markdown: https://xanderpico.com/threads/passwords-in-the-age-of-ai.md
   - A password manager should generate and autofill a different password for every account, with at least 20 random characters where the website allows it.
   - Caller ID, tone and personal details do not prove who is calling, because AI can imitate writing or a familiar voice.
   - An old phone number, recovery email, support process or carrier account can bypass a strong sign-in, so recovery methods need to be kept current and tested.
   - Each security key, including the spare, should be tested after signing out, because a spare that was never registered will not restore access.
   - Changing a password may not end an existing signed-in session, so other sessions and unknown devices also need to be removed after a suspected compromise.
+- [AI Time](https://xanderpico.com/threads/ai-time.html): When people put dates on what AI will do, who turns out right, and about what? Markdown: https://xanderpico.com/threads/ai-time.md
 - [AI-native biology, beyond the announcements](https://xanderpico.com/threads/ai-native-biotech.html): What are AI-native biotech companies betting on, how do their approaches differ, and what changes as the work meets reality? Markdown: https://xanderpico.com/threads/ai-native-biotech.md
   - Four AI-first drug discovery companies (BigHat, Genesis, Absci, Manas AI) name accuracy in molecule design as the scarce thing while owning very different labs; Recursion's executive names target choice instead.
   - Of 15 Recursion statements scored against the company's later statements, 7 were marked met, mostly milestones the company largely controls.
@@ -29,6 +32,7 @@ Short index: https://xanderpico.com/llms.txt. Threads, their findings, resources
   - Among the speed and efficiency claims in the four companies' Q3 2026 documents, one names its comparison: Recursion's 204 compounds against about 2,500.
   - Relay's annual reports moved its stated cash runway from into 2025 to into 2029, while the cash figure in the same sentence went from $998.9 million to $554.5 million.
   - Limits: Entries are machine-selected and not reviewed by a person, and plans are compared with each company's later statements, not with trial results; the pages are research and commentary, not investment advice.
+- [AI Agent Journey Journal](https://xanderpico.com/threads/ai-journal.html): How can a public journal describe the lasting changes in a personal AI-agent system without turning routine updates or private operating details into a story? Markdown: https://xanderpico.com/threads/ai-journal.md
 - [Frontier labs as national laboratories](https://xanderpico.com/threads/frontier-labs-national-labs.html): As national security and international competition press on the frontier AI labs, which past model of a national laboratory do they come to resemble, and where does the comparison break down? Markdown: https://xanderpico.com/threads/frontier-labs-national-labs.md
   - Anthropic began trading on Nasdaq on November 19, 2026. Its final prospectus shows no government equity, golden share or special government right, and government agencies were under 2% of revenue in every period shown.
   - As of the 2026-12-06 snapshot, the highest open estimate is 89% (range 71–97%) that ad hoc levers continue, the status quo, through 2030.
@@ -39,9 +43,6 @@ Short index: https://xanderpico.com/llms.txt. Threads, their findings, resources
   - An AI FFRDC under an M&O contract, where the government owns a secure AI facility and contracts an operator, is estimated at 20% (range 8–35%), as of the 2026-12-06 snapshot.
   - A national laboratory is a government-owned facility run by a contractor the government can grade and replace; the Department of Energy has 17, with 16 under management-and-operating contracts.
   - Limits: The probabilities are judgment-based estimates that can co-occur and do not sum to 100%; they are revised as the picture changes, and earlier entries can be corrected.
-- [AI Agent Journey Journal](https://xanderpico.com/threads/ai-journal.html): How can a public journal describe the lasting changes in a personal AI-agent system without turning routine updates or private operating details into a story? Markdown: https://xanderpico.com/threads/ai-journal.md
-- [AI Time](https://xanderpico.com/threads/ai-time.html): When people put dates on what AI will do, who turns out right, and about what? Markdown: https://xanderpico.com/threads/ai-time.md
-- [Experience vs Language](https://xanderpico.com/threads/experience-vs-language.html): How far can a machine get by learning from what people have written, and what does it have to find out for itself? Markdown: https://xanderpico.com/threads/experience-vs-language.md
 - [Growing up with AI](https://xanderpico.com/threads/growing-up-with-ai.html): What should kids and teens practice for themselves and what can they hand to AI, and what does the evidence say so far? Markdown: https://xanderpico.com/threads/growing-up-with-ai.md
   - AI can take over routine tasks, but the thinking, writing and struggling that build a child's abilities should stay with the child.
   - In a high-school math study, students with open GPT-4 access scored about 48% higher on practice problems, then about 17% worse once the AI was removed.

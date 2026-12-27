@@ -24,6 +24,115 @@
  },
  "threads": [
   {
+   "id": "experience-vs-language",
+   "title": "Experience vs Language",
+   "url": "https://xanderpico.com/threads/experience-vs-language.html",
+   "markdown": "https://xanderpico.com/threads/experience-vs-language.md",
+   "feed": "https://xanderpico.com/feeds/experience-vs-language.xml",
+   "kind": "essay",
+   "stage": "in development",
+   "published": "2026-12-26",
+   "updated": "2026-12-27",
+   "guiding_question": "How far can a machine get by learning from what people have written, and what does it have to find out for itself?",
+   "summary": "Some AI researchers think a machine can become intelligent by learning from what people have written. Others, led by Richard Sutton, think it must learn from its own experience. Five short essays look at that argument through a skipper’s log, a man who could not form memories, robots making espresso, a bakery oven, and a child who was asked why flowers are pink.",
+   "tags": [
+    "AI & machine learning",
+    "AI & society"
+   ],
+   "related_threads": [],
+   "resources": [
+    {
+     "slug": "the-skippers-log",
+     "title": "The Skipper’s Log",
+     "kind": "essay",
+     "url": "https://xanderpico.com/resources/the-skippers-log/index.html",
+     "published": "2026-12-26",
+     "updated": "2026-12-26",
+     "summary": "The better the expert, the less a record of what they did can tell you about why.",
+     "markdown": "https://xanderpico.com/resources/the-skippers-log/index.md"
+    },
+    {
+     "slug": "experience-vs-language-facts",
+     "title": "The facts behind Experience vs Language",
+     "kind": "sources",
+     "url": "https://xanderpico.com/resources/experience-vs-language-facts/index.html",
+     "published": "2026-12-26",
+     "updated": "2026-12-27",
+     "summary": "20 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
+     "markdown": "https://xanderpico.com/resources/experience-vs-language-facts/index.md"
+    },
+    {
+     "slug": "the-diary-and-the-habit",
+     "title": "The Diary and the Habit",
+     "kind": "essay",
+     "url": "https://xanderpico.com/resources/the-diary-and-the-habit/index.html",
+     "published": "2026-12-27",
+     "updated": "2026-12-27",
+     "summary": "When an AI learns something, does the lesson stay in its notes or change the reader?",
+     "markdown": "https://xanderpico.com/resources/the-diary-and-the-habit/index.md"
+    }
+   ],
+   "podcast": [],
+   "records": [
+    {
+     "date": "2026-11-18",
+     "title": "Counterfactual World Models: JEPAs That Reason About What If",
+     "kind": "paper",
+     "source": "https://arxiv.org/abs/2611.24778",
+     "why": "Sets out when recorded actions can teach what an action does, with a skipper who steers against a current she feels as the example of when they cannot."
+    },
+    {
+     "date": "2026-11",
+     "title": "Continual-ARC: Measuring Skill Acquisition over a Working Lifetime",
+     "kind": "paper",
+     "source": "https://arxiv.org/abs/2611.14505",
+     "why": "Compares keeping lessons in saved files with training them into a small model, on puzzle kinds it had met before and on new ones."
+    },
+    {
+     "date": "2026-09-03",
+     "title": "OpenAI's GPT-6 Astra on ARC-AGI-3",
+     "kind": "milestone",
+     "source": "https://arcprize.org/blog/astra",
+     "why": "GPT-6 Astra reached 99.9% on a set of small games with no instructions in its best setup, and 62.7% at best in the basic one."
+    },
+    {
+     "date": "2026-08-18",
+     "title": "Rich Sutton and Khurram Javed: Why AI Models Stop Learning, and How to Start It Again",
+     "kind": "milestone",
+     "source": "https://sequoiacap.com/podcast/rich-sutton-and-khurram-javed-why-ai-models-stop-learning-and-how-to-start-it-again",
+     "why": "Javed accepts as much pre-training as anyone wants. His complaint is that a model stops learning once people are using it."
+    },
+    {
+     "date": "2025-11",
+     "title": "A VLA that Learns from Experience",
+     "kind": "release",
+     "source": "https://www.pi.website/blog/pistar06",
+     "why": "The company reports that corrections and practice more than doubled how often its robot succeeded at making espresso."
+    },
+    {
+     "date": "2025-09-26",
+     "title": "Richard Sutton: Father of RL thinks LLMs are a dead end",
+     "kind": "milestone",
+     "source": "https://www.dwarkesh.com/p/richard-sutton",
+     "why": "Sutton says language models can predict what a person would say but not what will happen."
+    },
+    {
+     "date": "2023-03-27",
+     "title": "Ilya Sutskever: Why next-token prediction could surpass human intelligence",
+     "kind": "milestone",
+     "source": "https://www.dwarkesh.com/p/ilya-sutskever",
+     "why": "Sutskever argues that predicting the next token well means understanding the reality that led to its creation."
+    },
+    {
+     "date": "2021",
+     "title": "Shared understanding of color among sighted and blind adults",
+     "kind": "paper",
+     "source": "https://www.pnas.org/doi/10.1073/pnas.2020192118",
+     "why": "Blind and sighted adults differed on what color a banana is but agreed on why two bananas are likelier to match than two cars."
+    }
+   ]
+  },
+  {
    "id": "passwords-in-the-age-of-ai",
    "title": "Passwords in the Age of AI",
    "url": "https://xanderpico.com/threads/passwords-in-the-age-of-ai.html",
@@ -130,6 +239,93 @@
      "kind": "milestone",
      "source": "https://www.ic3.gov/PSA/2024/PSA241203",
      "why": "The FBI warned that criminals use generative AI to commit fraud on a larger scale and with more believable schemes, reducing the time and effort needed to deceive targets."
+    }
+   ]
+  },
+  {
+   "id": "ai-time",
+   "title": "AI Time",
+   "url": "https://xanderpico.com/threads/ai-time.html",
+   "markdown": "https://xanderpico.com/threads/ai-time.md",
+   "feed": "https://xanderpico.com/feeds/ai-time.xml",
+   "kind": "research",
+   "stage": "in development",
+   "published": "2026-12-23",
+   "updated": "2026-12-25",
+   "guiding_question": "When people put dates on what AI will do, who turns out right, and about what?",
+   "summary": "Forecasts about AI shape decisions about money, policy and work, and a forecast with a date can be checked. In 2026 a one-in-ten call on a great math problem was overtaken within about a year, while a predicted market boom had not arrived by late December, and I found no sign that Isomorphic Labs had begun its first trial of an AI-designed drug. Knowing which kinds of forecast miss, and in which direction, is more useful than another opinion on whether AI is overhyped.",
+   "tags": [
+    "AI & society",
+    "AI & machine learning"
+   ],
+   "related_threads": [],
+   "resources": [
+    {
+     "slug": "ai-time",
+     "title": "AI Time: what people said 2026 would bring, and what happened",
+     "kind": "tracker",
+     "url": "https://xanderpico.com/resources/ai-time/index.html",
+     "published": "2026-12-23",
+     "updated": "2026-12-23",
+     "summary": "Twelve dated calls about AI in 2026, from optimists, skeptics and expert panels, set against what happened. With four to guess, a proof few people understand yet, the spaghetti test, and six calls to grade in January.",
+     "markdown": "https://xanderpico.com/resources/ai-time/index.md"
+    },
+    {
+     "slug": "tree-of-ai-outcomes",
+     "title": "Tree of AI Outcomes",
+     "kind": "tracker",
+     "url": "https://xanderpico.com/resources/tree-of-ai-outcomes/index.html",
+     "published": "2026-12-25",
+     "updated": "2026-12-25",
+     "summary": "Five ways AI and the world around it could look by the end of 2028, how likely each seems now, and the dated events that would change the odds. A living page.",
+     "markdown": "https://xanderpico.com/resources/tree-of-ai-outcomes/index.md",
+     "tables_csv": [
+      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-1.csv",
+      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-2.csv",
+      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-3.csv",
+      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-4.csv",
+      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-5.csv",
+      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-6.csv",
+      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-7.csv"
+     ]
+    }
+   ],
+   "podcast": [],
+   "records": [
+    {
+     "date": "2026-11-21",
+     "title": "Lean verification of the Riemann Hypothesis",
+     "kind": "milestone",
+     "source": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+     "why": "Two organizations behind the Lean proof checker certify that both the statement and the proof of the Riemann Hypothesis are correct."
+    },
+    {
+     "date": "2026-11-20",
+     "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+     "kind": "paper",
+     "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+     "why": "Estimates how long a software task AI models can complete at about even odds, and says the measurements are getting harder to make."
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Wave 13: Short-Term Cruxes (LEAP)",
+     "kind": "paper",
+     "source": "https://leap.forecastingresearch.org/reports/wave13",
+     "why": "Experts, superforecasters and the public put probabilities on near-term AI events, including a 20% median expert chance that AI solves or substantially assists in solving another Millennium problem by the end of 2026."
+    },
+    {
+     "date": "2025-12-31",
+     "title": "17 predictions for AI in 2026",
+     "kind": "paper",
+     "source": "https://www.understandingai.org/p/17-predictions-for-ai-in-2026",
+     "why": "Dated predictions for 2026, each with a stated probability, including US economic growth under 3.5% and AI completing 20-hour software tasks."
+    },
+    {
+     "date": "2025-12-20",
+     "title": "Six (or seven) predictions for AI 2026 from a Generative AI realist",
+     "kind": "paper",
+     "source": "https://garymarcus.substack.com/p/six-or-seven-predictions-for-ai-2026",
+     "why": "A prominent critic puts his skepticism on the record: no artificial general intelligence in 2026 or 2027, and home robots that stay mostly demonstration."
     }
    ]
   },
@@ -321,6 +517,56 @@
    ]
   },
   {
+   "id": "ai-journal",
+   "title": "AI Agent Journey Journal",
+   "url": "https://xanderpico.com/threads/ai-journal.html",
+   "markdown": "https://xanderpico.com/threads/ai-journal.md",
+   "feed": "https://xanderpico.com/feeds/ai-journal.xml",
+   "kind": "journal",
+   "stage": "published",
+   "published": "2026-08-19",
+   "updated": "2026-10-26",
+   "guiding_question": "How can a public journal describe the lasting changes in a personal AI-agent system without turning routine updates or private operating details into a story?",
+   "summary": "A static, evidence-backed journal about changes from conversational AI assistants toward persistent local agent systems. It records directional changes in architecture, operation, governance, and understanding rather than routine updates.",
+   "tags": [
+    "AI & machine learning",
+    "AI & society"
+   ],
+   "related_threads": [],
+   "resources": [],
+   "podcast": [],
+   "records": [
+    {
+     "date": "2025-12-09",
+     "title": "OWASP Top 10 for Agentic Applications for 2026",
+     "kind": "milestone",
+     "source": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+     "why": "OWASP describes this as a peer-reviewed framework for critical security risks in autonomous and agentic AI systems, with guidance for systems that plan, act, and make decisions across workflows."
+    },
+    {
+     "date": "2025-12-09",
+     "title": "Linux Foundation Announces the Formation of the Agentic AI Foundation (AAIF)",
+     "kind": "milestone",
+     "source": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation",
+     "why": "The Linux Foundation announced the Agentic AI Foundation with founding contributions including the Model Context Protocol and goose, placing agent-development projects under an open-source foundation."
+    },
+    {
+     "date": "2025-03-11",
+     "title": "New tools for building agents",
+     "kind": "release",
+     "source": "https://openai.com/index/new-tools-for-building-agents/",
+     "why": "OpenAI announced the Responses API, built-in tools, an Agents SDK, and observability tools for building and inspecting agent workflows."
+    },
+    {
+     "date": "2024-11-05",
+     "title": "Model Context Protocol initial 2024-11-05 revision",
+     "kind": "release",
+     "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases/tag/2024-11-05",
+     "why": "The release page identifies this as the initial 2024-11-05 revision of the Model Context Protocol, a public protocol relevant to connecting agent systems with tools and data."
+    }
+   ]
+  },
+  {
    "id": "frontier-labs-national-labs",
    "title": "Frontier labs as national laboratories",
    "url": "https://xanderpico.com/threads/frontier-labs-national-labs.html",
@@ -474,252 +720,6 @@
      "kind": "milestone",
      "source": "https://www.energy.gov/articles/doe-announces-roadmap-new-initiative-artificial-intelligence-science-security-and",
      "why": "DOE's roadmap for FASST, an initiative in which DOE and its 17 national laboratories aim to build integrated scientific AI systems for science, energy and national security with academic and industry partners."
-    }
-   ]
-  },
-  {
-   "id": "ai-journal",
-   "title": "AI Agent Journey Journal",
-   "url": "https://xanderpico.com/threads/ai-journal.html",
-   "markdown": "https://xanderpico.com/threads/ai-journal.md",
-   "feed": "https://xanderpico.com/feeds/ai-journal.xml",
-   "kind": "journal",
-   "stage": "published",
-   "published": "2026-08-19",
-   "updated": "2026-10-26",
-   "guiding_question": "How can a public journal describe the lasting changes in a personal AI-agent system without turning routine updates or private operating details into a story?",
-   "summary": "A static, evidence-backed journal about changes from conversational AI assistants toward persistent local agent systems. It records directional changes in architecture, operation, governance, and understanding rather than routine updates.",
-   "tags": [
-    "AI & machine learning",
-    "AI & society"
-   ],
-   "related_threads": [],
-   "resources": [],
-   "podcast": [],
-   "records": [
-    {
-     "date": "2025-12-09",
-     "title": "OWASP Top 10 for Agentic Applications for 2026",
-     "kind": "milestone",
-     "source": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
-     "why": "OWASP describes this as a peer-reviewed framework for critical security risks in autonomous and agentic AI systems, with guidance for systems that plan, act, and make decisions across workflows."
-    },
-    {
-     "date": "2025-12-09",
-     "title": "Linux Foundation Announces the Formation of the Agentic AI Foundation (AAIF)",
-     "kind": "milestone",
-     "source": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation",
-     "why": "The Linux Foundation announced the Agentic AI Foundation with founding contributions including the Model Context Protocol and goose, placing agent-development projects under an open-source foundation."
-    },
-    {
-     "date": "2025-03-11",
-     "title": "New tools for building agents",
-     "kind": "release",
-     "source": "https://openai.com/index/new-tools-for-building-agents/",
-     "why": "OpenAI announced the Responses API, built-in tools, an Agents SDK, and observability tools for building and inspecting agent workflows."
-    },
-    {
-     "date": "2024-11-05",
-     "title": "Model Context Protocol initial 2024-11-05 revision",
-     "kind": "release",
-     "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases/tag/2024-11-05",
-     "why": "The release page identifies this as the initial 2024-11-05 revision of the Model Context Protocol, a public protocol relevant to connecting agent systems with tools and data."
-    }
-   ]
-  },
-  {
-   "id": "ai-time",
-   "title": "AI Time",
-   "url": "https://xanderpico.com/threads/ai-time.html",
-   "markdown": "https://xanderpico.com/threads/ai-time.md",
-   "feed": "https://xanderpico.com/feeds/ai-time.xml",
-   "kind": "research",
-   "stage": "in development",
-   "published": "2026-12-23",
-   "updated": "2026-12-25",
-   "guiding_question": "When people put dates on what AI will do, who turns out right, and about what?",
-   "summary": "Forecasts about AI shape decisions about money, policy and work, and a forecast with a date can be checked. In 2026 a one-in-ten call on a great math problem was overtaken within about a year, while a predicted market boom had not arrived by late December, and I found no sign that Isomorphic Labs had begun its first trial of an AI-designed drug. Knowing which kinds of forecast miss, and in which direction, is more useful than another opinion on whether AI is overhyped.",
-   "tags": [
-    "AI & society",
-    "AI & machine learning"
-   ],
-   "related_threads": [],
-   "resources": [
-    {
-     "slug": "ai-time",
-     "title": "AI Time: what people said 2026 would bring, and what happened",
-     "kind": "tracker",
-     "url": "https://xanderpico.com/resources/ai-time/index.html",
-     "published": "2026-12-23",
-     "updated": "2026-12-23",
-     "summary": "Twelve dated calls about AI in 2026, from optimists, skeptics and expert panels, set against what happened. With four to guess, a proof few people understand yet, the spaghetti test, and six calls to grade in January.",
-     "markdown": "https://xanderpico.com/resources/ai-time/index.md"
-    },
-    {
-     "slug": "tree-of-ai-outcomes",
-     "title": "Tree of AI Outcomes",
-     "kind": "tracker",
-     "url": "https://xanderpico.com/resources/tree-of-ai-outcomes/index.html",
-     "published": "2026-12-25",
-     "updated": "2026-12-25",
-     "summary": "Five ways AI and the world around it could look by the end of 2028, how likely each seems now, and the dated events that would change the odds. A living page.",
-     "markdown": "https://xanderpico.com/resources/tree-of-ai-outcomes/index.md",
-     "tables_csv": [
-      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-1.csv",
-      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-2.csv",
-      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-3.csv",
-      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-4.csv",
-      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-5.csv",
-      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-6.csv",
-      "https://xanderpico.com/resources/tree-of-ai-outcomes/data/table-7.csv"
-     ]
-    }
-   ],
-   "podcast": [],
-   "records": [
-    {
-     "date": "2026-11-21",
-     "title": "Lean verification of the Riemann Hypothesis",
-     "kind": "milestone",
-     "source": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-     "why": "Two organizations behind the Lean proof checker certify that both the statement and the proof of the Riemann Hypothesis are correct."
-    },
-    {
-     "date": "2026-11-20",
-     "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
-     "kind": "paper",
-     "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
-     "why": "Estimates how long a software task AI models can complete at about even odds, and says the measurements are getting harder to make."
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Wave 13: Short-Term Cruxes (LEAP)",
-     "kind": "paper",
-     "source": "https://leap.forecastingresearch.org/reports/wave13",
-     "why": "Experts, superforecasters and the public put probabilities on near-term AI events, including a 20% median expert chance that AI solves or substantially assists in solving another Millennium problem by the end of 2026."
-    },
-    {
-     "date": "2025-12-31",
-     "title": "17 predictions for AI in 2026",
-     "kind": "paper",
-     "source": "https://www.understandingai.org/p/17-predictions-for-ai-in-2026",
-     "why": "Dated predictions for 2026, each with a stated probability, including US economic growth under 3.5% and AI completing 20-hour software tasks."
-    },
-    {
-     "date": "2025-12-20",
-     "title": "Six (or seven) predictions for AI 2026 from a Generative AI realist",
-     "kind": "paper",
-     "source": "https://garymarcus.substack.com/p/six-or-seven-predictions-for-ai-2026",
-     "why": "A prominent critic puts his skepticism on the record: no artificial general intelligence in 2026 or 2027, and home robots that stay mostly demonstration."
-    }
-   ]
-  },
-  {
-   "id": "experience-vs-language",
-   "title": "Experience vs Language",
-   "url": "https://xanderpico.com/threads/experience-vs-language.html",
-   "markdown": "https://xanderpico.com/threads/experience-vs-language.md",
-   "feed": "https://xanderpico.com/feeds/experience-vs-language.xml",
-   "kind": "essay",
-   "stage": "in development",
-   "published": "2026-12-26",
-   "updated": "2026-12-27",
-   "guiding_question": "How far can a machine get by learning from what people have written, and what does it have to find out for itself?",
-   "summary": "Some AI researchers think a machine can become intelligent by learning from what people have written. Others, led by Richard Sutton, think it must learn from its own experience. Five short essays look at that argument through a skipper’s log, a man who could not form memories, robots making espresso, a bakery oven, and a child who was asked why flowers are pink.",
-   "tags": [
-    "AI & machine learning",
-    "AI & society"
-   ],
-   "related_threads": [],
-   "resources": [
-    {
-     "slug": "the-skippers-log",
-     "title": "The Skipper’s Log",
-     "kind": "essay",
-     "url": "https://xanderpico.com/resources/the-skippers-log/index.html",
-     "published": "2026-12-26",
-     "updated": "2026-12-26",
-     "summary": "The better the expert, the less a record of what they did can tell you about why.",
-     "markdown": "https://xanderpico.com/resources/the-skippers-log/index.md"
-    },
-    {
-     "slug": "experience-vs-language-facts",
-     "title": "The facts behind Experience vs Language",
-     "kind": "sources",
-     "url": "https://xanderpico.com/resources/experience-vs-language-facts/index.html",
-     "published": "2026-12-26",
-     "updated": "2026-12-27",
-     "summary": "20 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
-     "markdown": "https://xanderpico.com/resources/experience-vs-language-facts/index.md"
-    },
-    {
-     "slug": "the-diary-and-the-habit",
-     "title": "The Diary and the Habit",
-     "kind": "essay",
-     "url": "https://xanderpico.com/resources/the-diary-and-the-habit/index.html",
-     "published": "2026-12-27",
-     "updated": "2026-12-27",
-     "summary": "When an AI learns something, does the lesson stay in its notes or change the reader?",
-     "markdown": "https://xanderpico.com/resources/the-diary-and-the-habit/index.md"
-    }
-   ],
-   "podcast": [],
-   "records": [
-    {
-     "date": "2026-11-18",
-     "title": "Counterfactual World Models: JEPAs That Reason About What If",
-     "kind": "paper",
-     "source": "https://arxiv.org/abs/2611.24778",
-     "why": "Sets out when recorded actions can teach what an action does, with a skipper who steers against a current she feels as the example of when they cannot."
-    },
-    {
-     "date": "2026-11",
-     "title": "Continual-ARC: Measuring Skill Acquisition over a Working Lifetime",
-     "kind": "paper",
-     "source": "https://arxiv.org/abs/2611.14505",
-     "why": "Compares keeping lessons in saved files with training them into a small model, on puzzle kinds it had met before and on new ones."
-    },
-    {
-     "date": "2026-09-03",
-     "title": "OpenAI's GPT-6 Astra on ARC-AGI-3",
-     "kind": "milestone",
-     "source": "https://arcprize.org/blog/astra",
-     "why": "GPT-6 Astra reached 99.9% on a set of small games with no instructions in its best setup, and 62.7% at best in the basic one."
-    },
-    {
-     "date": "2026-08-18",
-     "title": "Rich Sutton and Khurram Javed: Why AI Models Stop Learning, and How to Start It Again",
-     "kind": "milestone",
-     "source": "https://sequoiacap.com/podcast/rich-sutton-and-khurram-javed-why-ai-models-stop-learning-and-how-to-start-it-again",
-     "why": "Javed accepts as much pre-training as anyone wants. His complaint is that a model stops learning once people are using it."
-    },
-    {
-     "date": "2025-11",
-     "title": "A VLA that Learns from Experience",
-     "kind": "release",
-     "source": "https://www.pi.website/blog/pistar06",
-     "why": "The company reports that corrections and practice more than doubled how often its robot succeeded at making espresso."
-    },
-    {
-     "date": "2025-09-26",
-     "title": "Richard Sutton: Father of RL thinks LLMs are a dead end",
-     "kind": "milestone",
-     "source": "https://www.dwarkesh.com/p/richard-sutton",
-     "why": "Sutton says language models can predict what a person would say but not what will happen."
-    },
-    {
-     "date": "2023-03-27",
-     "title": "Ilya Sutskever: Why next-token prediction could surpass human intelligence",
-     "kind": "milestone",
-     "source": "https://www.dwarkesh.com/p/ilya-sutskever",
-     "why": "Sutskever argues that predicting the next token well means understanding the reality that led to its creation."
-    },
-    {
-     "date": "2021",
-     "title": "Shared understanding of color among sighted and blind adults",
-     "kind": "paper",
-     "source": "https://www.pnas.org/doi/10.1073/pnas.2020192118",
-     "why": "Blind and sighted adults differed on what color a banana is but agreed on why two bananas are likelier to match than two cars."
     }
    ]
   },
