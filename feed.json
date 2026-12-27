@@ -13,6 +13,23 @@
  ],
  "items": [
   {
+   "id": "https://xanderpico.com/resources/the-diary-and-the-habit/index.html",
+   "url": "https://xanderpico.com/resources/the-diary-and-the-habit/index.html",
+   "title": "Essay: The Diary and the Habit",
+   "date_published": "2026-12-27T00:00:00Z",
+   "summary": "When an AI learns something, does the lesson stay in its notes or change the reader?",
+   "content_text": "When an AI learns something, does the lesson stay in its notes or change the reader?",
+   "tags": [
+    "essay",
+    "Experience vs Language"
+   ],
+   "_thread": {
+    "id": "experience-vs-language",
+    "url": "https://xanderpico.com/threads/experience-vs-language.html",
+    "markdown": "https://xanderpico.com/threads/experience-vs-language.md"
+   }
+  },
+  {
    "id": "https://xanderpico.com/threads/experience-vs-language.html",
    "url": "https://xanderpico.com/threads/experience-vs-language.html",
    "title": "Thread: Experience vs Language",
@@ -34,8 +51,8 @@
    "url": "https://xanderpico.com/resources/experience-vs-language-facts/index.html",
    "title": "Sources: The facts behind Experience vs Language",
    "date_published": "2026-12-26T00:00:00Z",
-   "summary": "11 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
-   "content_text": "11 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
+   "summary": "20 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
+   "content_text": "20 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
    "tags": [
     "sources",
     "Experience vs Language"

@@ -3,7 +3,7 @@ title: "Experience vs Language"
 url: https://xanderpico.com/threads/experience-vs-language.html
 author: Alex Pico
 published: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 kind: thread
 tags: ["AI & machine learning", "AI & society"]
 feed: https://xanderpico.com/feeds/experience-vs-language.xml
@@ -18,7 +18,8 @@ Some AI researchers think a machine can become intelligent by learning from what
 ## Resources
 
 - Essay, 2026-12-26: [The Skipper’s Log](https://xanderpico.com/resources/the-skippers-log/index.md) ([web page](https://xanderpico.com/resources/the-skippers-log/index.html)). The better the expert, the less a record of what they did can tell you about why.
-- Sources, 2026-12-26: [The facts behind Experience vs Language](https://xanderpico.com/resources/experience-vs-language-facts/index.md) ([web page](https://xanderpico.com/resources/experience-vs-language-facts/index.html)). 11 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.
+- Sources, 2026-12-26: [The facts behind Experience vs Language](https://xanderpico.com/resources/experience-vs-language-facts/index.md) ([web page](https://xanderpico.com/resources/experience-vs-language-facts/index.html)). 20 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.
+- Essay, 2026-12-27: [The Diary and the Habit](https://xanderpico.com/resources/the-diary-and-the-habit/index.md) ([web page](https://xanderpico.com/resources/the-diary-and-the-habit/index.html)). When an AI learns something, does the lesson stay in its notes or change the reader?
 
 ## Records on this thread
 
@@ -33,6 +34,6 @@ Some AI researchers think a machine can become intelligent by learning from what
 
 ---
 
-- Cite as: Alex Pico. “Experience vs Language.” xanderpico.com, published December 26, 2026. https://xanderpico.com/threads/experience-vs-language.html
+- Cite as: Alex Pico. “Experience vs Language.” xanderpico.com, published December 26, 2026, updated December 27, 2026. https://xanderpico.com/threads/experience-vs-language.html
 - Updates for this thread: https://xanderpico.com/feeds/experience-vs-language.xml
 - Site index: https://xanderpico.com/llms.txt · connections between threads: https://xanderpico.com/site.json
