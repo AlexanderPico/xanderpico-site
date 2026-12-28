@@ -32,7 +32,7 @@
    "kind": "essay",
    "stage": "in development",
    "published": "2026-12-26",
-   "updated": "2026-12-27",
+   "updated": "2026-12-28",
    "guiding_question": "How far can a machine get by learning from what people have written, and what does it have to find out for itself?",
    "summary": "Some AI researchers think a machine can become intelligent by learning from what people have written. Others, led by Richard Sutton, think it must learn from its own experience. Five short essays look at that argument through a skipper’s log, a man who could not form memories, robots making espresso, a bakery oven, and a child who was asked why flowers are pink.",
    "tags": [
@@ -57,8 +57,8 @@
      "kind": "sources",
      "url": "https://xanderpico.com/resources/experience-vs-language-facts/index.html",
      "published": "2026-12-26",
-     "updated": "2026-12-27",
-     "summary": "20 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
+     "updated": "2026-12-28",
+     "summary": "33 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
      "markdown": "https://xanderpico.com/resources/experience-vs-language-facts/index.md"
     },
     {
@@ -70,6 +70,16 @@
      "updated": "2026-12-27",
      "summary": "When an AI learns something, does the lesson stay in its notes or change the reader?",
      "markdown": "https://xanderpico.com/resources/the-diary-and-the-habit/index.md"
+    },
+    {
+     "slug": "the-mistakes-nobody-recorded",
+     "title": "The Mistakes Nobody Recorded",
+     "kind": "essay",
+     "url": "https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html",
+     "published": "2026-12-28",
+     "updated": "2026-12-28",
+     "summary": "What robots and self-driving cars show about where records run out.",
+     "markdown": "https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.md"
     }
    ],
    "podcast": [],

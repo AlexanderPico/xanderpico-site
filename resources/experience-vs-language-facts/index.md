@@ -3,19 +3,19 @@ title: "The facts behind Experience vs Language"
 url: https://xanderpico.com/resources/experience-vs-language-facts/index.html
 author: Alex Pico
 published: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-28
 kind: sources
 thread: "Experience vs Language"
 thread_url: https://xanderpico.com/threads/experience-vs-language.html
-summary: "20 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about."
+summary: "33 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about."
 ---
 Experience vs Language
 
 # The facts behind the essays
 
-20 facts and quotations from 13 sources. Each one shows where it came from, how closely I read the source, and what to be careful about.
+33 facts and quotations from 23 sources. Each one shows where it came from, how closely I read the source, and what to be careful about.
 
-20 facts
+33 facts
 
 1. Learning what an action does from someone else’s records works only if they tried the actions you care about and chose them using what you can also see, plus chance.
   **Caution:** About records of actions. Extending it to all human writing is my interpretation.
@@ -92,12 +92,60 @@ Experience vs Language
 20. Dwarkesh Patel now bets that very long working sessions will probably be enough for learning on the job.
   **Opinion** in [The Diary and the Habit](https://xanderpico.com/resources/the-diary-and-the-habit/index.html)
   Source: [The avalanche that hit math is coming for AI development](https://www.dwarkesh.com/p/rsi). Dwarkesh Patel, 2026. Relevant section read.
+21. Robots trained only to imitate people succeed about half the time without much trouble. Reliable success is much harder, because small errors compound.
+  **Company claim** in [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html)
+  Source: [π*0.6: a VLA that Learns from Experience](https://www.pi.website/blog/pistar06). Physical Intelligence, November 2025. Read.
+22. With human corrections and practice on its own, a robot more than doubled both its success rate and its successes per hour at making espresso.
+  **Caution:** Company test.
+  **Company claim** in [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html)
+  Source: [π*0.6: a VLA that Learns from Experience](https://www.pi.website/blog/pistar06). Physical Intelligence, November 2025. Read.
+23. Keeping web material in the training helped a robot model most when it had to pick up objects it had never seen.
+  **Caution:** Company test.
+  **Company claim** in [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html)
+  Source: [VLAs that Train Fast, Run Fast, and Generalize Better](https://www.pi.website/research/knowledge_insulation). Physical Intelligence, 2025. Read.
+24. Two leading general-purpose AI models in charge of robots got about halfway through jobs that take a skilled operator 32 and 20 seconds. The company’s own new model got halfway through jobs of just under seven minutes.
+  **Caution:** An estimate by a company grading its own product.
+  **Company claim** in [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html)
+  Source: [π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1). Physical Intelligence, December 16, 2026. Read.
+25. On short tasks, that new model got 83% of the way through on average, and 79% without the step that learns from outcomes.
+  **Caution:** Company test.
+  **Company claim** in [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html)
+  Source: [π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1). Physical Intelligence, December 16, 2026. Read.
+26. On a simulated two-armed robot benchmark, a general-purpose model, in its maker’s own runs, scored above all but one entry on the leaderboard.
+  **Caution:** By the model maker’s account, reported in the trade press.
+  **Company claim** in [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html)
+  Source: [The Year in Humanoids: What Happened in Humanoid Robotics and Physical AI in 2026](https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review). Humanoids Daily, December 2026. Relevant sections read.
+27. Tesla describes one network that takes in camera images and puts out the next driving action, trained on a selection from “500 years of driving.”
+  **Company claim** in [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html)
+  Source: [A Peek into Tesla’s Autonomous Future: Core Tech Revealed by VP Ashok Elluswamy (talk transcript)](https://ceointerviews.ai/interview/721812/). CEO Interviews, October 2025. Transcript read in part.
+28. Tesla’s head of AI on models trained from recorded driving: performance “might look amazing but then it may not translate well to how the car actually drives.”
+  **Caution:** He gave no detailed reasons. The link to compounding mistakes is my reading.
+  **Company claim** in [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html)
+  Source: [A Peek into Tesla’s Autonomous Future: Core Tech Revealed by VP Ashok Elluswamy (talk transcript)](https://ceointerviews.ai/interview/721812/). CEO Interviews, October 2025. Transcript read in part.
+29. Tesla and Waymo have both built simulators that generate a road scene and change it in response to what the car does.
+  **Company claim** in [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html)
+  Source: [A Peek into Tesla’s Autonomous Future: Core Tech Revealed by VP Ashok Elluswamy (talk transcript)](https://ceointerviews.ai/interview/721812/). CEO Interviews, October 2025. Transcript read in part. [The Waymo World Model: A New Frontier For Autonomous Driving Simulation](https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/). Waymo, February 2026. Read in part.
+30. Hyundai plans to put Atlas robots to work in its Georgia factory in 2028, and on assembling components from 2030.
+  **Caution:** A plan, not a result.
+  **Plan** in [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html)
+  Source: [Hyundai’s Atlas Shows Ability to Recover From Mistakes in Factory Trial](https://www.businesskorea.co.kr/news/articleView.html?idxno=283986). BusinessKorea, December 2026. Read.
+31. In a trial published in December 2026, Atlas completed 98 of 100 parts jobs, including those done with human help. Someone stepped in about every 20 minutes.
+  **Company claim** in [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html)
+  Source: [Hyundai’s Atlas Shows Ability to Recover From Mistakes in Factory Trial](https://www.businesskorea.co.kr/news/articleView.html?idxno=283986). BusinessKorea, December 2026. Read.
+32. Elon Musk expects a useful Tesla robot, made at scale, in late 2027. The latest version has already missed the company’s own date for showing it.
+  **Caution:** Trade press report.
+  **Plan** in [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html)
+  Source: [When will Tesla finally show the Optimus V3 robot?](https://teslanewswire.com/articles/tesla-optimus-v3-gen-3-no-reveal-date-shareholder-meeting-dec-2026). Tesla Newswire, December 2026. Read.
+33. Figure says its 400 humanoids upload their attempts, successes and failures alike, every five minutes, to fine-tune its models.
+  **Caution:** No success rate published, according to a trade press report.
+  **Company claim** in [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html)
+  Source: [Introducing The Loop: real-world reinforcement learning at fleet scale](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale). Figure, December 22, 2026. Read. [Figure Puts 400 Humanoids in One Building to Learn Dishwasher Loading by Trial and Error](https://www.humanoidsdaily.com/news/figure-the-loop-400-robots-real-world-reinforcement-learning). Humanoids Daily, December 2026. Read.
 
 ---
 
 ## About this page
 
-- Cite as: Alex Pico. “The facts behind Experience vs Language.” xanderpico.com, published December 26, 2026, updated December 27, 2026. https://xanderpico.com/resources/experience-vs-language-facts/index.html
+- Cite as: Alex Pico. “The facts behind Experience vs Language.” xanderpico.com, published December 26, 2026, updated December 28, 2026. https://xanderpico.com/resources/experience-vs-language-facts/index.html
 - Thread: [Experience vs Language](https://xanderpico.com/threads/experience-vs-language.md)
 - Previous in this thread: [The Skipper’s Log](https://xanderpico.com/resources/the-skippers-log/index.md)
 - Next in this thread: [The Diary and the Habit](https://xanderpico.com/resources/the-diary-and-the-habit/index.md)

@@ -84,5 +84,6 @@ There’s a simple question to ask about the next AI that is said to learn from 
 - Cite as: Alex Pico. “The Diary and the Habit.” xanderpico.com, published December 27, 2026. https://xanderpico.com/resources/the-diary-and-the-habit/index.html
 - Thread: [Experience vs Language](https://xanderpico.com/threads/experience-vs-language.md)
 - Previous in this thread: [The facts behind Experience vs Language](https://xanderpico.com/resources/experience-vs-language-facts/index.md)
+- Next in this thread: [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.md)
 - Updates for this thread: https://xanderpico.com/feeds/experience-vs-language.xml
 - Site index: https://xanderpico.com/llms.txt · connections between threads: https://xanderpico.com/site.json

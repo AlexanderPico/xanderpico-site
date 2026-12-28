@@ -13,6 +13,23 @@
  ],
  "items": [
   {
+   "id": "https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html",
+   "url": "https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html",
+   "title": "Essay: The Mistakes Nobody Recorded",
+   "date_published": "2026-12-28T00:00:00Z",
+   "summary": "What robots and self-driving cars show about where records run out.",
+   "content_text": "What robots and self-driving cars show about where records run out.",
+   "tags": [
+    "essay",
+    "Experience vs Language"
+   ],
+   "_thread": {
+    "id": "experience-vs-language",
+    "url": "https://xanderpico.com/threads/experience-vs-language.html",
+    "markdown": "https://xanderpico.com/threads/experience-vs-language.md"
+   }
+  },
+  {
    "id": "https://xanderpico.com/questions-2026-12-27",
    "url": "https://xanderpico.com/#questions",
    "title": "Questions to follow, updated 2026-12-27",
@@ -62,8 +79,8 @@
    "url": "https://xanderpico.com/resources/experience-vs-language-facts/index.html",
    "title": "Sources: The facts behind Experience vs Language",
    "date_published": "2026-12-26T00:00:00Z",
-   "summary": "20 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
-   "content_text": "20 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
+   "summary": "33 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
+   "content_text": "33 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
    "tags": [
     "sources",
     "Experience vs Language"
