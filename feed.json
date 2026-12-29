@@ -13,6 +13,23 @@
  ],
  "items": [
   {
+   "id": "https://xanderpico.com/resources/the-oven-that-runs-hot/index.html",
+   "url": "https://xanderpico.com/resources/the-oven-that-runs-hot/index.html",
+   "title": "Essay: The Oven That Runs Hot",
+   "date_published": "2026-12-29T00:00:00Z",
+   "summary": "If AI models updated every hour, would that settle the argument about experience?",
+   "content_text": "If AI models updated every hour, would that settle the argument about experience?",
+   "tags": [
+    "essay",
+    "Experience vs Language"
+   ],
+   "_thread": {
+    "id": "experience-vs-language",
+    "url": "https://xanderpico.com/threads/experience-vs-language.html",
+    "markdown": "https://xanderpico.com/threads/experience-vs-language.md"
+   }
+  },
+  {
    "id": "https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html",
    "url": "https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html",
    "title": "Essay: The Mistakes Nobody Recorded",
@@ -79,8 +96,8 @@
    "url": "https://xanderpico.com/resources/experience-vs-language-facts/index.html",
    "title": "Sources: The facts behind Experience vs Language",
    "date_published": "2026-12-26T00:00:00Z",
-   "summary": "33 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
-   "content_text": "33 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
+   "summary": "40 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
+   "content_text": "40 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
    "tags": [
     "sources",
     "Experience vs Language"

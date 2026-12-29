@@ -81,5 +81,6 @@ Other people can tell you much of what they know, including the mistakes they ma
 - Cite as: Alex Pico. “The Mistakes Nobody Recorded.” xanderpico.com, published December 28, 2026. https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html
 - Thread: [Experience vs Language](https://xanderpico.com/threads/experience-vs-language.md)
 - Previous in this thread: [The Diary and the Habit](https://xanderpico.com/resources/the-diary-and-the-habit/index.md)
+- Next in this thread: [The Oven That Runs Hot](https://xanderpico.com/resources/the-oven-that-runs-hot/index.md)
 - Updates for this thread: https://xanderpico.com/feeds/experience-vs-language.xml
 - Site index: https://xanderpico.com/llms.txt · connections between threads: https://xanderpico.com/site.json

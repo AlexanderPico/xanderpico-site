@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="If AI models updated every hour, would that settle the argument about experience?">
+<title>The Oven That Runs Hot</title>
+<style>
+:root{color-scheme:light dark;--bg:#fffdf8;--soft:#f5f1e6;--ink:#13243a;--body:#29394a;--mut:#586674;--line:#d9d4c5;--acc:#1d4fa0}
+@media(prefers-color-scheme:dark){:root{--bg:#13161b;--soft:#1d2229;--ink:#f0ece2;--body:#d5d3cb;--mut:#a3a9b0;--line:#343a43;--acc:#92b4ff}}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--body);font:19px/1.68 Georgia,Iowan Old Style,serif;-webkit-text-size-adjust:100%}
+.site-back{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px;padding:10px 16px;background:#13243a;font:650 14px/1.5 Avenir Next,Avenir,Helvetica Neue,Arial,sans-serif}.site-back a{color:#fff;text-underline-offset:3px;padding:3px 0}
+main{max-width:700px;margin:0 auto;padding:30px 20px 56px}a{color:var(--acc);text-underline-offset:3px}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1{color:var(--ink);font-size:clamp(2rem,7vw,3rem);line-height:1.1;letter-spacing:-.015em;margin:.15em 0 .3em;text-wrap:balance}h2{color:var(--ink);font-size:1.25rem;line-height:1.3;margin:0 0 .5em}
+.ui{font-family:Avenir Next,Avenir,Helvetica Neue,Arial,sans-serif}.eyebrow{font:650 14px/1.5 Avenir Next,Avenir,Helvetica Neue,Arial,sans-serif;color:var(--mut);margin:0}
+.dek{font-size:1.18rem;line-height:1.5;color:var(--mut);margin:0 0 1.6em}p{margin:0 0 1.05em}sup{line-height:0;font:600 .66em Avenir Next,Avenir,Helvetica Neue,Arial,sans-serif}sup a{text-decoration:none;padding:4px 1px}
+.banner{display:block;width:min(100%,1200px);height:auto;margin:0 auto}
+.src{border-top:1px solid var(--line);margin-top:2.6em;padding-top:1.4em;font:15px/1.5 Avenir Next,Avenir,Helvetica Neue,Arial,sans-serif;overflow-wrap:anywhere}.src ol{padding-left:1.5em;margin:0 0 1em}.src li{margin:.55em 0}.src span{color:var(--mut)}li:target{background:var(--soft)}
+.series{border-top:1px solid var(--line);margin-top:2em;padding-top:1.4em;font:16px/1.5 Avenir Next,Avenir,Helvetica Neue,Arial,sans-serif}.series ol{list-style:none;padding:0;margin:0}.series li{padding:7px 0}.series .d{color:var(--mut);display:inline-block;min-width:4.6em}.series [aria-current]{font-weight:700;color:var(--ink)}
+</style>
+
+<!-- seo: added at build time by the site generator -->
+<link rel="canonical" href="https://xanderpico.com/resources/the-oven-that-runs-hot/index.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Alex Pico · xanderpico">
+<meta property="og:title" content="The Oven That Runs Hot">
+<meta property="og:description" content="If AI models updated every hour, would that settle the argument about experience?">
+<meta property="og:url" content="https://xanderpico.com/resources/the-oven-that-runs-hot/index.html">
+<meta property="og:image" content="https://xanderpico.com/resources/the-oven-that-runs-hot/banner.jpg">
+<meta property="og:image:width" content="1536">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="A page shows six identical loaves. In a real oven, loaves darken from gold to burnt black toward one glowing back corner.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Oven That Runs Hot">
+<meta name="twitter:description" content="If AI models updated every hour, would that settle the argument about experience?">
+<link rel="alternate" type="application/rss+xml" title="Pico Bytes" href="../../podcast.xml">
+<link rel="alternate" type="application/rss+xml" title="Alex Pico · xanderpico" href="../../feed.xml">
+<link rel="alternate" type="application/feed+json" title="Alex Pico · xanderpico" href="../../feed.json">
+<meta name="author" content="Alex Pico">
+<link rel="alternate" type="text/markdown" title="This page as Markdown" href="index.md">
+<link rel="alternate" type="application/rss+xml" title="Experience vs Language: updates" href="../../feeds/experience-vs-language.xml">
+<style>.xp-meta{font:13px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:6px 16px 0;opacity:.82}.xp-meta p{margin:.15em 0}.xp-more{border-top:1px solid rgba(127,127,127,.35);margin-top:2.5em;padding:14px 16px 28px}@media print{.xp-meta{display:none}}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://xanderpico.com/resources/the-oven-that-runs-hot/index.html#article",
+   "headline": "The Oven That Runs Hot",
+   "description": "If AI models updated every hour, would that settle the argument about experience?",
+   "url": "https://xanderpico.com/resources/the-oven-that-runs-hot/index.html",
+   "mainEntityOfPage": "https://xanderpico.com/resources/the-oven-that-runs-hot/index.html",
+   "datePublished": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "author": {
+    "@type": "Person",
+    "@id": "https://xanderpico.com/#person",
+    "name": "Alex Pico",
+    "url": "https://xanderpico.com/"
+   },
+   "publisher": {
+    "@id": "https://xanderpico.com/#person"
+   },
+   "image": "https://xanderpico.com/resources/the-oven-that-runs-hot/banner.jpg",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://xanderpico.com/#website",
+    "url": "https://xanderpico.com/",
+    "name": "Alex Pico · xanderpico"
+   },
+   "about": {
+    "@id": "https://xanderpico.com/threads/experience-vs-language.html#article"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://xanderpico.com/resources/the-oven-that-runs-hot/index.html#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://xanderpico.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Resources",
+     "item": "https://xanderpico.com/resources/index.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "The Oven That Runs Hot",
+     "item": "https://xanderpico.com/resources/the-oven-that-runs-hot/index.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /seo -->
+</head><body>
+<nav class="site-back" aria-label="Back to the main site"><a href="../../index.html">&larr; xanderpico.com</a><a href="../../threads/experience-vs-language.html">The Thread: Experience vs Language</a></nav>
+<!-- page facts: added at build time by the site generator -->
+<aside class="xp-meta xp-by" aria-label="Author and date"><p>By Alex Pico · Published December 29, 2026 · Essay in the thread <a href="../../threads/experience-vs-language.html">Experience vs Language</a></p></aside>
+<!-- /page facts -->
+
+<img class="banner" src="banner.jpg" width="1536" height="640" alt="A page shows six identical loaves. In a real oven, loaves darken from gold to burnt black toward one glowing back corner.">
+<main>
+<p class="eyebrow">Experience vs Language, 4 of 5</p>
+<h1>The Oven That Runs Hot</h1>
+<p class="dek">If AI models updated every hour, would that settle the argument about experience?</p>
+<p>I started with a hunch. A brain is a physical network whose connections change slowly, perhaps mostly during sleep or over months of practice. A released AI model is usually a network whose connections don’t change at all. Over a minute or two, then, how different are they? Maybe the argument over whether machines must learn from experience is only about longer stretches of time, and would end if we updated the models often enough.</p>
+<p>Part of that holds up. The part that doesn’t points to a better question.</p>
+<p>Take the short stretch first. Researchers at Google DeepMind had twenty language models play rock-paper-scissors, 500 rounds to a game, against an opponent that always played the move that beats whatever the model had played most. The models weren’t told this. Their connections stayed fixed, and their only clue to the opponent was the record of play so far. Ten of the twenty scored at least as well as a classic learning program that adjusts itself as it plays.<sup><a href="#s1" aria-label="Source 1">1</a></sup> A model could stay frozen and still, in this game, keep up with a learner.</p>
+<p>So far, so good for the hunch. The brain and a frozen model might look alike for a few minutes, but now stretch the time out, and let the model change too. What happens as its updates come closer together?</p>
+<p>Update it monthly, and it is no longer stuck on the day it was released. That answers the complaint that it never learns again. But a monthly helping of new articles is still just reading. A model could take in the news every hour and never find out what happened to anyone who followed its advice.</p>
+<p>Update it daily, from its own successes and failures, and it begins to resemble a brain after a night’s sleep. Shopify says it retrains its assistant for shop owners every day, using failures found in real use.<sup><a href="#s2" aria-label="Source 2">2</a></sup> That is learning from consequences. But whose? A sleeping brain replays its own recent experience. Shopify’s assistant learns from anonymized sessions across millions of shops, and the company describes no separate model for any one of them.<sup><a href="#s2" aria-label="Source 2">2</a></sup></p>
+<p>Update it every hour or two, and there is little waiting left to remove. This, too, already happens. Cursor, which makes software for programmers, said in 2025 that it was rolling out new versions of a model suggesting your next edit throughout the day, each cycle taking an hour and a half to two hours, on a service handling more than 400 million requests a day.<sup><a href="#s3" aria-label="Source 3">3</a></sup> Khurram Javed, who founded a company with Richard Sutton to build machines that learn from their own experience, counts this as continual learning.<sup><a href="#s4" aria-label="Source 4">4</a></sup> No leading chat model was publicly known to do anything like it as of late November.<sup><a href="#s5" aria-label="Source 5">5</a></sup> Still, if the clock were the whole dispute, here is a model for which it would be nearly over.</p>
+<p>Javed isn’t satisfied, though, and his reason has nothing to do with the clock. He wants to teach his own copy something specific, and he doesn’t “want to fight with 100,000 other people” over what it learns.<sup><a href="#s4" aria-label="Source 4">4</a></sup></p>
+<p>The crowd is there for a reason. Push a network hard toward one new experience and it can overwrite what it already knew. In one study, training a model on new facts cut its score on older questions by 89 percent with the ordinary method, though by only 11 percent with a more selective one.<sup><a href="#s6" aria-label="Source 6">6</a></sup> Javed’s account, as an outsider with a rival approach, is that Cursor gets around this by learning from a large batch of many people’s sessions at once.<sup><a href="#s4" aria-label="Source 4">4</a></sup> If he’s right, speed is, for now, bought with numbers. Robots are heading the same way: Figure says 400 of its humanoids upload their attempts at loading dishwashers every five minutes, and get an updated model back.</p>
+<p>Imagine a bakery chain with ten thousand kitchens and one shared recipe, rewritten every hour from how every loaf turned out. It would be a very good recipe. One kitchen’s burnt batch would spare all the others. But suppose your oven runs hot at the back. Other ovens run cold, or hot at the front, and in the average yours disappears. Rewrite the recipe every minute and it still won’t know your oven.</p>
+<p>A crowd can teach you what usually works. Finding out what works here takes someone who stays here.</p>
+<p>You could tape a note above the oven, of course, and for one hot spot that might be plenty. An earlier essay in this series looked at what notes can and can’t do. My question here is what faster updates would settle, and they wouldn’t settle this.</p>
+<p>So go to the last setting: one model, updated at every moment from its own stream of actions and results. This is what Sutton and Javed are asking for. And here, oddly, speed stops being the goal. Sutton’s proposed cure for overwriting begins by giving each connection its own rate of change, with most of them moving in tiny steps.<sup><a href="#s4" aria-label="Source 4">4</a></sup> He calls the problem “totally curable”,<sup><a href="#s4" aria-label="Source 4">4</a></sup> but he has also reportedly said he can’t yet show his full design working at large scale.<sup><a href="#s7" aria-label="Source 7">7</a></sup> So how fast does a mind have to change? In a few places, all at once. In most places, barely at all.</p>
+<p>That’s why I’d stop asking how often a model updates and ask something else. Take two copies of the same model. Put them to work in two different places for a year and let them learn only from how their own work turns out. Then take away their notes and compare them. Has each become better than the other at its own job? Can both still do what they could do on the first day? These are the crucial tests to pass.</p>
+<p>Two frozen copies would come back identical and obviously fail. So would two copies sharing an hourly update, however much they had learned, because they would have learned it together. A pair that passed would have learned from experience in the sense I care about, even if each had been updated only once at the conclusion of the trial.</p>
+<p>Passing this test may not be necessary for intelligence. You could fairly say that the shared model has one enormous life, lived in ten thousand kitchens at once, and for many jobs that may be the better kind to have. But it is a different kind of mind from ours. Send two apprentices from the same bakery to different towns, and a year later nobody asks how quickly their brains changed. You’d just expect each of them to know their own oven.</p>
+<section class="src" aria-labelledby="src"><h2 id="src">Sources</h2><ol><li id="s1"><a href="https://arxiv.org/abs/2612.16519">Dissecting in-context continual learning under passive and active non-stationarity</a>. <span>Wang and others, Google DeepMind, arXiv, December 11, 2026. Relevant pages read.</span></li><li id="s2"><a href="https://shopify.engineering/sidekicks-continual-learning-loop">Sidekick’s continual learning loop</a>. <span>Shopify Engineering, August 5, 2026. Relevant passages read.</span></li><li id="s3"><a href="https://cursor.com/blog/tab-rl">Improving Cursor Tab with online RL</a>. <span>Cursor, September 12, 2025. Relevant passages read.</span></li><li id="s4"><a href="https://sequoiacap.com/podcast/rich-sutton-and-khurram-javed-why-ai-models-stop-learning-and-how-to-start-it-again">Rich Sutton and Khurram Javed: why AI models stop learning, and how to start it again</a>. <span>Sequoia Capital, Training Data podcast, August 18, 2026. Transcript read in part.</span></li><li id="s5"><a href="https://futuresearch.ai/fact-sheets/continual-learning/">Continual learning fact sheet</a>. <span>FutureSearch, November 2026. Read; its own sources not opened.</span></li><li id="s6"><a href="https://arxiv.org/abs/2510.15103">Continual Learning via Sparse Memory Finetuning</a>. <span>arXiv, 2025. Abstract only.</span></li><li id="s7"><a href="https://thetech.com/2026/05/28/sutton-rl-lecture">Richard Sutton talks vision for superintelligence in Dertouzos Lecture on May 13</a>. <span>The Tech, May 28, 2026. Read; quotes are second-hand.</span></li></ol><p><a href="../experience-vs-language-facts/index.html#essay-4">Search the 7 facts behind this essay</a></p></section>
+<nav class="series" aria-labelledby="ser"><h2 id="ser">The series</h2><ol><li><span class="d">Dec 26</span> <a href="../the-skippers-log/index.html">The Skipper’s Log</a></li><li><span class="d">Dec 27</span> <a href="../the-diary-and-the-habit/index.html">The Diary and the Habit</a></li><li><span class="d">Dec 28</span> <a href="../the-mistakes-nobody-recorded/index.html">The Mistakes Nobody Recorded</a></li><li><span class="d">Dec 29</span> <span aria-current="page">The Oven That Runs Hot</span></li></ol></nav>
+</main>
+<!-- page facts: added at build time by the site generator -->
+<aside class="xp-meta xp-more" aria-label="About this page"><p>In this thread · Previous: <a href="../the-mistakes-nobody-recorded/index.html">The Mistakes Nobody Recorded</a></p><p>Follow: <a href="../../feed.xml">RSS feed</a> · <a href="../../feeds/experience-vs-language.xml">this thread only</a> · Also as: <a href="index.md">Markdown</a> · <a href="../../llms.txt">llms.txt</a></p><p>Cite as: Alex Pico. “The Oven That Runs Hot.” xanderpico.com, published December 29, 2026. https://xanderpico.com/resources/the-oven-that-runs-hot/index.html · <a href="../../about.html">About this site</a></p></aside>
+<!-- /page facts -->
+
+</body></html>

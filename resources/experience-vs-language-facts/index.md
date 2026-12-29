@@ -3,19 +3,19 @@ title: "The facts behind Experience vs Language"
 url: https://xanderpico.com/resources/experience-vs-language-facts/index.html
 author: Alex Pico
 published: 2026-12-26
-updated: 2026-12-28
+updated: 2026-12-29
 kind: sources
 thread: "Experience vs Language"
 thread_url: https://xanderpico.com/threads/experience-vs-language.html
-summary: "33 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about."
+summary: "40 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about."
 ---
 Experience vs Language
 
 # The facts behind the essays
 
-33 facts and quotations from 23 sources. Each one shows where it came from, how closely I read the source, and what to be careful about.
+40 facts and quotations from 28 sources. Each one shows where it came from, how closely I read the source, and what to be careful about.
 
-33 facts
+40 facts
 
 1. Learning what an action does from someone else’s records works only if they tried the actions you care about and chose them using what you can also see, plus chance.
   **Caution:** About records of actions. Extending it to all human writing is my interpretation.
@@ -140,12 +140,36 @@ Experience vs Language
   **Caution:** No success rate published, according to a trade press report.
   **Company claim** in [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.html)
   Source: [Introducing The Loop: real-world reinforcement learning at fleet scale](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale). Figure, December 22, 2026. Read. [Figure Puts 400 Humanoids in One Building to Learn Dishwasher Loading by Trial and Error](https://www.humanoidsdaily.com/news/figure-the-loop-400-robots-real-world-reinforcement-learning). Humanoids Daily, December 2026. Read.
+34. Twenty language models played 500 rounds of rock-paper-scissors against an opponent that exploits habits. Ten scored at least as well as a classic learning program, with their weights unchanged.
+  **Study** in [The Oven That Runs Hot](https://xanderpico.com/resources/the-oven-that-runs-hot/index.html)
+  Source: [Dissecting in-context continual learning under passive and active non-stationarity](https://arxiv.org/abs/2612.16519). Wang and others, Google DeepMind, arXiv, December 11, 2026. Relevant pages read.
+35. Shopify says it retrains its assistant for shop owners every day, using failures found in real use.
+  **Company claim** in [The Oven That Runs Hot](https://xanderpico.com/resources/the-oven-that-runs-hot/index.html)
+  Source: [Sidekick’s continual learning loop](https://shopify.engineering/sidekicks-continual-learning-loop). Shopify Engineering, August 5, 2026. Relevant passages read.
+36. Cursor said in 2025 that it was rolling out new versions of a model suggesting your next edit throughout the day, each cycle taking an hour and a half to two hours, on a service handling more than 400 million requests a day.
+  **Company claim** in [The Oven That Runs Hot](https://xanderpico.com/resources/the-oven-that-runs-hot/index.html)
+  Source: [Improving Cursor Tab with online RL](https://cursor.com/blog/tab-rl). Cursor, September 12, 2025. Relevant passages read.
+37. No leading chat model was publicly known to update its weights from live use as of late November 2026.
+  **Caution:** Second-hand; labs may not disclose it.
+  **Study** in [The Oven That Runs Hot](https://xanderpico.com/resources/the-oven-that-runs-hot/index.html)
+  Source: [Continual learning fact sheet](https://futuresearch.ai/fact-sheets/continual-learning/). FutureSearch, November 2026. Read; its own sources not opened.
+38. Training a model on new facts cut its score on older questions by 89% with the ordinary method and 11% with a more selective one.
+  **Caution:** From the abstract.
+  **Study** in [The Oven That Runs Hot](https://xanderpico.com/resources/the-oven-that-runs-hot/index.html)
+  Source: [Continual Learning via Sparse Memory Finetuning](https://arxiv.org/abs/2510.15103). arXiv, 2025. Abstract only.
+39. Javed wants to teach his own copy of a model something specific, and doesn’t “want to fight with 100,000 other people” over what it learns.
+  **Interview** in [The Oven That Runs Hot](https://xanderpico.com/resources/the-oven-that-runs-hot/index.html)
+  Source: [Rich Sutton and Khurram Javed: why AI models stop learning, and how to start it again](https://sequoiacap.com/podcast/rich-sutton-and-khurram-javed-why-ai-models-stop-learning-and-how-to-start-it-again). Sequoia Capital, Training Data podcast, August 18, 2026. Transcript read in part.
+40. Sutton calls the problem of new learning overwriting old “totally curable.”
+  **Caution:** His claim, not a result.
+  **Interview** in [The Oven That Runs Hot](https://xanderpico.com/resources/the-oven-that-runs-hot/index.html)
+  Source: [Rich Sutton and Khurram Javed: why AI models stop learning, and how to start it again](https://sequoiacap.com/podcast/rich-sutton-and-khurram-javed-why-ai-models-stop-learning-and-how-to-start-it-again). Sequoia Capital, Training Data podcast, August 18, 2026. Transcript read in part.
 
 ---
 
 ## About this page
 
-- Cite as: Alex Pico. “The facts behind Experience vs Language.” xanderpico.com, published December 26, 2026, updated December 28, 2026. https://xanderpico.com/resources/experience-vs-language-facts/index.html
+- Cite as: Alex Pico. “The facts behind Experience vs Language.” xanderpico.com, published December 26, 2026, updated December 29, 2026. https://xanderpico.com/resources/experience-vs-language-facts/index.html
 - Thread: [Experience vs Language](https://xanderpico.com/threads/experience-vs-language.md)
 - Previous in this thread: [The Skipper’s Log](https://xanderpico.com/resources/the-skippers-log/index.md)
 - Next in this thread: [The Diary and the Habit](https://xanderpico.com/resources/the-diary-and-the-habit/index.md)
