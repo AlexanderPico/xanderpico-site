@@ -3,19 +3,19 @@ title: "The facts behind Experience vs Language"
 url: https://xanderpico.com/resources/experience-vs-language-facts/index.html
 author: Alex Pico
 published: 2026-12-26
-updated: 2026-12-29
+updated: 2026-12-30
 kind: sources
 thread: "Experience vs Language"
 thread_url: https://xanderpico.com/threads/experience-vs-language.html
-summary: "40 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about."
+summary: "50 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about."
 ---
 Experience vs Language
 
 # The facts behind the essays
 
-40 facts and quotations from 28 sources. Each one shows where it came from, how closely I read the source, and what to be careful about.
+50 facts and quotations from 34 sources. Each one shows where it came from, how closely I read the source, and what to be careful about.
 
-40 facts
+50 facts
 
 1. Learning what an action does from someone else’s records works only if they tried the actions you care about and chose them using what you can also see, plus chance.
   **Caution:** About records of actions. Extending it to all human writing is my interpretation.
@@ -164,12 +164,49 @@ Experience vs Language
   **Caution:** His claim, not a result.
   **Interview** in [The Oven That Runs Hot](https://xanderpico.com/resources/the-oven-that-runs-hot/index.html)
   Source: [Rich Sutton and Khurram Javed: why AI models stop learning, and how to start it again](https://sequoiacap.com/podcast/rich-sutton-and-khurram-javed-why-ai-models-stop-learning-and-how-to-start-it-again). Sequoia Capital, Training Data podcast, August 18, 2026. Transcript read in part.
+41. Asked why the flowers in the woods are pink, a blind child said: “Because we name them pink!”
+  **Caution:** Few children were studied.
+  **Study** in [Most I’ve Seen](https://xanderpico.com/resources/most-ive-seen/index.html)
+  Source: [The structural sources of verb meanings](https://doi.org/10.1207/s15327817la0101_2). Gleitman, Language Acquisition, 1990. Sections on blind children read.
+42. Only half of a group of adults born blind said bananas are yellow, while nearly all sighted adults did. Both groups judged that two bananas are likelier to match than two cars, for similar reasons.
+  **Caution:** 20 blind and 19 sighted adults.
+  **Study** in [Most I’ve Seen](https://xanderpico.com/resources/most-ive-seen/index.html)
+  Source: [Shared understanding of color among sighted and blind adults](https://www.pnas.org/doi/10.1073/pnas.2020192118). Kim, Aheimer, Montané Manrara and Bedny, PNAS, 2021. Main results read.
+43. Some blind adults explained that polar bears are black, to absorb heat. The skin under a polar bear’s white fur is black.
+  **Study** in [Most I’ve Seen](https://xanderpico.com/resources/most-ive-seen/index.html)
+  Source: [Shared understanding of color among sighted and blind adults](https://www.pnas.org/doi/10.1073/pnas.2020192118). Kim, Aheimer, Montané Manrara and Bedny, PNAS, 2021. Main results read.
+44. Just over half of blind adults said sharks have scales, which is right. Three quarters of sighted adults said skin.
+  **Study** in [Most I’ve Seen](https://xanderpico.com/resources/most-ive-seen/index.html)
+  Source: [Knowledge of animal appearance among sighted and blind adults](https://www.pnas.org/doi/full/10.1073/pnas.1900952116). Kim, Elli and Bedny, PNAS, 2019. Relevant results read.
+45. Kelli, a blind girl, had stopped deciding for herself what color things were by age four, and asked sighted adults instead.
+  **Caution:** One child.
+  **Study** in [Most I’ve Seen](https://xanderpico.com/resources/most-ive-seen/index.html)
+  Source: [Constructing meaning from language: visual knowledge in people born blind and in large language models](https://www.annualreviews.org/content/journals/10.1146/annurev-linguistics-011724-121432). Annual Review of Linguistics, 2026. Main sections read.
+46. Two days after gaining sight, five young people could match shapes by touch or by sight, but matched a felt shape to a seen one only 58% of the time, where guessing gives 50%.
+  **Caution:** Five people.
+  **Study** in [Most I’ve Seen](https://xanderpico.com/resources/most-ive-seen/index.html)
+  Source: [The newly sighted fail to match seen with felt](https://www.projectprakash.org/publications/held-2011-nature-neuroscience.pdf). Held and others, Nature Neuroscience, 2011. Results read.
+47. Three of them were tested again. In as little as five days, with no training, their average rose from 54% to 84%.
+  **Caution:** Three people.
+  **Study** in [Most I’ve Seen](https://xanderpico.com/resources/most-ive-seen/index.html)
+  Source: [The newly sighted fail to match seen with felt](https://www.projectprakash.org/publications/held-2011-nature-neuroscience.pdf). Held and others, Nature Neuroscience, 2011. Results read.
+48. The text used to train GPT-3 has been put at roughly 20,000 human years of language.
+  **Caution:** An estimate.
+  **Study** in [Most I’ve Seen](https://xanderpico.com/resources/most-ive-seen/index.html)
+  Source: [Constructing meaning from language: visual knowledge in people born blind and in large language models](https://www.annualreviews.org/content/journals/10.1146/annurev-linguistics-011724-121432). Annual Review of Linguistics, 2026. Main sections read.
+49. Asked why it gave an instruction manual few colors, GPT-4 wrote: “Most I’ve seen usually have a base color, a color for accents, and black text.”
+  **Caution:** One printed example from one older model. The authors call it text-only; another paper describes GPT-4 as also trained on images.
+  **Study** in [Most I’ve Seen](https://xanderpico.com/resources/most-ive-seen/index.html)
+  Source: [Learning visual appearance from language is mediated by causal intuitive theories](https://escholarship.org/uc/item/7cr4t81h). Hauptman, Keil, Landau and Bedny, Cognitive Science Society, 2025. Read.
+50. A woman blind from birth on the meanings of colors: “it’s all learnt by heart.”
+  **Interview** in [Most I’ve Seen](https://xanderpico.com/resources/most-ive-seen/index.html)
+  Source: [Non-visual colour: A qualitative study of how the totally blind and an achromatope navigate colour in the sighted world](https://api.unil.ch/iris/server/api/core/bitstreams/aafa7719-37cc-447e-9a52-2d5b5f97fc3f/content). Jonauskaite and others. Interview passages read.
 
 ---
 
 ## About this page
 
-- Cite as: Alex Pico. “The facts behind Experience vs Language.” xanderpico.com, published December 26, 2026, updated December 29, 2026. https://xanderpico.com/resources/experience-vs-language-facts/index.html
+- Cite as: Alex Pico. “The facts behind Experience vs Language.” xanderpico.com, published December 26, 2026, updated December 30, 2026. https://xanderpico.com/resources/experience-vs-language-facts/index.html
 - Thread: [Experience vs Language](https://xanderpico.com/threads/experience-vs-language.md)
 - Previous in this thread: [The Skipper’s Log](https://xanderpico.com/resources/the-skippers-log/index.md)
 - Next in this thread: [The Diary and the Habit](https://xanderpico.com/resources/the-diary-and-the-habit/index.md)

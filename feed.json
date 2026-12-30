@@ -13,6 +13,23 @@
  ],
  "items": [
   {
+   "id": "https://xanderpico.com/resources/most-ive-seen/index.html",
+   "url": "https://xanderpico.com/resources/most-ive-seen/index.html",
+   "title": "Essay: Most I’ve Seen",
+   "date_published": "2026-12-30T00:00:00Z",
+   "summary": "What people born blind know about color, and what a machine that has only read does not know about itself.",
+   "content_text": "What people born blind know about color, and what a machine that has only read does not know about itself.",
+   "tags": [
+    "essay",
+    "Experience vs Language"
+   ],
+   "_thread": {
+    "id": "experience-vs-language",
+    "url": "https://xanderpico.com/threads/experience-vs-language.html",
+    "markdown": "https://xanderpico.com/threads/experience-vs-language.md"
+   }
+  },
+  {
    "id": "https://xanderpico.com/resources/the-oven-that-runs-hot/index.html",
    "url": "https://xanderpico.com/resources/the-oven-that-runs-hot/index.html",
    "title": "Essay: The Oven That Runs Hot",
@@ -96,8 +113,8 @@
    "url": "https://xanderpico.com/resources/experience-vs-language-facts/index.html",
    "title": "Sources: The facts behind Experience vs Language",
    "date_published": "2026-12-26T00:00:00Z",
-   "summary": "40 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
-   "content_text": "40 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
+   "summary": "50 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
+   "content_text": "50 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
    "tags": [
     "sources",
     "Experience vs Language"

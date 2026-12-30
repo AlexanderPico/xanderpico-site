@@ -32,7 +32,7 @@
    "kind": "essay",
    "stage": "in development",
    "published": "2026-12-26",
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "guiding_question": "How far can a machine get by learning from what people have written, and what does it have to find out for itself?",
    "summary": "Some AI researchers think a machine can become intelligent by learning from what people have written. Others, led by Richard Sutton, think it must learn from its own experience. Five short essays look at that argument through a skipper’s log, a man who could not form memories, robots making espresso, a bakery oven, and a child who was asked why flowers are pink.",
    "tags": [
@@ -57,8 +57,8 @@
      "kind": "sources",
      "url": "https://xanderpico.com/resources/experience-vs-language-facts/index.html",
      "published": "2026-12-26",
-     "updated": "2026-12-29",
-     "summary": "40 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
+     "updated": "2026-12-30",
+     "summary": "50 facts and quotations from the essays. Search and filter them, open each source, and see how closely it was read and what to be careful about.",
      "markdown": "https://xanderpico.com/resources/experience-vs-language-facts/index.md"
     },
     {
@@ -90,6 +90,16 @@
      "updated": "2026-12-29",
      "summary": "If AI models updated every hour, would that settle the argument about experience?",
      "markdown": "https://xanderpico.com/resources/the-oven-that-runs-hot/index.md"
+    },
+    {
+     "slug": "most-ive-seen",
+     "title": "Most I’ve Seen",
+     "kind": "essay",
+     "url": "https://xanderpico.com/resources/most-ive-seen/index.html",
+     "published": "2026-12-30",
+     "updated": "2026-12-30",
+     "summary": "What people born blind know about color, and what a machine that has only read does not know about itself.",
+     "markdown": "https://xanderpico.com/resources/most-ive-seen/index.md"
     }
    ],
    "podcast": [],

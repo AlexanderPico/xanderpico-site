@@ -68,5 +68,6 @@ Passing this test may not be necessary for intelligence. You could fairly say th
 - Cite as: Alex Pico. “The Oven That Runs Hot.” xanderpico.com, published December 29, 2026. https://xanderpico.com/resources/the-oven-that-runs-hot/index.html
 - Thread: [Experience vs Language](https://xanderpico.com/threads/experience-vs-language.md)
 - Previous in this thread: [The Mistakes Nobody Recorded](https://xanderpico.com/resources/the-mistakes-nobody-recorded/index.md)
+- Next in this thread: [Most I’ve Seen](https://xanderpico.com/resources/most-ive-seen/index.md)
 - Updates for this thread: https://xanderpico.com/feeds/experience-vs-language.xml
 - Site index: https://xanderpico.com/llms.txt · connections between threads: https://xanderpico.com/site.json
