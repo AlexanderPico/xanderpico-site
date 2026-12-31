@@ -1,8 +1,8 @@
 ,R1,K1
-Other names,"secp256r1, NIST P-256, prime256v178",secp256k1
-Adopted by,"The US standards agency NIST and the banking standard ANSI X9.62; chosen by the NSA for government use in 200576,20",The industry group SECG only; NIST did not pick it up76
-How its numbers were chosen,"From a 160-bit seed supplied by the NSA with no explanation8,76","Small fixed constants with no seed; the equation is y² = x³ + 776,79"
-Rated strength,128-bit76,"128-bit76,77"
-US government status,"NIST-recommended. The NSA stopped allowing it for national security systems in 2016, requiring the larger P-384, and gave a ""higher standard"" as its reason80,81","Not recommended; allowed only ""for blockchain-related applications""77"
-Main home,"The web, phones, identity cards, passkeys","Bitcoin, Ethereum and similar systems82,83"
-Long-running doubt,The unexplained seed left room to suspect the NSA had steered the choice20,"Fewer choices to steer; one independent review rates it ""somewhat rigid"" against R1's ""manipulatable""84"
+Other names,"secp256r1, NIST P-256, prime256v179",secp256k1
+Adopted by,"The US standards agency NIST and the banking standard ANSI X9.62; chosen by the NSA for government use in 200577,19",The industry group SECG only; NIST did not pick it up77
+How its numbers were chosen,"From a 160-bit seed supplied by the NSA with no explanation8,77","Small fixed constants with no seed; the equation is y² = x³ + 777,80"
+Rated strength,128-bit77,"128-bit77,78"
+US government status,"Deprecated by NIST since December 30, 2026, disallowed after 2027.3 The NSA stopped allowing it for national security systems in 2016, requiring the larger P-384, and gave a ""higher standard"" as its reason81,82","Not recommended; allowed only ""for blockchain-related applications""78"
+Main home,"The web, phones, identity cards, passkeys","Bitcoin, Ethereum and similar systems83,84"
+Long-running doubt,The unexplained seed left room to suspect the NSA had steered the choice19,"Fewer choices to steer; one independent review rates it ""somewhat rigid"" against R1's ""manipulatable""85"
